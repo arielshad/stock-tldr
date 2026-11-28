@@ -17223,6 +17223,35 @@
         "commodity",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261128t191858z",
+      "timestamp": "2026-11-28T19:18:58.689Z",
+      "source": "github-actions-sweep",
+      "summary": "Added one regulatory/mover: Nvidia reportedly told Dell and Super Micro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia (FT scoop Nov 26), landing after the Nov 19 Commerce export-license rule and leaving NVDA lagging the Black Friday chip rebound.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "nvda-se-asia-chip-halt-nov-26-2026",
+          "title": "NVIDIA (NVDA) reportedly blocks AI server shipments to Malaysia, Singapore, Thailand, Indonesia Thu Nov 26 2026 — FT scoop cites 3 people saying Dell (DELL) and Super Micro (SMCI) have told regional buyers Nvidia will not allow orders to ship; pause follows Nov 19 BIS interim final rule requiring export licenses for advanced AI chips to those 4 Southeast Asian economies plus Brazil; NVDA closes +0.33% at $150.49 Fri Nov 27 and lags the SOX +4.7% Black Friday chip rebound",
+          "category": "regulatory",
+          "note": "Material NVDA-specific regulatory story that broke Nov 26 (FT scoop confirmed by TechCrunch, Semafor, Forbes/Yahoo); not covered by the existing Nov 27 global-chip-rebound item, which only mentions NVDA +2.5% at open."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "mover",
+        "earnings",
+        "macro",
+        "commodity",
+        "crypto"
+      ]
     }
   ]
 }

@@ -1,8 +1,85 @@
 {
-  "generatedAt": "2026-11-28T05:20:16.272Z",
+  "generatedAt": "2026-11-28T19:18:58.689Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "nvda-se-asia-chip-halt-nov-26-2026",
+      "categories": [
+        "regulatory",
+        "mover"
+      ],
+      "title": "NVIDIA (NVDA) reportedly blocks AI server shipments to Malaysia, Singapore, Thailand, Indonesia Thu Nov 26 2026 — FT scoop cites 3 people saying Dell (DELL) and Super Micro (SMCI) have told regional buyers Nvidia will not allow orders to ship; pause follows Nov 19 BIS interim final rule requiring export licenses for advanced AI chips to those 4 Southeast Asian economies plus Brazil; NVDA closes +0.33% at $150.49 Fri Nov 27 and lags the SOX +4.7% Black Friday chip rebound",
+      "org": "NVIDIA",
+      "date": "2026-11-26",
+      "url": "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries",
+      "summary": "FT reports Nvidia told Dell and Super Micro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia while regional partners are audited for compliance with the new Nov 19 US export-license rule for advanced AI chips.",
+      "tags": [
+        "nvda",
+        "chip-exports",
+        "export-controls",
+        "southeast-asia",
+        "malaysia",
+        "singapore",
+        "thailand",
+        "indonesia",
+        "bis",
+        "commerce-department",
+        "dell",
+        "supermicro",
+        "ai-datacenter",
+        "china-diversion"
+      ],
+      "importance": "major",
+      "tickers": [
+        "NVDA",
+        "DELL",
+        "SMCI"
+      ],
+      "metrics": {
+        "Countries paused": "Malaysia, Singapore, Thailand, Indonesia",
+        "NVDA Fri Nov 27 close": "$150.49 (+0.33%)",
+        "SOX Fri Nov 27": "+4.7%",
+        "Est. China AI compute via overseas DCs": "~24% (Institute for Progress, cited by WSJ)"
+      },
+      "explainer": {
+        "tagline": "Nvidia tells Dell and Super Micro to freeze AI server orders to four Southeast Asian countries as it audits partners against new US export-license rules.",
+        "whatIsIt": "The Financial Times reported Thursday Nov 26 that Nvidia has instructed server-maker partners Dell and Super Micro to halt AI server shipments to buyers in Malaysia, Singapore, Thailand and Indonesia. Nvidia is reviewing whether those regional partners meet U.S. export-compliance requirements. The scope and length of the pause are not defined.",
+        "howItWorks": "On Nov 19 the U.S. Commerce Department's Bureau of Industry and Security published an interim final rule adding Malaysia, Singapore, Thailand, Indonesia and Brazil to the list of destinations that require an export license for advanced AI chips, aimed at closing the remote-data-center workaround that Chinese AI firms had used to rent Nvidia compute offshore. Per the FT scoop cited by TechCrunch, Semafor and Forbes, Dell and Super Micro have now told regional buyers that Nvidia will not permit their orders to ship pending Nvidia's review. The Institute for Progress estimates remote data centers in those countries supply roughly a quarter of China's AI compute.",
+        "whyItMatters": "The pause lands the week after Jensen Huang's Nov 23 reinstatement as CEO and extends the regulatory overhang into Nvidia's biggest growth region outside the U.S. — Nvidia's Singapore arm booked $104B of 2025 revenue. NVDA closed Fri Nov 27 at $150.49 (+0.33%), materially lagging the Philadelphia Semiconductor Index's ~4.7% Black Friday rebound; Dell and Super Micro now face an open-ended window of blocked Southeast Asia orders while compliance is sorted. Bloomberg separately reported lenders have paused billions of dollars of financing for Asian data-center projects linked to ByteDance, Alibaba and Tencent.",
+        "forWho": "semis desks, AI-capex and datacenter analysts, export-controls watchers",
+        "tryIt": "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries"
+      },
+      "image": {
+        "url": "https://img.semafor.com/f32deb27b276f34d13fe91c9ded034369172cf60-4500x3001.jpg?rect=0,320,4500,2363&w=1200&h=630&q=75&auto=format",
+        "alt": "Rows of Nvidia AI servers illustrating the Southeast Asia shipment pause",
+        "fit": "cover",
+        "credit": "Semafor"
+      },
+      "links": [
+        {
+          "label": "Semafor Report",
+          "url": "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries"
+        },
+        {
+          "label": "TechCrunch Coverage",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        },
+        {
+          "label": "Forbes Writeup",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-ai-chip-111743617.html"
+        },
+        {
+          "label": "NVDA Chart",
+          "url": "https://finance.yahoo.com/quote/NVDA"
+        }
+      ],
+      "reddit": {
+        "title": "NVIDIA tells Dell and Super Micro to halt AI server shipments to Malaysia, Singapore, Thailand, Indonesia — FT scoop; NVDA lags the Black Friday chip rally",
+        "body": "The Financial Times reported Thursday Nov 26 that Nvidia has told server partners to freeze AI server orders to four Southeast Asian countries while it audits compliance with the new U.S. export-license rule.\n\n* Pause covers **Malaysia, Singapore, Thailand, Indonesia**; scope and length undefined\n* Dell (DELL) and Super Micro (SMCI) told regional buyers Nvidia will not allow shipments to proceed\n* Follows a Nov 19 Commerce / BIS interim final rule requiring export licenses for advanced AI chips to those 4 countries plus Brazil\n* Institute for Progress estimates remote data centers in those countries supply \\~24% of China's AI compute\n* Nvidia's Singapore arm booked \\~$104B of 2025 revenue\n\nPrice action framing:\n\n1. **NVDA lags the chip rebound** — closes Fri Nov 27 +0.33% at $150.49 while the Philadelphia Semiconductor Index (SOX) rebounds \\~4.7% on the Black Friday half session.\n2. **Regulatory overhang extends past Huang reinstatement** — the pause lands three days after the Nov 23 board vote restoring Jensen Huang as CEO.\n3. **Financing knock-on** — Bloomberg reports lenders paused billions in financing for Asian data-center projects linked to ByteDance, Alibaba and Tencent.\n\nNext catalysts: Nvidia + BIS compliance guidance on partner audits; any formal Nvidia / Dell / SMCI disclosure; Singapore's requested bilateral talks with the US on the export rule.\n\nFull breakdown: [https://stock-tldr.xyz/releases/nvda-se-asia-chip-halt-nov-26-2026](https://stock-tldr.xyz/releases/nvda-se-asia-chip-halt-nov-26-2026)"
+      },
+      "publishDate": "2026-11-28T19:18:58.689Z"
+    },
     {
       "id": "global-chip-rebound-china-state-council-nov-27-2026",
       "categories": [
