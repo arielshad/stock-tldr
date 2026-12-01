@@ -1,8 +1,261 @@
 {
-  "generatedAt": "2026-11-30T04:54:05.783Z",
+  "generatedAt": "2026-12-01T00:42:48.380Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "ant-amodei-training-delay-nov-30-2026",
+      "categories": [
+        "mover",
+        "article"
+      ],
+      "title": "Anthropic (ANT) +15.86% to $106.45 Mon Nov 30 2026 — CEO Dario Amodei's 'We Must Pace the Frontier Part 2' essay delays next frontier Claude pretraining ~6 weeks (Nov → Jan) for weight security and alignment, proposes 60–90 day legislative 'waiting period' modeled as a nuclear 'control rod'; Anthropic voluntarily adopts a 14-day own version; stock back above $100 first time since Nov 19 Nasdaq debut",
+      "org": "Anthropic",
+      "date": "2026-11-30",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "summary": "ANT +15.86% to $106.45 after Amodei essay delays next Claude pretraining 6+ weeks to January and proposes a 60–90 day 'waiting period' speed limit for frontier models; Anthropic adopts a 14-day own version.",
+      "tickers": [
+        "ANT"
+      ],
+      "metrics": {
+        "Close": "$106.45",
+        "Move": "+15.86% (+$14.57)",
+        "Previous close": "$91.88",
+        "Market cap": "~$1.42T",
+        "Pretraining delay": "6+ weeks (Nov → Jan)",
+        "Anthropic waiting period": "14 days",
+        "Proposed legislative waiting period": "60–90 days"
+      },
+      "tags": [
+        "mover",
+        "ai-safety",
+        "anthropic",
+        "claude",
+        "amodei",
+        "pace-the-frontier",
+        "training-delay",
+        "ai-regulation",
+        "frontier-models",
+        "post-ipo"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Anthropic CEO formalizes an AI slowdown — delays next Claude pretraining 6+ weeks, proposes a 60–90 day 'control rod' on frontier training.",
+        "whatIsIt": "Dario Amodei published 'We Must Pace the Frontier Part 2' on his personal site on Monday Nov 30, announcing that Anthropic is delaying pretraining of its next frontier Claude model from November to January to strengthen weight security and alignment first. The essay doubles as a concrete legislative proposal — a 60-to-90-day 'waiting period' during which a markedly more capable frontier model cannot be used to train or deploy its own successor. ANT stock closed +15.86% at $106.45, back above the $100 IPO reference for the first time since the Nov 19 Nasdaq debut.",
+        "howItWorks": "Amodei frames the waiting period as a 'control rod' in a nuclear reactor — a gap long enough for humans to test safety and security before the next generation is trained. Anthropic is voluntarily committing to a 14-day version now. Safety, alignment and security testing would be narrowly exempt. He outlines five legislative principles: risk assessments, licensed third-party testing with block authority, embedded 'employee-like' evaluators, a speed limit on full recursive self-improvement, and pacing the frontier. The delay was 'proactive,' not triggered by any specific safety or security incident, and could be extended if safety progress isn't satisfactory by January.",
+        "whyItMatters": "ANT's +16% day — the largest since its Nov 19 IPO debut — confirms the market is reading a self-imposed training pause as credibility, not cost. OpenAI's Sam Altman and Greg Brockman published a related 'common standards for superintelligence' post the same day. The 14-day own waiting period plus the 60–90 day legislative ask turn Amodei's September 'Pace the Frontier' essay into concrete operational guidance that peers will have to react to, with implications for capex pacing, GPU allocation and the US–China AI race Amodei notes is typically 6–12 months.",
+        "forWho": "AI-capex-exposed traders, policy desks",
+        "tryIt": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      },
+      "image": {
+        "url": "https://i.abcnewsfe.com/a/0990abb1-3987-4cf1-8bf7-cdf4dda6d9ed/wirestory_ef0593546fb705014b86591e35887f81_16x9.jpg?w=1600",
+        "alt": "Anthropic co-founder and CEO Dario Amodei at a public event",
+        "fit": "cover",
+        "credit": "ABC News / AP"
+      },
+      "links": [
+        {
+          "label": "Amodei Essay (Primary)",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "CNBC Coverage",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
+        {
+          "label": "AP via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414"
+        },
+        {
+          "label": "ANT Quote",
+          "url": "https://finance.yahoo.com/quote/ANT/"
+        },
+        {
+          "label": "Sept 'Part 1' Essay",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        }
+      ],
+      "reddit": {
+        "title": "Anthropic (ANT) closes +15.86% at $106.45 — Dario Amodei delays next Claude pretraining 6+ weeks, proposes a 60–90 day 'control rod' on frontier AI training",
+        "body": "Dario Amodei dropped 'We Must Pace the Frontier Part 2' on Monday Nov 30 2026. He announced Anthropic is delaying pretraining of its next frontier Claude model from November to January, and asked governments to lock in a mandatory waiting period for frontier training. ANT ripped on it:\n\n* ANT closed **+15.86% at $106.45** (+$14.57 vs $91.88 prev close), back above $100 first time since the Nov 19 IPO\n* Pretraining delay is at least **6 weeks**, from Nov to Jan — proactive, not triggered by any specific incident\n* Anthropic is voluntarily imposing a **14-day own waiting period** right now\n* Amodei is asking for a **60–90 day legislative waiting period**, extendable by a qualified agency\n* Market cap roughly **$1.42T** at the close\n\nThe five legislative principles Amodei lays out:\n\n1. **Risk assessments** for frontier models, with key info shared with evaluators or regulators\n2. **Testing and auditing** by government or licensed third parties, with authority to block releases\n3. **Embedded 'employee-like' evaluators** verifying safety practices\n4. **Speed limit on full recursive self-improvement** — the 60–90 day waiting period\n5. **Pacing the frontier** — block training or deployment of models that get capable without matching safety\n\nHe compares the waiting period to a **control rod** in a nuclear reactor — a gap long enough that humans can keep testing and keep weights secure before a markedly more capable model is used to build its successor. Safety / alignment / security testing is narrowly exempt. He flags the delay could be extended if Anthropic isn't satisfied with its safety progress by January.\n\nOpenAI's Sam Altman and Greg Brockman published a related 'common standards for superintelligence' post the same day.\n\nFull breakdown: [https://stock-tldr.xyz/releases/ant-amodei-training-delay-nov-30-2026](https://stock-tldr.xyz/releases/ant-amodei-training-delay-nov-30-2026)"
+      },
+      "publishDate": "2026-12-01T00:42:48.380Z"
+    },
+    {
+      "id": "smmt-harmoni-3-squamous-ivonescimab-nov-30-2026",
+      "categories": [
+        "mover"
+      ],
+      "title": "Summit Therapeutics (SMMT) +92.00% to $20.41 Mon Nov 30 2026 — Phase III HARMONi-3 squamous NSCLC cohort (603 pts, 1L metastatic) meets PFS primary endpoint vs pembrolizumab + chemo with HR 0.70 (30% risk reduction) and median PFS +4.0 months; favorable interim OS trend; serious treatment-related AEs 30.6% vs 23.1%; first global Phase III to beat Keytruda+chemo head-to-head in 1L squamous NSCLC",
+      "org": "Summit Therapeutics",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+      "summary": "SMMT +92% to $20.41 after HARMONi-3 squamous cohort (603 pts) beats Keytruda+chemo on PFS (HR 0.70, +4.0mo median) with favorable interim OS trend; serious TRAE 30.6% vs 23.1%; Summit now moves to FDA discussions.",
+      "tickers": [
+        "SMMT",
+        "MRK"
+      ],
+      "metrics": {
+        "Close": "$20.41",
+        "Move": "+92.00% (+$9.78)",
+        "Previous close": "$10.63",
+        "Market cap": "~$16.32B",
+        "Trial": "HARMONi-3 squamous cohort",
+        "Patients": 603,
+        "PFS hazard ratio": "0.70 (30% risk reduction)",
+        "Median PFS improvement": "+4.0 months",
+        "Serious TRAE": "30.6% vs 23.1%",
+        "Treatment-related deaths": "5.1% (n=15) vs 4.1% (n=12)",
+        "Volume": "62.6M shares (~8× 3-mo avg)"
+      },
+      "tags": [
+        "mover",
+        "biotech",
+        "clinical-trial",
+        "phase-3-readout",
+        "lung-cancer",
+        "nsclc",
+        "ivonescimab",
+        "pembrolizumab",
+        "keytruda",
+        "harmoni-3",
+        "fda",
+        "akeso"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Summit's ivonescimab is the first drug to beat Keytruda+chemo head-to-head on PFS in 1L squamous NSCLC in a global Phase III — stock nearly doubles.",
+        "whatIsIt": "Summit Therapeutics announced on Monday Nov 30 that the squamous cohort of its global Phase III HARMONi-3 trial (NCT05899608) in first-line metastatic non-small cell lung cancer met its primary progression-free survival endpoint against pembrolizumab + carboplatin + paclitaxel/nab-paclitaxel. Ivonescimab, a PD-1/VEGF bispecific antibody Summit licensed from China's Akeso, delivered a hazard ratio of 0.70 — a 30% reduction in risk of progression or death — with median PFS 4.0 months longer than Keytruda + chemo. Nasdaq halted the stock at 6:55 AM ET pending the release.",
+        "howItWorks": "The randomized, double-blind trial enrolled 603 patients across North America, Europe and Asia; results were consistent across prespecified subgroups including Asian and Western enrolment. At the prespecified interim analysis, overall survival — the other dual primary endpoint — showed a favorable trend for ivonescimab, with follow-up still ongoing. Safety was worse on the ivonescimab arm: serious treatment-related adverse events 30.6% vs 23.1%, and treatment-related deaths 15 (5.1%) vs 12 (4.1%). Summit plans to present full data at an upcoming medical meeting and open talks with FDA and global regulators on a marketing application.",
+        "whyItMatters": "This is the first global Phase III to show a statistically significant PFS win over pembrolizumab + chemo, Merck's $30B+/yr Keytruda, in first-line metastatic NSCLC — a franchise Keytruda has defended for a decade. SMMT nearly doubled on ~62.6M shares (about 8× its 3-month average). An AstraZeneca $2B strategic investment at $18.36 in Sept 2026 is now materially in the money. Overall survival is still immature and the FDA sent a CRL on ivonescimab in a narrower EGFR subset on Nov 15, so regulators will want OS maturity before approval. MRK trades on the readout as Keytruda's moat narrows into IO + VEGF combos.",
+        "forWho": "biotech / healthcare traders",
+        "tryIt": "https://clinicaltrials.gov/study/NCT05899608"
+      },
+      "image": {
+        "url": "https://cdn.sanity.io/images/0vv8moc6/onclive/293c30fb8188f1655907cb189dccde5c7cd4e692-1280x720.jpg?w=1200&fit=max&q=75&fm=jpg",
+        "alt": "Chest CT illustration representing non-small cell lung cancer HARMONi-3 trial",
+        "fit": "cover",
+        "credit": "OncLive"
+      },
+      "links": [
+        {
+          "label": "Summit 8-K (Primary)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
+        },
+        {
+          "label": "OncLive Writeup",
+          "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+        },
+        {
+          "label": "Yahoo Finance: SMMT Pre-mkt +80.6%",
+          "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-shares-surge-80-134546012.html"
+        },
+        {
+          "label": "SMMT Quote",
+          "url": "https://finance.yahoo.com/quote/SMMT/"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05899608",
+          "url": "https://clinicaltrials.gov/study/NCT05899608"
+        }
+      ],
+      "reddit": {
+        "title": "Summit Therapeutics (SMMT) closes +92% at $20.41 — ivonescimab is the first drug to beat Keytruda+chemo head-to-head on PFS in 1L squamous lung cancer in a global Phase III",
+        "body": "Summit Therapeutics halted premarket on Monday Nov 30 2026 and dropped topline from the squamous cohort of its global Phase III HARMONi-3 trial — ivonescimab plus chemo vs Keytruda plus chemo in first-line metastatic squamous NSCLC. The readout was a clean win:\n\n* SMMT closed **+92.00% at $20.41** (+$9.78 vs $10.63 prev close) on **~62.6M shares** — about 8× the 3-month average\n* **Hazard ratio 0.70** for PFS — a 30% reduction in risk of progression or death\n* **Median PFS improved 4.0 months** vs Keytruda + chemo\n* Trial enrolled **603 patients** across North America, Europe and Asia; results consistent in Asian and Western subgroups\n* Interim overall survival showed a **favorable trend** — still immature\n* Safety was worse on ivonescimab: serious treatment-related AEs **30.6% vs 23.1%**; treatment-related deaths 15 (5.1%) vs 12 (4.1%)\n* Market cap ~**$16.3B** at the close\n\nWhy the tape reacted so hard:\n\n1. **First global Phase III to beat Keytruda + chemo head-to-head in 1L squamous NSCLC** — a franchise Merck has defended for a decade\n2. **AstraZeneca's $2B strategic investment at $18.36 from Sept 2026** is now in the money\n3. **FDA sent a CRL on a narrower EGFR subset on Nov 15** — this squamous readout is the data the market needed to reset the story\n\nNext catalysts: full data at an upcoming medical meeting, FDA/global regulator talks on a marketing application, non-squamous cohort PFS readout.\n\nFull breakdown: [https://stock-tldr.xyz/releases/smmt-harmoni-3-squamous-ivonescimab-nov-30-2026](https://stock-tldr.xyz/releases/smmt-harmoni-3-squamous-ivonescimab-nov-30-2026)"
+      },
+      "publishDate": "2026-12-01T00:42:48.380Z"
+    },
+    {
+      "id": "us-stocks-nov-30-chip-rebound-month-end-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "US stocks Mon Nov 30 2026 month-end — Nasdaq +1.45% to 24,479.21 leads chip rebound as Micron (MU) +6.73% to $690.46 and Broadcom (AVGO) +3.83% to $324.30 pace Philly SOX bounce; S&P 500 +0.65% to 7,344.73, Dow +0.10% to 50,823.73 (50K hold), Russell 2000 +0.04% to 2,751.26; VIX -7.77% to 21.96; November monthly losses Nasdaq -3.8% / S&P -3.1% / Dow -1.8%",
+      "org": "U.S. equity markets",
+      "date": "2026-11-30",
+      "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026",
+      "summary": "US stocks rally into month-end — Nasdaq +1.45% as Micron +6.73% and Broadcom +3.83% lead chip rebound; S&P +0.65%, Dow +0.10% (holds 50K), VIX -7.77% to 21.96; Nov monthly losses still -3.8%/-3.1%/-1.8%.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX",
+        "MU",
+        "AVGO"
+      ],
+      "metrics": {
+        "S&P 500": "7,344.73 (+0.65%, +47.24)",
+        "Nasdaq Composite": "24,479.21 (+1.45%, +349.71)",
+        "Dow Jones": "50,823.73 (+0.10%, +48.79)",
+        "Russell 2000": "2,751.26 (+0.04%)",
+        "VIX": "21.96 (-7.77%)",
+        "Micron (MU)": "+6.73% to $690.46",
+        "Broadcom (AVGO)": "+3.83% to $324.30",
+        "WTI Crude": "$82.60 (-0.58%)",
+        "Gold": "$3,653.20/oz (-0.42%)",
+        "November Nasdaq": "-3.8%",
+        "November S&P 500": "-3.1%",
+        "November Dow": "-1.8%"
+      },
+      "tags": [
+        "mover",
+        "sector",
+        "us-equities",
+        "chip-rebound",
+        "nasdaq",
+        "sp500",
+        "dow",
+        "vix",
+        "month-end",
+        "ai-rebound",
+        "micron",
+        "broadcom"
+      ],
+      "importance": "notable",
+      "explainer": {
+        "tagline": "Wall Street closes a brutal November with a broad-but-shallow bid — Nasdaq leads on the chip-rebound trade, VIX drops 8%, but monthly losses still stand.",
+        "whatIsIt": "Equities closed higher on the final session of November 2026, with Nasdaq +1.45% to 24,479.21 doing the heavy lifting as chip stocks extended the post-Thanksgiving rebound. S&P 500 added +0.65% to 7,344.73, the Dow held above 50K with +0.10% to 50,823.73, and the Russell 2000 was essentially flat at 2,751.26. VIX dropped 7.77% to 21.96 as weekend risk unwound.",
+        "howItWorks": "Chip leadership drove the tape: Micron closed +6.73% at $690.46 and Broadcom +3.83% at $324.30, with Anthropic (ANT) +15.86% on the Amodei pretraining-delay essay amplifying the AI-sector bid. Alphabet (GOOGL) added +7.35% to $295.16 after Musk's weekend X post that Google has 'expressed interest' in renting more SpaceX compute on top of its existing ~$920M/month contract. Despite the day, November still closes in the red: Nasdaq -3.8%, S&P -3.1%, Dow -1.8% on the month. WTI held at $82.60 after OPEC+ deferred its 2027 quota decision; gold slipped to $3,653.20.",
+        "whyItMatters": "The second straight up session off last Tuesday's SOX -7.88% chip rout starts to look like stabilization rather than a bounce. But a +0.65% S&P day doesn't erase 3% of monthly losses, and ADP, JOLTS, ISM and Friday's NFP are all into the Dec 9–10 FOMC window. CME FedWatch has been pricing a ~98% chance of a 25bp December hike after last week's +3.3% core PCE, so the market's willingness to pay up for chips into another hot inflation print and a possible hike is the risk/reward to watch this week.",
+        "forWho": "US equity desks, macro traders",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/960px-New_York_Stock_Exchange_Facade_2015.jpg",
+        "alt": "New York Stock Exchange facade on Wall Street",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "AP Daily Wrap (WTOP)",
+          "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026"
+        },
+        {
+          "label": "Eurasia Business Wrap",
+          "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "label": "Nasdaq Chart",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        },
+        {
+          "label": "VIX Chart",
+          "url": "https://finance.yahoo.com/quote/%5EVIX/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks close November Mon Nov 30 2026 with a chip-led rally — Nasdaq +1.45% to 24,479 as Micron +6.73% and Broadcom +3.83%; VIX -8% to 21.96, but Nov still ends -3.8%/-3.1%/-1.8%",
+        "body": "Wall Street closed the final session of November with a broad-but-shallow rally. Chips led, VIX cracked down 8%, but the monthly tape still finished red.\n\n* **S&P 500: 7,344.73 (+0.65%, +47.24)**\n* **Nasdaq Composite: 24,479.21 (+1.45%, +349.71)**\n* **Dow Jones: 50,823.73 (+0.10%, +48.79)** — holds 50K\n* **Russell 2000: 2,751.26 (+0.04%)**\n* **VIX: 21.96 (-7.77%)**\n* **Micron (MU): +6.73% to $690.46**\n* **Broadcom (AVGO): +3.83% to $324.30**\n* **Alphabet (GOOGL): +7.35% to $295.16**\n* **Anthropic (ANT): +15.86% to $106.45**\n* **WTI crude: $82.60 (-0.58%)**, Gold: $3,653.20 (-0.42%)\n\nNovember's monthly tape, even after today's bounce: **Nasdaq -3.8%, S&P -3.1%, Dow -1.8%**.\n\nThree drivers pushing in the same direction:\n\n1. **Chip rebound extended** — second up session off last Tuesday's SOX -7.88% rout\n2. **AI megacap bid** — Alphabet jumped on Musk's X post that Google 'expressed interest' in renting more SpaceX compute on top of the existing ~$920M/mo deal; ANT tore on Amodei's pretraining-delay essay\n3. **VIX reset** — weekend/month-end risk came out, vol back into the low 20s\n\nNext catalysts: ADP Wednesday, JOLTS/ISM midweek, **NFP Friday Dec 4**, then **FOMC Dec 9–10** (CME pricing ~98% for a 25bp hike after last week's hot +3.3% core PCE).\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-nov-30-chip-rebound-month-end-2026](https://stock-tldr.xyz/releases/us-stocks-nov-30-chip-rebound-month-end-2026)"
+      },
+      "publishDate": "2026-12-01T00:42:48.380Z"
+    },
     {
       "id": "opec-plus-42nd-ministerial-defers-2027-quotas-nov-29-2026",
       "categories": [
