@@ -17395,6 +17395,57 @@
         "mover",
         "sector"
       ]
+    },
+    {
+      "id": "sweep-20261203t141146z",
+      "timestamp": "2026-12-03T14:11:46.191Z",
+      "source": "github-actions-sweep",
+      "summary": "Five items spanning macro (ADP Nov private payrolls miss), two Dec 2 earnings prints (Salesforce Q3 FY27 beat with soft cRPO guide and -9% premarket; Macy's Q3 beat with -11% close on soft holiday setup), the Dec 2 US close (Dow 7th straight gain, Nvidia -3% on Huang testimony), and the Dec 3 Bitcoin crash to a 2-year low after the NSA/CISA/ONCD joint post-quantum cryptography statement.",
+      "counts": {
+        "added": 5,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-adp-nov-2026-dec-2",
+          "title": "US ADP National Employment Report Wed Dec 2 2026 — November private payrolls +76,000 miss ~80K Reuters consensus; October revised DOWN to +67K from +86K; services +73K led by Education & Health +40K and Leisure & Hospitality +18K, manufacturing -5K; median base-pay growth steady at 3.3% Y/Y; soft print lands ahead of Fri Dec 4 BLS jobs report and Dec 9–10 FOMC",
+          "category": "macro",
+          "note": "Dec 2 ADP print: +76K vs ~80K est; October revised down to +67K. Primary ADP release + corroborating coverage."
+        },
+        {
+          "id": "crm-q3-fy27-earnings-dec-2-2026",
+          "title": "Salesforce (CRM) Q3 FY27 (Tue Dec 2 2026 after close) — revenue $11.6B (+13% Y/Y, incl. $470M Informatica) and non-GAAP EPS $4.14 (+27%) beat; cRPO $33.6B (+14% Y/Y), RPO $65.3B (+10%); FY27 guide RAISED to $46.25–$46.40B rev / $17.31–$17.33 non-GAAP EPS; Q4 cRPO guide ~9% vs ~11% expected and FCF $1.5B (-33%) send stock -~9% Dec 3 premarket; $25B ASR completed (14% shares retired), Braze deal announced",
+          "category": "earnings",
+          "note": "Mega-cap SaaS earnings; beat but Q4 cRPO guide of ~9% and -33% FCF triggered -~9% premarket Dec 3."
+        },
+        {
+          "id": "m-q3-2026-earnings-dec-2-2026",
+          "title": "Macy's (M) Q3 2026 (Wed Dec 2 2026 premarket) — net sales $4.7B (-0.3% Y/Y) and comp sales +1.0% (go-forward +1.1%); adj EPS $(0.06) tops $(0.19)–$(0.23) guide and GAAP EPS $0.06; FY26 comp guide RAISED (third time) to +1.2–1.6% and adj EPS to $2.20–$2.35; Bloomingdale's comps +5.8%, Bluemercury +2.1%; shares -11.26% to $21.99 as holiday-quarter outlook disappoints lower-income shopper",
+          "category": "earnings",
+          "note": "Large-cap retail Q3 beat and raise; stock -11.26% to $21.99 on soft Q4 holiday guide — confirms bifurcated consumer."
+        },
+        {
+          "id": "us-stocks-dec-2-nvda-drag-dow-7th-day-2026",
+          "title": "US stocks Wed Dec 2 2026 — Dow +0.63% (+321.99) to 51,257.32 posts 7th straight gain (longest since May 2025), S&P 500 -0.04% to 7,401.26, Nasdaq Comp -0.45% to 24,689.01 as Nvidia (NVDA) -3.00% to $151.72 during CEO Jensen Huang's Senate Banking testimony on China chip exports; Russell 2000 +0.55% to 2,781.24, VIX 18.38 (-4.57%); rotation into Health Care +1.69% / Utilities +1.39% / Staples +1.27% vs Tech -0.89%; 10Y Treasury yield 5.08% (+2bp) holds above 5% for 2nd session",
+          "category": "mover",
+          "note": "Dow 7th straight gain (longest since May 2025); Nasdaq slips on NVDA -3% during Huang testimony; 10Y above 5% for 2nd day."
+        },
+        {
+          "id": "btc-nsa-quantum-crash-dec-3-2026",
+          "title": "Bitcoin (BTC-USD) crashes to $50,910 intraday low Thu Dec 3 2026 — down ~13% to 2-year low; $2.2B+ 24h liquidations (Coinglass) after NSA + CISA + ONCD joint statement Wed Dec 2 warns frontier AI models have solved 'previously unsolved' cryptography-relevant math problems; Cloudflare CEO Matthew Prince on X says 'assume anything that uses RSA or Elliptic Curve cryptography'; Anthropic says unreleased Claude helped identify theoretical flaws; IBIT -13.97%, MSTR -18.13%, COIN -14.37%, CRCL -13.85% premarket; BTC spot ETFs took in $190.2M Dec 2 (IBIT +$221.5M), ending 10-day $4.18B outflow streak",
+          "category": "crypto",
+          "note": "Primary-source (NSA/CISA/ONCD + Anthropic + Cloudflare) crypto crash: BTC to 2-yr low, $2.2B+ liquidations, crypto-equity complex -14–18% premarket."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "earnings",
+        "mover",
+        "crypto"
+      ]
     }
   ]
 }
