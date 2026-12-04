@@ -1,8 +1,170 @@
 {
-  "generatedAt": "2026-12-03T14:11:46.191Z",
+  "generatedAt": "2026-12-04T11:59:40.114Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-3-cybersec-rally-dow-snap-2026",
+      "categories": [
+        "sector",
+        "mover"
+      ],
+      "title": "US stocks Thu Dec 3 2026 — Dow -0.20% to 51,156.87 ends 7-day win streak (longest since May 2025), S&P 500 +0.06% to 7,405.98, Nasdaq Comp +0.34% to 24,773.02, Russell 2000 -0.09% to 2,778.70 as cybersecurity rallies (PANW +14%, CRWD +13%, CSCO +7.51% to $109.06) and gold +~2% to $3,733 on NSA/CISA/ONCD post-quantum warning; Nvidia (NVDA) -0.76% to $150.57 during Jensen Huang's open Senate Banking testimony on AI chip exports; Salesforce (CRM) -~5% on soft Q4 cRPO guide; WTI crude -3.02% to $84.36 and Brent -2.51% to $92.94",
+      "org": "U.S. Equities",
+      "date": "2026-12-03",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
+      "summary": "A rotation tape Thu Dec 3: Dow snapped its 7-day win streak at 51,156.87 while Nasdaq ticked up 0.34% as cybersecurity names led on the post-quantum warning (PANW +14%, CRWD +13%). Gold +~2% to $3,733, oil -~3%.",
+      "tickers": [
+        "^DJI",
+        "^GSPC",
+        "^IXIC",
+        "^RUT",
+        "PANW",
+        "CRWD",
+        "NVDA"
+      ],
+      "tags": [
+        "us-stocks",
+        "cybersecurity-rally",
+        "post-quantum",
+        "dow-streak-snap",
+        "gold-rally",
+        "nvda-huang-senate",
+        "crm-drag",
+        "oil-slump",
+        "sector-rotation"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Dow": "-0.20% to 51,156.87 (-100.45; 7-day streak ends)",
+        "S&P 500": "+0.06% to 7,405.98 (+4.72)",
+        "Nasdaq Comp": "+0.34% to 24,773.02 (+84.01)",
+        "Russell 2000": "-0.09% to 2,778.70 (-2.54)",
+        "PANW": "+~14%",
+        "CRWD": "+~13%",
+        "CSCO": "+7.51% to $109.06",
+        "NVDA": "-0.76% to $150.57",
+        "CRM": "-~5% (soft Q4 cRPO guide)",
+        "Gold (spot)": "+~2% to $3,733",
+        "WTI crude": "-3.02% to $84.36",
+        "Brent crude": "-2.51% to $92.94"
+      },
+      "explainer": {
+        "tagline": "Cybersecurity names surge and gold rallies on the NSA post-quantum warning while the Dow snaps a 7-day win streak and Nvidia dips on Huang's Senate testimony.",
+        "whatIsIt": "Thursday Dec 3 was a rotation session for US equities. The Dow Jones Industrial Average fell 0.20% to 51,156.87, ending a seven-day winning streak that had been the longest since May 2025, while the S&P 500 inched up 0.06% to 7,405.98 and the Nasdaq Composite rose 0.34% to 24,773.02. The Russell 2000 slipped 0.09% to 2,778.70.",
+        "howItWorks": "Cybersecurity stocks led the tape on the back of the Wed Dec 2 NSA/CISA/ONCD joint statement that frontier AI models have solved cryptography-relevant math problems, pulling forward enterprise demand for post-quantum migration — Palo Alto Networks (PANW) jumped roughly 14%, CrowdStrike (CRWD) climbed about 13%, and Cisco (CSCO) rose 7.51% to $109.06. Gold spot prices gained about 2% to around $3,733 per ounce as the same catalyst and ~$2.2B of crypto liquidations drove a rotation out of digital-store-of-value and into metals. Nvidia (NVDA) fell 0.76% to $150.57 as CEO Jensen Huang testified before the Senate Banking Committee on AI chip export controls. Salesforce (CRM) slid about 5% on a softer Q4 cRPO guide (~9% vs ~11% expected). Oil cratered — WTI crude -3.02% to $84.36 and Brent -2.51% to $92.94 — on U.S. inventory build.",
+        "whyItMatters": "The sequencing is the story: the Dow streak break was driven by bank weakness rather than a mega-cap break, while the Nasdaq was carried by a narrow cybersecurity bid tied directly to the post-quantum headline. Gold at $3,733 with Bitcoin at a two-year low shows the classic 'cyber-safe haven' trade activating when crypto's security premise is questioned. Huang's open testimony and the Fri Dec 4 NFP print plus the Dec 9–10 FOMC remain the gating events for the AI chip trade.",
+        "forWho": "US equity PMs, cybersecurity and chip traders, macro desks",
+        "tryIt": "https://www.tradingview.com/symbols/SPX/"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/960px-New_York_Stock_Exchange_Facade_2015.jpg",
+        "alt": "New York Stock Exchange façade on Wall Street",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "Motley Fool Close Recap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+        },
+        {
+          "label": "AP Index Recap",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-3-2026"
+        },
+        {
+          "label": "CNBC Live Updates",
+          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "PBS NewsHour",
+          "url": "https://pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks Dec 3 2026: Dow snaps 7-day streak, cybersecurity names rip on quantum scare — PANW +14%, CRWD +13%, gold +2% to $3,733",
+        "body": "Thursday Dec 3 traded as a rotation day. The Dow fell on bank weakness and lost its longest win streak since May 2025, while the Nasdaq was carried by a narrow cybersecurity bid tied directly to the post-quantum warning.\n\n* **Dow -0.20% to 51,156.87** (-100.45) — ends 7-day streak\n* **S&P 500 +0.06% to 7,405.98** (+4.72)\n* **Nasdaq Comp +0.34% to 24,773.02** (+84.01)\n* **Russell 2000 -0.09% to 2,778.70**\n* **PANW +~14%**, **CRWD +~13%**, **CSCO +7.51% to $109.06** — cybersecurity leads\n* **Gold +~2% to $3,733**, **WTI -3.02% to $84.36**, **Brent -2.51% to $92.94**\n\nThree drivers:\n\n1. **Post-quantum shock** — the Wed Dec 2 NSA/CISA/ONCD joint statement that AI models have solved cryptography-relevant math pulled enterprise post-quantum budgets forward.\n2. **Huang testifies** — Nvidia (NVDA) -0.76% to $150.57 during open Senate Banking testimony on AI chip export controls.\n3. **CRM drag** — Salesforce fell ~5% on a soft Q4 cRPO guide (~9% vs ~11% expected).\n\nGold at $3,733 with Bitcoin at a 2-year low is the classic 'cyber-safe haven' trade activating when crypto's security premise is questioned.\n\nNext catalysts: BLS November jobs (Fri Dec 4), FOMC decision (Wed Dec 10).\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-3-cybersec-rally-dow-snap-2026](https://stock-tldr.xyz/releases/us-stocks-dec-3-cybersec-rally-dow-snap-2026)"
+      },
+      "publishDate": "2026-12-04T11:59:40.114Z"
+    },
+    {
+      "id": "snow-q3-fy27-earnings-dec-2-2026",
+      "categories": [
+        "earnings"
+      ],
+      "title": "Snowflake (SNOW) Q3 FY27 (Wed Dec 2 2026 after close) — revenue $1.74B (+43% Y/Y) beats ~$1.65B est and product revenue $1.68B (+45% Y/Y) accelerates for the 4th straight quarter; non-GAAP EPS $0.57 misses ~$0.60 est; RPO $9.57B (+21% Y/Y) below ~$10.19B est; NRR 129% (up from 126%); 906 $1M+ customers (+32%, record 78 adds); FY27 product revenue guide RAISED to $6.232B (+39%) from $6.07B and non-GAAP op margin to 15.0% from 14.5%; new CFO Brad Floering effective Dec 1 (Brian Robins steps down); multi-year multi-billion Azure commitment and Oracle 1st-party listing; shares +~7% AH to ~$320 after $298.75 regular close (-0.32%)",
+      "org": "Snowflake",
+      "date": "2026-12-02",
+      "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx",
+      "summary": "Snowflake's Q3 FY27: revenue $1.74B (+43%), product rev $1.68B (+45%, 4th straight accel), EPS $0.57 miss, RPO $9.57B below est; raised FY27 guide to $6.232B product rev and 15.0% op margin; new CFO + Azure/Oracle deals; shares +~7% AH.",
+      "tickers": [
+        "SNOW",
+        "MSFT",
+        "ORCL"
+      ],
+      "tags": [
+        "earnings",
+        "q3-fy27",
+        "revenue-beat",
+        "eps-miss",
+        "guidance-raise",
+        "cfo-change",
+        "azure-expansion",
+        "oracle-1p",
+        "ai-data-cloud"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Revenue": "$1.74B vs ~$1.65B est (+43% Y/Y)",
+        "Product revenue": "$1.68B (+45% Y/Y; 4th straight accel)",
+        "Non-GAAP EPS": "$0.57 vs ~$0.60 est (miss)",
+        "RPO": "$9.57B vs ~$10.19B est (+21% Y/Y)",
+        "Net revenue retention": "129% (vs 126% prior Q)",
+        "$1M+ customers": "906 (+32% Y/Y; record 78 added)",
+        "FY27 product rev guide": "$6.232B (+39%) RAISED from $6.07B",
+        "FY27 non-GAAP op margin": "15.0% RAISED from 14.5%",
+        "Q4 FY27 product rev guide": "$1,719–$1,724M (+40–41%)",
+        "Regular session close": "$298.75 (-0.32%)",
+        "Move": "+~7% AH to ~$320.60"
+      },
+      "explainer": {
+        "tagline": "Snowflake accelerates for a 4th straight quarter on revenue, raises FY27 guide and names a new CFO — shares pop ~7% after hours despite an EPS miss.",
+        "whatIsIt": "Snowflake (SNOW) reported fiscal Q3 2027 results after the close on Wednesday Dec 2 2026 for the quarter ended Oct 31. Revenue was $1.74B (+43% Y/Y), beating the ~$1.65B consensus, and product revenue grew 45% Y/Y to $1.68B — the fourth straight quarter of accelerating product-revenue growth. Non-GAAP EPS of $0.57 missed the ~$0.60 consensus. Remaining performance obligations (RPO) of $9.57B grew 21% Y/Y but came in below the ~$10.19B estimate.",
+        "howItWorks": "Net revenue retention ticked up to 129% from 126%, and the company added a record 78 customers with trailing 12-month product revenue above $1M (906 total, +32% Y/Y). Management raised full-year FY27 product revenue guidance to $6.232B (+39% Y/Y) from $6.07B, and lifted non-GAAP operating margin guidance to 15.0% from 14.5% (full-year non-GAAP product gross margin trimmed to 73.5%). Q4 FY27 product revenue guidance was set at $1,719–$1,724M (+40–41% Y/Y). Brad Floering became CFO effective Dec 1, succeeding Brian Robins who stepped down for personal reasons. Snowflake also disclosed a multi-year multi-billion-dollar Azure spending commitment and said Oracle will offer Snowflake as a first-party cloud service.",
+        "whyItMatters": "The acceleration-for-the-4th-straight-quarter print is the key data point — product revenue growth going 29% → 33% → 32% → 37% → 45% is unusual for a consumption-model data company at this scale, and it is what the ~7% after-hours move is paying for despite the EPS miss and the below-consensus RPO. The raised FY27 product revenue guide and the $300M+ step-up versus prior guidance validates the AI-data-cloud narrative at the enterprise level; the Oracle first-party listing adds a third hyperscaler distribution surface alongside AWS and Azure.",
+        "forWho": "software / AI-infra equity analysts, cloud-data traders, consumption-model watchers",
+        "tryIt": "https://finance.yahoo.com/quote/SNOW/"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/b16988f538ad407f4e2e4b9d67d97b487955e2a9ab72370f5d82631749f6088c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F53e2e9715a0b710d30872ad2d3e1fb09.jpg_up.jpg",
+        "alt": "Snowflake logo over cloud data platform graphic",
+        "fit": "cover",
+        "credit": "Yahoo Finance / Zacks"
+      },
+      "links": [
+        {
+          "label": "Snowflake Q3 FY27 Release",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "label": "24/7 Wall St Earnings Recap",
+          "url": "https://247wallst.com/investing/2026/12/03/snowflake-stock-pops-after-hours-as-growth-speeds-up-for-a-4th-straight-quarter/"
+        },
+        {
+          "label": "Yahoo Finance Coverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-jumps-strong-q3-120000828.html"
+        },
+        {
+          "label": "SNOW Chart",
+          "url": "https://finance.yahoo.com/quote/SNOW/"
+        }
+      ],
+      "reddit": {
+        "title": "Snowflake (SNOW) Q3 FY27: product revenue +45% Y/Y to $1.68B — 4th straight quarter of accelerating growth, FY27 guide raised, shares +7% AH",
+        "body": "SNOW reported Wednesday Dec 2 after close. The headline is product revenue accelerating for a 4th straight quarter — going 29% → 33% → 32% → 37% → 45% Y/Y.\n\n* **Revenue $1.74B (+43% Y/Y)** beat ~$1.65B est\n* **Product revenue $1.68B (+45% Y/Y)** — 4th straight accel\n* **Non-GAAP EPS $0.57** missed ~$0.60 est\n* **RPO $9.57B (+21% Y/Y)** below ~$10.19B est\n* **NRR 129%** (up from 126%); **906 $1M+ customers** (+32% Y/Y, record 78 added)\n* **Shares +~7% after hours to ~$320.60** after $298.75 regular close\n\nThree things shipped with the print:\n\n1. **FY27 product rev guide RAISED to $6.232B (+39%) from $6.07B** — and non-GAAP op margin lifted to 15.0% from 14.5%.\n2. **New CFO** — Brad Floering effective Dec 1; Brian Robins stepped down for personal reasons.\n3. **Hyperscaler distribution** — multi-year multi-billion-dollar Azure commitment, and Oracle will offer Snowflake as a first-party cloud service (adds a 3rd hyperscaler surface).\n\nThe acceleration print is what the ~7% AH move is paying for despite the EPS miss and below-consensus RPO.\n\nNext catalysts: BLS November NFP (Fri Dec 4), FOMC decision (Wed Dec 10), SNOW analyst day scheduling.\n\nFull breakdown: [https://stock-tldr.xyz/releases/snow-q3-fy27-earnings-dec-2-2026](https://stock-tldr.xyz/releases/snow-q3-fy27-earnings-dec-2-2026)"
+      },
+      "publishDate": "2026-12-04T11:59:40.114Z"
+    },
     {
       "id": "us-adp-nov-2026-dec-2",
       "categories": [

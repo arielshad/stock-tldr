@@ -17446,6 +17446,41 @@
         "mover",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261204t115940z",
+      "timestamp": "2026-12-04T11:59:40.114Z",
+      "source": "github-actions-sweep",
+      "summary": "Two adds for the Dec 4 sweep: a Dec 3 US stocks daily recap covering the cybersecurity surge (PANW +14%, CRWD +13%) and Dow 7-day streak snap, plus Snowflake's Q3 FY27 earnings (Dec 2 after close) with product revenue accelerating for the 4th straight quarter and a raised FY27 guide.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-3-cybersec-rally-dow-snap-2026",
+          "title": "US stocks Thu Dec 3 2026 — Dow -0.20% to 51,156.87 ends 7-day win streak (longest since May 2025), S&P 500 +0.06% to 7,405.98, Nasdaq Comp +0.34% to 24,773.02, Russell 2000 -0.09% to 2,778.70 as cybersecurity rallies (PANW +14%, CRWD +13%, CSCO +7.51% to $109.06) and gold +~2% to $3,733 on NSA/CISA/ONCD post-quantum warning; Nvidia (NVDA) -0.76% to $150.57 during Jensen Huang's open Senate Banking testimony on AI chip exports; Salesforce (CRM) -~5% on soft Q4 cRPO guide; WTI crude -3.02% to $84.36 and Brent -2.51% to $92.94",
+          "category": "sector",
+          "note": "Dec 3 daily US stocks recap — distinct from existing btc-nsa-quantum-crash-dec-3-2026 (BTC-only) and us-stocks-dec-2 (Wednesday). Focus: cybersecurity rally, Dow 7-day streak snap, gold rally, oil crash."
+        },
+        {
+          "id": "snow-q3-fy27-earnings-dec-2-2026",
+          "title": "Snowflake (SNOW) Q3 FY27 (Wed Dec 2 2026 after close) — revenue $1.74B (+43% Y/Y) beats ~$1.65B est and product revenue $1.68B (+45% Y/Y) accelerates for the 4th straight quarter; non-GAAP EPS $0.57 misses ~$0.60 est; RPO $9.57B (+21% Y/Y) below ~$10.19B est; NRR 129% (up from 126%); 906 $1M+ customers (+32%, record 78 adds); FY27 product revenue guide RAISED to $6.232B (+39%) from $6.07B and non-GAAP op margin to 15.0% from 14.5%; new CFO Brad Floering effective Dec 1 (Brian Robins steps down); multi-year multi-billion Azure commitment and Oracle 1st-party listing; shares +~7% AH to ~$320 after $298.75 regular close (-0.32%)",
+          "category": "earnings",
+          "note": "Snowflake Q3 FY27 earnings — within 72h, major guidance raise, 4th straight quarter of product revenue acceleration, no existing semantic match in feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "sector",
+        "mover",
+        "earnings",
+        "macro",
+        "crypto",
+        "commodity"
+      ]
     }
   ]
 }
