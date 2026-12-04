@@ -1,8 +1,170 @@
 {
-  "generatedAt": "2026-12-04T11:59:40.114Z",
+  "generatedAt": "2026-12-04T20:07:25.994Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-nfp-nov-2026-dec-4",
+      "categories": [
+        "macro"
+      ],
+      "title": "US November 2026 BLS Employment Situation (Fri Dec 4 2026, 8:30 a.m. ET) — nonfarm payrolls -6,000 misses ~+86K Dow Jones consensus (essentially unchanged); unemployment rate ticks DOWN to 4.0% from 4.1%; September revised to +3K from +60K (-57K) and October revised to +144K from +165K (-21K), combined -78K; average hourly earnings +0.2% M/M to $38.10, +3.0% Y/Y; health care +17,000 (hospitals +8,000), transportation & warehousing -13,000 (couriers -22,000), retail trade -6,000; labor force participation rate 61.8%; print lands 5 days before the Dec 9–10 FOMC",
+      "org": "Bureau of Labor Statistics",
+      "date": "2026-12-04",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "summary": "BLS says US nonfarm payrolls were essentially unchanged in November (-6,000) vs ~+86K Dow Jones consensus; unemployment rate ticked down to 4.0% from 4.1%; prior two months revised 78K lower; wages +3.0% Y/Y.",
+      "tags": [
+        "nfp",
+        "jobs-report",
+        "bls",
+        "employment-situation",
+        "payrolls",
+        "unemployment-rate",
+        "wages",
+        "fomc",
+        "rate-cut",
+        "labor-market",
+        "cpi-next"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^TNX"
+      ],
+      "metrics": {
+        "Nonfarm payrolls": "-6,000 vs +86K est",
+        "Unemployment rate": "4.0% (from 4.1%)",
+        "Avg hourly earnings": "+0.2% M/M, +3.0% Y/Y ($38.10)",
+        "Sept revision": "+3K (from +60K, -57K)",
+        "Oct revision": "+144K (from +165K, -21K)",
+        "LFPR": "61.8%"
+      },
+      "explainer": {
+        "tagline": "US payrolls essentially flat in November (-6K) and prior two months revised 78K lower, but unemployment rate ticks down to 4.0%.",
+        "whatIsIt": "The Bureau of Labor Statistics published the November 2026 Employment Situation release at 8:30 a.m. ET on Friday, Dec 4. Nonfarm payrolls were essentially unchanged at -6,000 vs a Dow Jones consensus of +86K, and the unemployment rate edged down to 4.0% from 4.1%. BLS also revised September payrolls down 57K (to +3K) and October payrolls down 21K (to +144K), a combined -78K revision.",
+        "howItWorks": "Payroll changes by sector in November: health care +17,000 (hospitals +8,000), transportation & warehousing -13,000 (couriers and messengers -22,000), retail trade -6,000. Average hourly earnings rose 8 cents (+0.2% M/M) to $38.10 and are up 3.0% year over year. The labor force participation rate held at 61.8%.",
+        "whyItMatters": "The headline payroll miss and the 78K downward revisions reinforce the 'cooling labor market' narrative five days before the Dec 9–10 FOMC decision. The unemployment-rate tick down and wage growth still at 3.0% complicate a clean dovish read. CNBC previewed +86K and 4.1%; both missed.",
+        "forWho": "macro traders, rates desks, Fed watchers",
+        "tryIt": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+      },
+      "image": {
+        "url": "https://www.bls.gov/images/bls_emblem_2016.png",
+        "alt": "US Bureau of Labor Statistics emblem",
+        "fit": "contain",
+        "credit": "U.S. Bureau of Labor Statistics"
+      },
+      "links": [
+        {
+          "label": "BLS Release",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "label": "BLS Current",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "BLS PDF",
+          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+        },
+        {
+          "label": "CNBC Preview",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+        },
+        {
+          "label": "Yahoo Market Wrap",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      ],
+      "reddit": {
+        "title": "US November jobs report: payrolls -6,000 vs +86K expected, prior two months revised 78K lower, but unemployment ticks down to 4.0%",
+        "body": "BLS dropped the November 2026 Employment Situation release at 8:30 a.m. ET Friday. The headline payroll number badly misses consensus, but the rate print and wage growth muddy the dovish read.\n\n* Nonfarm payrolls -6,000 vs +86K Dow Jones consensus (essentially unchanged)\n* Unemployment rate ticks DOWN to 4.0% from 4.1%\n* Sept revised to +3K (from +60K, -57K); Oct revised to +144K (from +165K, -21K); combined -78K\n* Avg hourly earnings +0.2% M/M to $38.10, +3.0% Y/Y\n* Labor force participation rate 61.8%\n* Sector: health care +17K (hospitals +8K); transportation & warehousing -13K (couriers -22K); retail -6K\n\nWhat moved the market read:\n\n1. **Headline payroll miss** — -6K vs +86K expected is one of the weakest prints of 2026, and the 78K downward revisions to Sept and Oct keep the 'cooling labor market' story intact.\n2. **Unemployment rate falls, wages hold** — 4.0% rate and 3.0% Y/Y wages don't look like a labor market in freefall, complicating a cut-of-50 argument.\n\nNext catalysts: Dec 9–10 FOMC decision; November CPI due the following week.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-nfp-nov-2026-dec-4](https://stock-tldr.xyz/releases/us-nfp-nov-2026-dec-4)"
+      },
+      "publishDate": "2026-12-04T20:07:25.994Z"
+    },
+    {
+      "id": "openai-revenue-shortfall-wsj-dec-3-2026",
+      "categories": [
+        "sector",
+        "mover",
+        "rumor"
+      ],
+      "title": "OpenAI Q4 revenue falling behind internal target — WSJ Thu Dec 3 2026 (late PT) reports ~$50B annualized revenue at end of November, roughly flat since September and ~20% below internal Q4 outlook; tied in reporting to a slow start for OpenAI's newest ChatGPT model; AI complex craters Fri Dec 4 — Nvidia (NVDA) -7.8% intraday to ~$139, AMD -7.5%, Oracle (ORCL) -9.3% to ~$98, CoreWeave (CRWV) -11.9% to ~$48, Microsoft (MSFT) -3.5% to ~$451 as Nasdaq Composite falls ~2%+ intraday",
+      "org": "OpenAI",
+      "date": "2026-12-04",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html",
+      "summary": "WSJ (Thu Dec 3 2026 late PT) reports OpenAI ended November at ~$50B annualized revenue, roughly flat vs two months earlier and ~20% below internal Q4 outlook; Fri Dec 4 AI complex sells off hard: NVDA -7.8%, AMD -7.5%, ORCL -9.3%, CRWV -11.9%, MSFT -3.5%.",
+      "tags": [
+        "openai",
+        "ai-capex",
+        "wsj",
+        "chatgpt",
+        "ai-revenue",
+        "nvda",
+        "amd",
+        "orcl",
+        "msft",
+        "crwv",
+        "softbank",
+        "nasdaq-drawdown",
+        "rumor"
+      ],
+      "importance": "major",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ORCL",
+        "MSFT",
+        "CRWV",
+        "AVGO"
+      ],
+      "metrics": {
+        "OpenAI annualized revenue (end Nov)": "~$50B (flat since Sep)",
+        "Vs internal Q4 outlook": "~20% below",
+        "NVDA (intraday Fri)": "-7.8% to ~$139.02",
+        "AMD (intraday Fri)": "-7.5% to ~$453.66",
+        "ORCL (intraday Fri)": "-9.3% to ~$98.08",
+        "CRWV (intraday Fri)": "-11.9% to ~$48.13",
+        "MSFT (intraday Fri)": "-3.5% to ~$450.77",
+        "Nasdaq Comp (intraday Fri)": "~-2%+"
+      },
+      "explainer": {
+        "tagline": "WSJ scoop citing people familiar says OpenAI Q4 revenue is tracking ~20% below its internal target; the whole AI complex sold off on Friday.",
+        "whatIsIt": "The Wall Street Journal reported late Thursday, Dec 3 2026 (Pacific), citing people familiar with the matter, that OpenAI ended November with roughly $50 billion in annualized revenue — about the same level as two months earlier — and nearly 20% below the company's internal Q4 outlook. Reporting attributes part of the gap to a slow start for OpenAI's newest ChatGPT model.",
+        "howItWorks": "The report hit AI-levered names on Friday: Nvidia dropped 7.8% to around $139, AMD fell 7.5%, Oracle fell 9.3% to around $98, CoreWeave fell 11.9% to around $48, and Microsoft — OpenAI's largest investor — fell 3.5% to around $451. Treasury 10-year yield also slipped to about 5.03% as the AI selloff combined with a soft November jobs print. Numbers in the WSJ piece are sourced to unnamed people; OpenAI has not publicly confirmed them.",
+        "whyItMatters": "The AI-capex trade has been built on OpenAI's run-rate trajectory (previously described in Bloomberg/FT coverage as targeting $70B by year-end). A flat two-month run-rate and a ~20% miss vs internal plan pressures the forward chip-demand story that drives NVDA, AMD, AVGO, and the Oracle and CoreWeave neoclouds that host OpenAI workloads. The story reads as a rumor until OpenAI confirms, but the market reaction is not: ~$1T+ of AI-complex market cap drawdown on the day.",
+        "forWho": "AI-sector traders, semiconductor desks, momentum risk managers",
+        "tryIt": "https://finance.yahoo.com/quote/NVDA"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/ffd7fd51a759fb6fc998d40c9405f093773212615e2abe84d5957c317af83e9e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F25feeb6251b236125e42ee1ecdb3273e",
+        "alt": "Nvidia chip and AI selloff graphic accompanying OpenAI revenue shortfall coverage",
+        "fit": "cover",
+        "credit": "Yahoo Finance / Stocktwits"
+      },
+      "links": [
+        {
+          "label": "Yahoo/Stocktwits",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html"
+        },
+        {
+          "label": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/"
+        },
+        {
+          "label": "Yahoo Market Wrap",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        },
+        {
+          "label": "NVDA Chart",
+          "url": "https://finance.yahoo.com/quote/NVDA"
+        }
+      ],
+      "reddit": {
+        "title": "WSJ: OpenAI Q4 revenue ~20% below internal target at ~$50B annualized — NVDA -7.8%, AMD -7.5%, ORCL -9.3%, CRWV -11.9% as AI complex gets hit",
+        "body": "WSJ broke late Thursday (Dec 3, PT), citing people familiar: OpenAI ended November with ~$50B annualized revenue — roughly flat vs two months earlier — and ~20% below its own Q4 outlook. Market reaction on Friday was severe:\n\n* NVDA -7.8% intraday to ~$139\n* AMD -7.5% to ~$454\n* ORCL -9.3% to ~$98\n* CRWV -11.9% to ~$48\n* MSFT -3.5% to ~$451 (OpenAI's largest investor)\n* Nasdaq Composite ~-2%+ intraday\n\nTwo threads driving the move:\n\n1. **Run-rate stalled** — ~$50B at end of November is roughly where OpenAI sat at the end of September, while previous coverage (Bloomberg/FT) framed the year-end target as $70B.\n2. **Chip-demand story pressured** — The AI-capex trade has been built on OpenAI's revenue trajectory funding future compute contracts. A ~20% miss vs internal plan feeds back into NVDA/AMD/AVGO forward demand and into the Oracle and CoreWeave neoclouds that host OpenAI workloads.\n\nCaveat: numbers are from unnamed WSJ sources; OpenAI has not publicly confirmed.\n\nNext catalysts: Dec 9–10 FOMC; any OpenAI official response; Oracle's next cloud-segment update.\n\nFull breakdown: [https://stock-tldr.xyz/releases/openai-revenue-shortfall-wsj-dec-3-2026](https://stock-tldr.xyz/releases/openai-revenue-shortfall-wsj-dec-3-2026)"
+      },
+      "publishDate": "2026-12-04T20:07:25.994Z"
+    },
     {
       "id": "us-stocks-dec-3-cybersec-rally-dow-snap-2026",
       "categories": [

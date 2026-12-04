@@ -17481,6 +17481,42 @@
         "crypto",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261204t200725z",
+      "timestamp": "2026-12-04T20:07:25.994Z",
+      "source": "github-actions-sweep",
+      "summary": "Two major new items: (1) BLS November 2026 Employment Situation — NFP -6K vs +86K est, unemployment 4.0%, 78K prior-month downward revisions; (2) WSJ scoop on OpenAI Q4 revenue ~20% below internal target driving an AI-complex selloff (NVDA -7.8%, ORCL -9.3%, CRWV -11.9%, AMD -7.5%).",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-nfp-nov-2026-dec-4",
+          "title": "US November 2026 BLS Employment Situation (Fri Dec 4 2026, 8:30 a.m. ET) — nonfarm payrolls -6,000 misses ~+86K Dow Jones consensus (essentially unchanged); unemployment rate ticks DOWN to 4.0% from 4.1%; September revised to +3K from +60K (-57K) and October revised to +144K from +165K (-21K), combined -78K; average hourly earnings +0.2% M/M to $38.10, +3.0% Y/Y; health care +17,000 (hospitals +8,000), transportation & warehousing -13,000 (couriers -22,000), retail trade -6,000; labor force participation rate 61.8%; print lands 5 days before the Dec 9–10 FOMC",
+          "category": "macro",
+          "note": "BLS primary release today; headline miss + 78K prior-month revisions, sets up Dec 9–10 FOMC."
+        },
+        {
+          "id": "openai-revenue-shortfall-wsj-dec-3-2026",
+          "title": "OpenAI Q4 revenue falling behind internal target — WSJ Thu Dec 3 2026 (late PT) reports ~$50B annualized revenue at end of November, roughly flat since September and ~20% below internal Q4 outlook; tied in reporting to a slow start for OpenAI's newest ChatGPT model; AI complex craters Fri Dec 4 — Nvidia (NVDA) -7.8% intraday to ~$139, AMD -7.5%, Oracle (ORCL) -9.3% to ~$98, CoreWeave (CRWV) -11.9% to ~$48, Microsoft (MSFT) -3.5% to ~$451 as Nasdaq Composite falls ~2%+ intraday",
+          "category": "sector",
+          "note": "WSJ scoop citing people familiar; broad AI-complex selloff Friday with NVDA, AMD, ORCL, CRWV, MSFT all down sharply."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "sector",
+        "mover",
+        "rumor",
+        "earnings",
+        "crypto",
+        "commodity"
+      ]
     }
   ]
 }
