@@ -17517,6 +17517,51 @@
         "crypto",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261205t050829z",
+      "timestamp": "2026-12-05T05:08:29.629Z",
+      "source": "github-actions-sweep",
+      "summary": "Four Fri Dec 4 2026 market-moving items not yet in the feed: Nvidia's seismic NT 10-Q material-weakness filing (first missed 10-Q since 2006, tied to the Huang testimony transcript release), the Dec 4 US stocks market wrap (S&P -1.47%, Nasdaq -2.37%, VIX +17%), the extension of Bitcoin's quantum selloff below $42K triggering a public margin-call cascade (DJT $25M call), and Icahn Enterprises -18.5% on a Bloomberg bondholder-cooperation scoop.",
+      "counts": {
+        "added": 4,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "nvda-nt10q-material-weakness-dec-4-2026",
+          "title": "NVIDIA (NVDA) -7.81% to $138.81 on Fri Dec 4 2026 — files NT 10-Q (first delay since 2006) disclosing material weakness in financial controls and that it 'failed to set an appropriate tone at the top'; House committee releases Huang transcript showing 138 'I do not recall' answers",
+          "category": "mover",
+          "note": "Primary-source SEC NT 10-Q from NVDA on Dec 4 admitting material weakness and tying to the Huang/Puri investigation and the Dec 1–3 Congressional testimony; -7.81% on 1.3x volume."
+        },
+        {
+          "id": "us-stocks-dec-4-nvda-btc-rout-2026",
+          "title": "US stocks Fri Dec 4 2026 — S&P 500 -1.47% to 7,297.07, Nasdaq -2.37% to 24,186.78, Dow -0.77% to 50,760.79 as Nvidia 10-Q delay + Bitcoin plunge below $42K + negative NFP break risk-on narrative; VIX +17.4% to 21.67",
+          "category": "mover",
+          "note": "Dec 4 US equity wrap not yet in the feed; three distinct shocks (NVDA 10-Q, BTC margin cascade, negative NFP) produced a 1.5% S&P move and VIX +17%."
+        },
+        {
+          "id": "btc-crash-dec-4-42k-margin-cascade-2026",
+          "title": "Bitcoin (BTC-USD) breaks $42,000 Fri Dec 4 2026 intraday low ~$41,700 (-16.5% 24h); Ether -10.8% to $1,403; Trump Media (DJT) hit with $25M margin call on $200M Blockchain.com bitcoin-backed loan; Metaplanet may sell ~15% of its 6,600 BTC",
+          "category": "crypto",
+          "note": "Extension of Thu Dec 3 crash to $50,910 — Fri Dec 4 broke $42K intraday and surfaced public margin calls (DJT, Metaplanet). Distinct event from existing Dec 3 item."
+        },
+        {
+          "id": "iep-icahn-creditor-cooperation-dec-4-2026",
+          "title": "Icahn Enterprises (IEP) -18.53% to $2.33 Fri Dec 4 2026 (intraday low $1.97, -31%) — Bloomberg reports bondholders retain Davis Polk & Wardwell and Lazard as cooperation agreement is drafted; $1.4B of 5.25% bonds due May 2027",
+          "category": "mover",
+          "note": "Named single-name mover, -18.5% on Bloomberg creditor-cooperation scoop with tier-1 attribution and primary context (S&P downgrade, bond YTMs, May 2027 wall)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "mover",
+        "macro",
+        "crypto"
+      ]
     }
   ]
 }
