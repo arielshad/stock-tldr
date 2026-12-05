@@ -17562,6 +17562,31 @@
         "macro",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261205t194301z",
+      "timestamp": "2026-12-05T19:43:01.688Z",
+      "source": "github-actions-sweep",
+      "summary": "One add: RBI's 64th MPC (Dec 2–4 2026) delivered a 50bp repo rate hike to 6.00% — biggest single move since Sept 2022 — with CPI running above the 6% upper tolerance. US Dec 4 (NVDA 10-Q delay, BTC -16%, NFP, OpenAI revenue shortfall, IEP, US stocks wrap) already covered in the existing feed; Dec 5 is Saturday so no new US session.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "rbi-mpc-dec-4-2026-50bp-hike-6",
+          "title": "RBI hikes repo rate 50bp to 6.00% on Fri Dec 4 2026 — biggest single hike since Sept 2022; MPC votes 5-1 (Nagesh Kumar 25bp dissent), keeps 'calibrated tightening' stance; FY27 CPI forecast raised to 5.3%, GDP forecast raised to 7.5%; Sensex +429.57 pts to 83,796.94 ends 3-day losing streak after intraday drop to 82,962.25",
+          "category": "macro",
+          "note": "RBI's biggest single hike since Sept 2022; breach of 6% CPI upper tolerance; 5-1 vote; no existing India macro entry in feed; verified from primary RBI press release + 4 secondary sources."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "rates"
+      ]
     }
   ]
 }

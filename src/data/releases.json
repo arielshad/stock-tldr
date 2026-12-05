@@ -1,8 +1,87 @@
 {
-  "generatedAt": "2026-12-05T05:08:29.629Z",
+  "generatedAt": "2026-12-05T19:43:01.688Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "rbi-mpc-dec-4-2026-50bp-hike-6",
+      "categories": [
+        "macro",
+        "rates"
+      ],
+      "title": "RBI hikes repo rate 50bp to 6.00% on Fri Dec 4 2026 — biggest single hike since Sept 2022; MPC votes 5-1 (Nagesh Kumar 25bp dissent), keeps 'calibrated tightening' stance; FY27 CPI forecast raised to 5.3%, GDP forecast raised to 7.5%; Sensex +429.57 pts to 83,796.94 ends 3-day losing streak after intraday drop to 82,962.25",
+      "org": "Reserve Bank of India",
+      "date": "2026-12-04",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "summary": "RBI's MPC raised the repo rate 50bp to 6.00% on Dec 4 — bigger than the 25bp most analysts expected. 5-1 vote, calibrated tightening retained. Sensex +429 pts.",
+      "tickers": [],
+      "tags": [
+        "rbi",
+        "mpc",
+        "india",
+        "repo-rate",
+        "rate-hike",
+        "calibrated-tightening",
+        "sanjay-malhotra",
+        "sensex",
+        "nifty",
+        "em-rates",
+        "inflation"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Repo rate": "6.00% (+50bp from 5.50%)",
+        "SDF rate": "5.75%",
+        "MSF / Bank Rate": "6.25%",
+        "MPC vote": "5-1 (Nagesh Kumar 25bp)",
+        "FY27 CPI forecast": "5.3% (vs 5.2% prior)",
+        "FY27 GDP forecast": "7.5% (vs 7.1% prior)",
+        "October CPI": "6.09% Y/Y",
+        "Sensex close": "83,796.94 (+429.57 pts)",
+        "Nifty 50 close": "25,698.90 (+50.40 pts)"
+      },
+      "explainer": {
+        "tagline": "RBI's 64th MPC surprises with a 50bp hike to 6.00% — biggest single move since Sept 2022 — as October CPI breached the 6% upper tolerance.",
+        "whatIsIt": "The Reserve Bank of India's Monetary Policy Committee, chaired by Governor Sanjay Malhotra, raised the policy repo rate by 50 basis points to 6.00% at its 64th meeting (Dec 2–4, 2026). Consensus had been split between 25bp and 50bp, with ICRA's base case 25bp and SBI Research's 50bp.",
+        "howItWorks": "Five members (Malhotra, Saugata Bhattacharya, Indranil Bhattacharyya, Poonam Gupta, Ram Singh) voted for 50bp; Nagesh Kumar dissented with 25bp. The MPC kept its 'calibrated tightening' stance, with Ram Singh preferring neutral. SDF rate moves to 5.75% and MSF/Bank Rate to 6.25%. The MPC raised its FY27 CPI forecast to 5.3% (from 5.2%) with Q3 CPI projected at 6.3%, and lifted the FY27 GDP forecast to 7.5% (from 7.1%) after Q2 real GDP printed 7.9%.",
+        "whyItMatters": "This is the RBI's biggest single-meeting hike in over four years and comes after October CPI breached the 6% upper tolerance band at 6.09%. The Sensex initially tanked 405 points on the announcement before closing +429.57 at 83,796.94 as bank stocks (ICICI, HDFC Bank, SBI, Axis, Kotak) led a recovery; the Nifty 50 closed +50.40 at 25,698.90. The hike widens the US–India rate differential and reinforces an EM tightening tilt alongside Tokyo's November CPI setup for a BoJ Dec 17–18 hike.",
+        "forWho": "macro / EM rates desks, India equity",
+        "tryIt": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Reserve_Bank_of_India_logo.svg",
+        "alt": "Reserve Bank of India official emblem",
+        "fit": "contain",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "RBI MPC Resolution",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "label": "Governor's Statement",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+        },
+        {
+          "label": "Forbes India Liveblog",
+          "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352"
+        },
+        {
+          "label": "SCC Online Summary",
+          "url": "https://www.scconline.com/blog/post/2026/12/05/rbi-monetary-policy-december-2026-repo-rate-6-percent/"
+        },
+        {
+          "label": "ETV Bharat Market Wrap",
+          "url": "https://www.etvbharat.com/en/business/stock-market-on-december-4-2026-bse-sensex-nifty-rbi-repo-rate-fii-buying-enn26120401032"
+        }
+      ],
+      "reddit": {
+        "title": "RBI shocks with 50bp hike to 6.00% — biggest since Sept 2022; Sensex still closes +429 pts as banks lead relief rally",
+        "body": "India's central bank went big on Friday Dec 4. 5-1 vote inside the MPC, with analyst consensus split between 25bp and 50bp.\n\n* Repo rate +50bp to 6.00% (from 5.50%) — first 50bp move since Sept 2022\n* MPC vote 5-1 (Dr. Nagesh Kumar dissents with 25bp)\n* Stance stays 'calibrated tightening'\n* FY27 CPI forecast raised to 5.3% from 5.2% (Q3 projected 6.3%)\n* FY27 GDP forecast raised to 7.5% from 7.1% — Q2 real GDP printed 7.9%\n* October headline CPI: 6.09% Y/Y — above the 6% upper tolerance band\n\nMarket reaction wasn't straight-line pain:\n\n1. **Initial shock** — Sensex dropped 405 pts to 82,962 and Nifty slid to 25,457 right after the announcement.\n2. **Banks led the rebound** — ICICI, HDFC Bank, SBI, Axis, Kotak all gained; Nifty PSU Bank and Private Bank indices both closed higher.\n3. **Final tape** — Sensex +429.57 to 83,796.94 (ends 3-day losing streak); Nifty 50 +50.40 to 25,698.90.\n\nWhy it matters outside India: widens the US–India rate differential days before the Dec 9–10 FOMC and Dec 17–18 BoJ meeting, stacking an EM tightening tilt right as the US jobs print turned soft.\n\nFull breakdown: [https://stock-tldr.xyz/releases/rbi-mpc-dec-4-2026-50bp-hike-6](https://stock-tldr.xyz/releases/rbi-mpc-dec-4-2026-50bp-hike-6)"
+      },
+      "publishDate": "2026-12-05T19:43:01.688Z"
+    },
     {
       "id": "nvda-nt10q-material-weakness-dec-4-2026",
       "categories": [
