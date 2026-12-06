@@ -17587,6 +17587,30 @@
         "macro",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261206t043854z",
+      "timestamp": "2026-12-06T04:38:54.118Z",
+      "source": "github-actions-sweep",
+      "summary": "Sunday 2026-12-06 04:36 UTC sweep. US markets closed since Friday Dec 4; Fed in blackout for Dec 9-10 FOMC. Scanned Bloomberg/Reuters/CNBC fronts, SEC EDGAR, weekend M&A, OPEC+ follow-through, crypto weekend tape, Trump tariff/China updates, Icahn Enterprises refinancing, Nvidia 10-Q status. Dec 4 slate (NFP -6K miss, NVDA NT 10-Q + material-weakness, BTC break $42K, IEP creditor cooperation, broad risk-off session, OpenAI revenue shortfall) already in feed. No qualifying new items in the last 24h beyond what finalize-sweep already carries.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "equities",
+        "crypto",
+        "mna",
+        "commodity",
+        "regulatory",
+        "rates",
+        "fx"
+      ]
     }
   ]
 }
