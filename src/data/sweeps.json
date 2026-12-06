@@ -17611,6 +17611,37 @@
         "rates",
         "fx"
       ]
+    },
+    {
+      "id": "sweep-20261206t194231z",
+      "timestamp": "2026-12-06T19:42:31.568Z",
+      "source": "github-actions-sweep",
+      "summary": "One qualifying item this sweep: the SEC's $8M civil penalty against Nasdaq (Dec 4) for failing to use Listing Rule 5101 discretion on 55 microcap IPO applications internally flagged as high volatility risk. Weekend/Saturday sweep — markets closed; the other candidate considered (Dec 3 Bitcoin-core post-quantum joint statement) fell just outside the 72h cap at finalize time.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "nasdaq-sec-microcap-ipo-penalty-dec-4-2026",
+          "title": "SEC charges Nasdaq (NDAQ) $8M civil penalty Fri Dec 4 2026 — approved all 55 microcap IPO applications flagged \"high\" volatility risk between Jan 1 2024 and Dec 12 2025 (51 completed listings); Rule 5101 discretion not exercised; censure + cease-and-desist; Nasdaq neither admits nor denies",
+          "category": "regulatory",
+          "note": "First SEC enforcement action against Nasdaq over listing-rule compliance in years; primary source (SEC Release 2026-122) + Reuters/MarketsMedia coverage; distinct from any prior item in the feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "crypto",
+        "earnings",
+        "macro",
+        "mna",
+        "commodity",
+        "article",
+        "video"
+      ]
     }
   ]
 }

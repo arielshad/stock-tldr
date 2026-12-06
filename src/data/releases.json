@@ -1,8 +1,82 @@
 {
-  "generatedAt": "2026-12-06T04:38:54.118Z",
+  "generatedAt": "2026-12-06T19:42:31.568Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "nasdaq-sec-microcap-ipo-penalty-dec-4-2026",
+      "categories": [
+        "regulatory"
+      ],
+      "title": "SEC charges Nasdaq (NDAQ) $8M civil penalty Fri Dec 4 2026 — approved all 55 microcap IPO applications flagged \"high\" volatility risk between Jan 1 2024 and Dec 12 2025 (51 completed listings); Rule 5101 discretion not exercised; censure + cease-and-desist; Nasdaq neither admits nor denies",
+      "org": "Securities and Exchange Commission",
+      "date": "2026-12-04",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "summary": "SEC fines Nasdaq $8M (Release 2026-122, Dec 4) for failing to use Listing Rule 5101 discretion — approved all 55 microcap IPO applications internally flagged as high volatility risk Jan 2024–Dec 2025; 51 completed IPOs. Nasdaq neither admits nor denies.",
+      "tickers": [
+        "NDAQ"
+      ],
+      "metrics": {
+        "Penalty": "$8M civil",
+        "Flagged applications": 55,
+        "Completed IPOs": 51,
+        "Period": "Jan 1 2024 – Dec 12 2025",
+        "Violated statute": "Exchange Act §19(g)(1)"
+      },
+      "importance": "major",
+      "tags": [
+        "sec",
+        "regulatory",
+        "enforcement",
+        "nasdaq",
+        "ndaq",
+        "listing-rule-5101",
+        "microcap",
+        "ipo",
+        "dec-2026"
+      ],
+      "explainer": {
+        "tagline": "SEC fines Nasdaq $8M for rubber-stamping 55 microcap IPOs it had already flagged as high manipulation risk.",
+        "whatIsIt": "The Securities and Exchange Commission announced on Dec 4 2026 that The Nasdaq Stock Market LLC agreed to pay an $8 million civil penalty plus a censure and cease-and-desist order over its handling of microcap IPO listing applications. The action settles charges under Section 19(g)(1) of the Exchange Act for failing to comply with Nasdaq Listing Rule 5101.",
+        "howItWorks": "Between Jan 1 2024 and Dec 12 2025, Nasdaq internally assessed 55 microcap IPO applications as having a \"high\" possibility of volatile trading shortly after IPO — and approved every single one. 51 of the 55 issuers ultimately completed their IPOs. The SEC found that Nasdaq had received information from FINRA and third-party tipsters about possible manipulation risks but did not exercise its discretionary authority under Rule 5101 to deny those listings. Nasdaq neither admits nor denies the findings and adopted interpretive guidance IM-5101-3 in December 2025 to codify denial authority.",
+        "whyItMatters": "First SEC enforcement action against a U.S. exchange over listing-rule compliance in years. SEC Chair Paul Atkins framed exchanges as \"gatekeepers in our system\" that must follow their own rules. The settlement raises the bar for Nasdaq (and by implication NYSE) in gatekeeping small-cap listings — a market where allegations of pump-and-dump activity have been persistent. Nasdaq (NDAQ) called it a dispute over the scope of discretionary authority, not misconduct tied to any specific listed company.",
+        "forWho": "small-cap traders, IPO underwriters, regulatory desks",
+        "tryIt": "https://www.sec.gov/files/litigation/admin/2026/34-107058.pdf"
+      },
+      "image": {
+        "url": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+        "alt": "SEC press release social card",
+        "fit": "cover",
+        "credit": "U.S. Securities and Exchange Commission"
+      },
+      "links": [
+        {
+          "label": "SEC Press Release",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+        },
+        {
+          "label": "SEC Order (PDF)",
+          "url": "https://www.sec.gov/files/litigation/admin/2026/34-107058.pdf"
+        },
+        {
+          "label": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/nasdaq-pay-8-mln-settle-us-sec-charges-over-microcap-ipos"
+        },
+        {
+          "label": "Markets Media Summary",
+          "url": "https://www.marketsmedia.com/?p=161022"
+        },
+        {
+          "label": "NDAQ Quote",
+          "url": "https://finance.yahoo.com/quote/NDAQ"
+        }
+      ],
+      "reddit": {
+        "title": "SEC fines Nasdaq $8M — exchange approved all 55 microcap IPOs it had internally flagged as high manipulation risk (2024–2025)",
+        "body": "The SEC on Friday Dec 4 settled charges that Nasdaq wasn't acting like the gatekeeper it's supposed to be.\n\n* Nasdaq pays $8M civil penalty, accepts censure + cease-and-desist\n* Between Jan 1 2024 and Dec 12 2025, Nasdaq flagged 55 microcap IPO applications as \"high\" risk of volatile trading\n* It approved every single one of them\n* 51 of those 55 companies went on to complete their IPO\n* Violation: Section 19(g)(1) of the Exchange Act for not using Listing Rule 5101 discretion\n\nWhat the SEC said broke down to three things:\n\n1. **Nasdaq had tips.** FINRA and third-party tipsters flagged broker-dealers and possible manipulation on some of these.\n2. **Nasdaq had its own scorecard.** Its internal review tagged all 55 as elevated-volatility risk.\n3. **Nasdaq approved anyway.** No discretionary denial under Rule 5101 on any of them.\n\nNasdaq neither admits nor denies the findings, and frames the case as a disagreement over how much discretion Rule 5101 gives them. In Dec 2025 Nasdaq adopted IM-5101-3 making denial authority explicit.\n\nSEC Chair Paul Atkins: national securities exchanges are \"gatekeepers in our system.\"\n\nFull breakdown: [https://stock-tldr.xyz/releases/nasdaq-sec-microcap-ipo-penalty-dec-4-2026](https://stock-tldr.xyz/releases/nasdaq-sec-microcap-ipo-penalty-dec-4-2026)"
+      },
+      "publishDate": "2026-12-06T19:42:31.568Z"
+    },
     {
       "id": "rbi-mpc-dec-4-2026-50bp-hike-6",
       "categories": [
