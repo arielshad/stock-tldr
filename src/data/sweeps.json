@@ -17642,6 +17642,31 @@
         "article",
         "video"
       ]
+    },
+    {
+      "id": "sweep-20261207t050118z",
+      "timestamp": "2026-12-07T05:01:18.425Z",
+      "source": "github-actions-sweep",
+      "summary": "One new item: Bitcoin rebounds ~7% Sun Dec 6 to ~$46,395 (Mon Asia extends above $47,500) after OpenAI + Anthropic Fri Dec 5 joint statement walks back the AI-cryptography panic that drove last week's crash. Other candidates considered and dropped: Iran tanker strikes near Fujairah Dec 4-5 (oil moved only ~1.3%, didn't clear the ≥2% commodity bar and overlaps a dense existing Iran/Hormuz coverage pattern); Hang Seng Tech Index expansion to 50 constituents effective Dec 7 (structural index change, no clean market move anchor yet); Standard Chartered $100K→$60K target cut Dec 4 (absorbed as context in the BTC rebound item).",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "btc-rebound-ai-encryption-dec-6-2026",
+          "title": "Bitcoin (BTC-USD) rebounds ~7% Sun Dec 6 2026 to ~$46,395 after OpenAI + Anthropic Fri Dec 5 joint statement that AI-discovered cryptography flaws 'aren't an immediate threat to the public' — BTC had tagged ~$40,864 intraday Sat, lowest since Jan 2024; daily RSI dropped below 14 (record low per Miller Tabak); both labs accelerating own post-quantum migration to H1 2027; Mon Dec 7 Asia extending gains above $47,500",
+          "category": "crypto",
+          "note": "Multi-day BTC rebound with a specific named catalyst (OpenAI+Anthropic joint statement) that directly reverses the Dec 3 NSA/quantum-driven crash already in the feed; primary source (Anthropic news page) + CNBC + CoinDesk coverage; weekend-into-Monday move cleared the ≥5% single-name threshold and clears the mover bar."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "crypto",
+        "mover"
+      ]
     }
   ]
 }

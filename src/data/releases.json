@@ -1,8 +1,86 @@
 {
-  "generatedAt": "2026-12-06T19:42:31.568Z",
+  "generatedAt": "2026-12-07T05:01:18.425Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "btc-rebound-ai-encryption-dec-6-2026",
+      "categories": [
+        "crypto",
+        "mover"
+      ],
+      "tickers": [
+        "BTC-USD",
+        "ETH-USD"
+      ],
+      "title": "Bitcoin (BTC-USD) rebounds ~7% Sun Dec 6 2026 to ~$46,395 after OpenAI + Anthropic Fri Dec 5 joint statement that AI-discovered cryptography flaws 'aren't an immediate threat to the public' — BTC had tagged ~$40,864 intraday Sat, lowest since Jan 2024; daily RSI dropped below 14 (record low per Miller Tabak); both labs accelerating own post-quantum migration to H1 2027; Mon Dec 7 Asia extending gains above $47,500",
+      "org": "Spot Bitcoin complex",
+      "date": "2026-12-06",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "summary": "BTC bounces ~7% Sun Dec 6 to ~$46,395 (Mon Asia +8% near $47,500) after OpenAI/Anthropic joint statement Fri Dec 5 says AI-discovered mathematical weaknesses 'have always existed' and don't affect NIST post-quantum standards.",
+      "tags": [
+        "bitcoin",
+        "btc",
+        "crypto",
+        "ai-cryptography",
+        "post-quantum",
+        "openai",
+        "anthropic",
+        "nist",
+        "relief-rally",
+        "oversold",
+        "rsi",
+        "miller-tabak",
+        "standard-chartered",
+        "self-custody",
+        "weekend-move"
+      ],
+      "importance": "major",
+      "metrics": {
+        "BTC (Sun Dec 6 close)": "~$46,395 (+~7% intraday)",
+        "Sat Dec 5 intraday low": "~$40,864 (lowest since Jan 2024)",
+        "Mon Dec 7 Asia (04:59 UTC)": "$47,501.84 (+7.99% day)",
+        "Daily RSI (Sat)": "<14 (most oversold on record per Miller Tabak)",
+        "Leveraged liquidations since Thu NSA warning": "$4.5B+"
+      },
+      "explainer": {
+        "tagline": "Bitcoin recovers ~7% Sunday after OpenAI + Anthropic walk back the AI-cryptography panic",
+        "whatIsIt": "Bitcoin rebounded sharply on Sunday Dec 6 2026 after a brutal week-long sell-off tied to the Thursday Dec 3 NSA/CISA/ONCD joint warning on AI-discovered cryptography weaknesses. OpenAI and Anthropic published a joint statement on Friday Dec 5 clarifying their findings 'aren't an immediate threat to the public' and don't affect NIST's post-quantum standards, which flipped sentiment over the weekend.",
+        "howItWorks": "BTC tagged an intraday low near $40,864 on Saturday Dec 5 — its lowest print since January 2024 — with daily RSI dipping below 14, the most oversold reading on record per Miller Tabak's Matthew Maley. The Anthropic/OpenAI note said each company's unreleased models separately uncovered 'weaknesses in the underlying mathematics' of some legacy internet cryptography, that the issues 'have always existed,' and that both labs are accelerating their own post-quantum migrations to the first half of 2027 while restricting access to the methods. Both companies said they reported the findings to the US government and consulted on disclosure. BTC bounced ~7% on Sunday to close near $46,395 and extended above $47,500 in Asia trading early Monday.",
+        "whyItMatters": "The reversal starts to unwind $4.5B+ in leveraged BTC liquidations racked up since the Thursday NSA warning. Standard Chartered's Geoff Kendrick cut his end-2026 BTC target to $60,000 from $100,000 in a Friday Dec 4 note, citing ~2M BTC in old-style self-custody addresses with exposed public keys as the structural overhang (he kept the long-term bull case with trimmed 2027–2030 targets). BTIG's Jonathan Krinsky flagged the $40,875 low as 'downside exhaustion' and sees a reflex back toward $60K; the trend above remains bearish. Near-term catalysts: Fed FOMC decision Dec 9–10 and November CPI Dec 10.",
+        "forWho": "crypto desks, levered BTC holders, post-quantum security watchers",
+        "tryIt": "https://finance.yahoo.com/quote/BTC-USD"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
+        "alt": "Bitcoin logo over a trading screen in Hong Kong",
+        "fit": "cover",
+        "credit": "Getty Images via CNBC"
+      },
+      "links": [
+        {
+          "label": "Joint Statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        },
+        {
+          "label": "Stan Chart Cut",
+          "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000"
+        },
+        {
+          "label": "BTC-USD Chart",
+          "url": "https://finance.yahoo.com/quote/BTC-USD"
+        }
+      ],
+      "reddit": {
+        "title": "BTC +7% Sunday to ~$46K after OpenAI + Anthropic say the AI-discovered crypto flaws 'aren't an immediate threat' — Saturday low was $40,864, lowest since Jan 2024",
+        "body": "Bitcoin reclaimed most of last week's panic after the two labs behind Thursday's NSA scare said the actual findings don't break anything in the near term.\n\n* Sat Dec 5 intraday low: ~$40,864 — the lowest print since Jan 2024\n* Sun Dec 6 rebound: ~+7% to close around $46,395\n* Mon Dec 7 Asia: above $47,500 (+~8% on the day)\n* Daily RSI tagged <14 Saturday — most oversold reading on record per Miller Tabak\n* ~$4.5B in leveraged BTC liquidations racked up since Thursday's NSA warning\n\nThree things flipped the tape:\n\n1. **Joint statement from OpenAI + Anthropic (Fri Dec 5)** — said unreleased models each found 'weaknesses in the underlying mathematics' that 'have always existed,' don't affect NIST's post-quantum standards, and 'aren't an immediate threat to the public.' Both labs are also pulling their own post-quantum migration into H1 2027.\n2. **Positioning was max-washed** — BTIG's Jonathan Krinsky flagged the $40,875 low as 'downside exhaustion' and sees a reflex back toward $60K; broader trend still bearish.\n3. **Stan Chart reframed the overhang (Fri Dec 4)** — Geoff Kendrick cut end-2026 target to $60K from $100K and halved 2027–2030, but kept the long bull case; risk is at ~2M BTC in self-custody wallets with exposed public keys, not the chain itself.\n\nNext catalysts: FOMC Dec 9–10, Nov CPI Dec 10.\n\nFull breakdown: [https://stock-tldr.xyz/releases/btc-rebound-ai-encryption-dec-6-2026](https://stock-tldr.xyz/releases/btc-rebound-ai-encryption-dec-6-2026)"
+      },
+      "publishDate": "2026-12-07T05:01:18.425Z"
+    },
     {
       "id": "nasdaq-sec-microcap-ipo-penalty-dec-4-2026",
       "categories": [
