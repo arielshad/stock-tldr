@@ -1,8 +1,176 @@
 {
-  "generatedAt": "2026-12-08T00:59:09.991Z",
+  "generatedAt": "2026-12-08T22:52:37.555Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-8-tech-rebound-fed-eve-2026",
+      "categories": [
+        "macro",
+        "mover"
+      ],
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "MSFT",
+        "CRWD",
+        "TSLA"
+      ],
+      "title": "US stocks Tue Dec 8 2026 — S&P 500 +0.48% to 7,257.08, Nasdaq Comp +0.84% to 24,026.10, Dow +0.63% (+318.19 pts) to 50,738.80 as software and cybersecurity rebound into Dec 9–10 FOMC; Microsoft (MSFT) +4%, CrowdStrike (CRWD) +4.8%, Palantir (PLTR) +3.8%, Palo Alto Networks (PANW) +3%; Tesla (TSLA) -0.93% to $364.70 extends SpaceX merger-termination slide; Nvidia (NVDA) -0.9% ahead of Wednesday 10-Q deadline; 10Y Treasury 5.03% (+3bp); WTI crude +0.86% to $82.29; BTC-USD ~$47,500 (-0.4%)",
+      "org": "US Equity Markets",
+      "date": "2026-12-08",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "summary": "US stocks rebound on day 1 of the Dec 9–10 FOMC meeting as software leads. S&P +0.48% to 7,257.08, Nasdaq +0.84% to 24,026.10, Dow +0.63% to 50,738.80. MSFT +4%, CRWD +4.8%; Tesla -0.93% to $364.70; 10Y 5.03% +3bp.",
+      "tags": [
+        "us-stocks",
+        "equities",
+        "sp500",
+        "nasdaq",
+        "dow",
+        "fomc",
+        "fed-week",
+        "software",
+        "cybersecurity",
+        "microsoft",
+        "crowdstrike",
+        "palantir",
+        "palo-alto-networks",
+        "tesla",
+        "nvidia",
+        "treasuries",
+        "10y",
+        "wti"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "7,257.08 (+0.48%)",
+        "Nasdaq Comp": "24,026.10 (+0.84%)",
+        "Dow": "50,738.80 (+0.63%, +318.19 pts)",
+        "10Y yield": "5.03% (+3bp)",
+        "2Y yield": "4.84% (+5bp)",
+        "WTI": "$82.29 (+0.86%)",
+        "BTC-USD": "~$47,500 (-0.4%)",
+        "MSFT": "+4%",
+        "CRWD": "+4.8%",
+        "PLTR": "+3.8%",
+        "PANW": "+3%",
+        "TSLA": "$364.70 (-0.93%)",
+        "NVDA": "-0.9%"
+      },
+      "explainer": {
+        "tagline": "Software leads a Fed-eve bounce: MSFT +4%, CRWD +4.8%; Tesla keeps bleeding; 10Y back up to 5.03%.",
+        "whatIsIt": "US equities snapped a two-session slide on day 1 of the December FOMC meeting. The Nasdaq Composite added 0.84% to 24,026.10, the S&P 500 rose 0.48% to 7,257.08, and the Dow climbed 318.19 points (+0.63%) to 50,738.80. Software and cybersecurity names led — Microsoft +4%, CrowdStrike +4.8%, Palantir +3.8%, Palo Alto Networks +3% — while chip names stayed heavy and Tesla extended its post-SpaceX-break decline.",
+        "howItWorks": "Tesla (TSLA) fell 0.93% to $364.70 (intraday low $351.93) after Monday's 10% drop on the SpaceX merger termination; the day's range was $351.93–$366.54 on 41M shares (vs 36.5M avg). Nvidia (NVDA) closed down ~0.9% ahead of Wednesday's extended 10-Q filing deadline. Rates rose across the curve as the Fed's two-day meeting began — the 10Y Treasury yield gained 3bp to 5.03%, the 2Y 5bp to 4.84%, and the 30Y 4bp to 5.39%. WTI crude snapped a three-day losing streak, settling +0.86% at $82.29/bbl (February Brent +0.96% at $90.75). Bitcoin traded near $47,500, -0.4%.",
+        "whyItMatters": "With a 25bp Fed hike to 4.00–4.25% roughly 95% priced for Wednesday (per fed funds futures cited by CNBC and Eurasia Business News), the Dec 10 SEP, dot plot and Chair Warsh presser carry the actual signal. Software's rebound after Monday's Okta/CrowdStrike/Zscaler drubbing suggests positioning flipped quickly on names unrelated to the NVDA and TSLA single-stock stories. Tesla has now shed ~$223B in market value this week, per WSJ data cited by Eurasia Business News.",
+        "forWho": "US equity traders, Fed watchers, software/cyber desks",
+        "tryIt": "https://www.google.com/finance/quote/.INX:INDEXSP"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108566618-1796755443162-108566618-1796755386392-gettyimages-2308330154-NUBANK_NYSE.jpg?v=1796755453",
+        "alt": "Traders on the floor of the New York Stock Exchange",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "CNBC Dec 8 Close",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "Eurasia BN",
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+        },
+        {
+          "label": "Motley Fool Midday",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks Tue Dec 8: Nasdaq +0.84%, S&P +0.48%, Dow +0.63% into Fed decision eve — software leads (MSFT +4%, CRWD +4.8%), Tesla keeps slipping",
+        "body": "Snap-back day one of FOMC week. Software/cyber bid hard after Monday's beating; Tesla and chips remained heavy; the 10Y pushed back up to 5.03% as the Fed's two-day meeting kicked off.\n\n* S&P 500 7,257.08 (+0.48%)\n* Nasdaq Comp 24,026.10 (+0.84%)\n* Dow 50,738.80 (+0.63%, +318.19 pts)\n* 10Y 5.03% (+3bp); 2Y 4.84% (+5bp)\n* WTI +0.86% to $82.29; BTC-USD ~$47,500 (-0.4%)\n\nSingle-name drivers:\n\n1. **Software/cyber snap-back** — Microsoft +4%, CrowdStrike +4.8%, Palantir +3.8%, Palo Alto Networks +3% after Monday's Okta/CRWD/ZS rout.\n2. **Tesla (TSLA) $364.70 (-0.93%)** — intraday low $351.93; ~$223B of market cap wiped this week per WSJ after the SpaceX merger break.\n3. **Nvidia (NVDA) -0.9%** — Wednesday is the extended 10-Q filing deadline.\n\nNext catalysts: FOMC decision + SEP + dot plot Wed Dec 10 (25bp hike to 4.00–4.25% ~95% priced); Chair Warsh presser; Nvidia 10-Q filing deadline Wed.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-8-tech-rebound-fed-eve-2026](https://stock-tldr.xyz/releases/us-stocks-dec-8-tech-rebound-fed-eve-2026)"
+      },
+      "publishDate": "2026-12-08T22:52:37.555Z"
+    },
+    {
+      "id": "us-trade-deficit-oct-2026-dec-8",
+      "categories": [
+        "macro"
+      ],
+      "title": "US October 2026 trade deficit widens 15.0% to $120.3B — BEA/Census Dec 8 2026 release shows goods deficit $150.3B (+$14.6B) and services surplus $30.0B (-$1.2B); exports $331.4B (+2.8%) vs imports $451.6B (+5.8%, +$24.8B) led by capital goods / AI hardware; Vietnam deficit $33.7B, Taiwan $25.3B, EU gap narrows to $10.8B; real goods deficit +6.7% to $128.0B; prints wider than ~$119.3B Reuters consensus",
+      "org": "Bureau of Economic Analysis",
+      "date": "2026-12-08",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "summary": "US October trade deficit widens 15.0% to $120.3B from a revised $104.5B in September — tops $119.3B consensus. Imports jump $24.8B (+5.8%) led by capital goods and AI-related hardware; goods deficit $150.3B (+$14.6B).",
+      "tags": [
+        "trade-deficit",
+        "trade-balance",
+        "bea",
+        "census",
+        "october-2026",
+        "imports",
+        "exports",
+        "ai-hardware",
+        "capital-goods",
+        "vietnam",
+        "taiwan",
+        "eu",
+        "macro"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Oct trade deficit": "$120.3B (+$15.7B M/M, +15.0%)",
+        "Sep revised deficit": "$104.5B",
+        "Goods deficit": "$150.3B (+$14.6B)",
+        "Services surplus": "$30.0B (-$1.2B)",
+        "Exports": "$331.4B (+2.8%)",
+        "Imports": "$451.6B (+5.8%, +$24.8B)",
+        "Consensus": "~$119.3B",
+        "Real goods deficit": "$128.0B (+6.7%)",
+        "Vietnam deficit": "$33.7B",
+        "Taiwan deficit": "$25.3B",
+        "EU deficit": "$10.8B"
+      },
+      "explainer": {
+        "tagline": "US trade gap widens to $120.3B in October as imports jump $24.8B on capital goods and AI hardware.",
+        "whatIsIt": "The U.S. Bureau of Economic Analysis and Census Bureau released October 2026 International Trade in Goods and Services at 8:30 a.m. ET Dec 8 2026. The deficit widened 15.0% ($15.7B) to $120.3 billion from a revised $104.5 billion in September, overshooting the ~$119.3B Reuters consensus. Exports rose 2.8% ($9.1B) to $331.4B while imports rose 5.8% ($24.8B) to $451.6B — the biggest monthly import jump of 2026.",
+        "howItWorks": "The goods deficit expanded $14.6B to $150.3B; the services surplus narrowed $1.2B to $30.0B. The BEA attributes most of the import surge to capital goods — particularly computer hardware and semiconductors tied to AI buildout — alongside higher oil and tariff-related front-loading cited by downstream coverage. Bilateral gaps widened with Vietnam to $33.7B and Taiwan to $25.3B, while the deficit with the EU narrowed to $10.8B. In real (inflation-adjusted) terms, the goods deficit rose 6.7% to $128.0B. Year-to-date Jan–Oct, the overall deficit is down $10.3B (1.3%) vs 2025.",
+        "whyItMatters": "The print is a direct drag on Q4 GDP tracking — real imports grew faster than real exports — and reinforces the structural tension between US corporate AI capex and the tariff / reshoring policy mix. It lands the morning before the Fed's Dec 9–10 decision; markets largely shrugged (S&P +0.48%). The 19-month-high headline and widening Taiwan/Vietnam bilateral gaps keep tariff policy in the Dec 10 Warsh-Treasury-USTR crosshairs.",
+        "forWho": "macro desks, FX traders, trade-policy analysts",
+        "tryIt": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bea-final-logo-blue-backing.png",
+        "alt": "US Bureau of Economic Analysis logo",
+        "fit": "contain"
+      },
+      "links": [
+        {
+          "label": "BEA Release",
+          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        },
+        {
+          "label": "Full Release PDF",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-trade-deficit-widens-120-141014122.html"
+        },
+        {
+          "label": "Anews",
+          "url": "https://www.anews.com.tr/economy/2026/12/08/us-trade-deficit-jumps-15-to-1203b-in-oct-as-tech-imports-surge"
+        }
+      ],
+      "reddit": {
+        "title": "US October trade deficit widens 15% to $120.3B — biggest import jump of 2026 on AI hardware; tops $119.3B consensus",
+        "body": "BEA/Census October 2026 International Trade release, out 8:30 a.m. ET Dec 8. Imports surged $24.8B — the biggest monthly jump of 2026 — led by capital goods tied to AI buildout.\n\n* Trade deficit $120.3B vs revised $104.5B in September (+$15.7B, +15.0%)\n* Goods deficit $150.3B (+$14.6B); services surplus $30.0B (-$1.2B)\n* Exports $331.4B (+2.8%); imports $451.6B (+5.8%)\n* Reuters consensus was ~$119.3B\n* Real goods deficit $128.0B (+6.7%)\n* Bilateral: Vietnam gap $33.7B, Taiwan $25.3B; EU narrows to $10.8B\n* YTD Jan–Oct: deficit -$10.3B (-1.3%) vs 2025\n\nWhy it matters:\n\n1. **Direct Q4 GDP drag** — real imports outran real exports.\n2. **AI capex vs tariff policy tension** — capital-goods and chip imports are driving the widening even as tariffs are still being front-loaded.\n3. **Dec 9–10 FOMC backdrop** — the print landed the morning Fed policymakers began meeting; equities still finished green (S&P +0.48%).\n\nNext catalysts: FOMC decision + dot plot Wed Dec 10; November CPI next week.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-trade-deficit-oct-2026-dec-8](https://stock-tldr.xyz/releases/us-trade-deficit-oct-2026-dec-8)"
+      },
+      "publishDate": "2026-12-08T22:52:37.555Z"
+    },
     {
       "id": "tsla-spcx-merger-terminated-dec-7-2026",
       "categories": [

@@ -17703,6 +17703,38 @@
         "fx",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261208t225237z",
+      "timestamp": "2026-12-08T22:52:37.555Z",
+      "source": "github-actions-sweep",
+      "summary": "Two items from Tue Dec 8 2026: (1) US stocks rebound into Fed-decision eve with S&P +0.48% / Nasdaq +0.84% as software and cyber lead (MSFT +4%, CRWD +4.8%) while Tesla extends its SpaceX-break slide; (2) BEA/Census October trade deficit widens 15% to $120.3B, biggest monthly import jump of 2026 on AI hardware and capital goods.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-8-tech-rebound-fed-eve-2026",
+          "title": "US stocks Tue Dec 8 2026 — S&P 500 +0.48% to 7,257.08, Nasdaq Comp +0.84% to 24,026.10, Dow +0.63% (+318.19 pts) to 50,738.80 as software and cybersecurity rebound into Dec 9–10 FOMC; Microsoft (MSFT) +4%, CrowdStrike (CRWD) +4.8%, Palantir (PLTR) +3.8%, Palo Alto Networks (PANW) +3%; Tesla (TSLA) -0.93% to $364.70 extends SpaceX merger-termination slide; Nvidia (NVDA) -0.9% ahead of Wednesday 10-Q deadline; 10Y Treasury 5.03% (+3bp); WTI crude +0.86% to $82.29; BTC-USD ~$47,500 (-0.4%)",
+          "category": "macro",
+          "note": "Distinct from existing Dec 7 item — Tuesday's close follows Monday's -1.02% S&P drop and shows a software-led rebound on day 1 of the FOMC meeting with CRWD/PANW/PLTR tape flipping green."
+        },
+        {
+          "id": "us-trade-deficit-oct-2026-dec-8",
+          "title": "US October 2026 trade deficit widens 15.0% to $120.3B — BEA/Census Dec 8 2026 release shows goods deficit $150.3B (+$14.6B) and services surplus $30.0B (-$1.2B); exports $331.4B (+2.8%) vs imports $451.6B (+5.8%, +$24.8B) led by capital goods / AI hardware; Vietnam deficit $33.7B, Taiwan $25.3B, EU gap narrows to $10.8B; real goods deficit +6.7% to $128.0B; prints wider than ~$119.3B Reuters consensus",
+          "category": "macro",
+          "note": "Primary BEA/Census macro print released 8:30 a.m. ET Dec 8; +15.0% MoM widening to $120.3B, tops Reuters ~$119.3B consensus; largest monthly import jump of the year on capital-goods/AI hardware."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "mover",
+        "sector"
+      ]
     }
   ]
 }
