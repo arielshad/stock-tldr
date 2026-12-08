@@ -17667,6 +17667,42 @@
         "crypto",
         "mover"
       ]
+    },
+    {
+      "id": "sweep-20261208t005909z",
+      "timestamp": "2026-12-08T00:59:09.991Z",
+      "source": "github-actions-sweep",
+      "summary": "Two Dec 7 items: Tesla/SpaceX terminate merger talks (TSLA -10.36% to $368.12; Tesla 8-K confirms Special Committee dissolved) and the broad Dec 7 US equity sell-off into Dec 9–10 FOMC (S&P -1.02%, Nasdaq -1.49%, VIX 23.26). No qualifying new items from Dec 5–6 weekend; Dec 6 BTC rebound already in feed as btc-rebound-ai-encryption-dec-6-2026.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "tsla-spcx-merger-terminated-dec-7-2026",
+          "title": "Tesla (TSLA) -10.36% to $368.12 on Mon Dec 7 2026 — Tesla and SpaceX terminate merger discussions after special committees cannot agree on valuation; Tesla 8-K Item 8.01 says Tesla Special Committee dissolved and advisor engagements terminated; SpaceX (SPCX) -2.89%; CNBC reports talks included a 10–30% premium on Tesla stock but sides could not agree in that range",
+          "category": "mna",
+          "note": "SEC-filed 8-K + >10% move on $1T+ mega-cap qualifies as major; wall-of-coverage Reuters/CNBC/WaPo/Yahoo."
+        },
+        {
+          "id": "us-stocks-dec-7-tesla-nvda-slide-fed-week-2026",
+          "title": "US stocks Mon Dec 7 2026 — S&P 500 -1.02% to 7,222.54, Nasdaq Comp -1.49% to 23,826.04, Dow -0.67% to 50,420.61 as Tesla (TSLA) -10.36% to $368.12 on SpaceX merger termination and Nvidia (NVDA) -5.72% to $130.87 lead chip-and-growth selldown into Dec 9–10 FOMC; Russell 2000 -1.72% to 2,725.26; VIX +7.34% to 23.26; PHLX Semi Index -3.96% after -6.40% Friday; 10Y Treasury 5.01% (-7bp); WTI crude -2.30% to $81.24",
+          "category": "macro",
+          "note": "Broad market -1%+ session with VIX blow-out and semis -4% into Fed decision; distinct from Dec 4 session already in feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mna",
+        "mover",
+        "macro",
+        "earnings",
+        "crypto",
+        "fx",
+        "commodity"
+      ]
     }
   ]
 }

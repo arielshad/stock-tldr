@@ -1,8 +1,166 @@
 {
-  "generatedAt": "2026-12-07T05:01:18.425Z",
+  "generatedAt": "2026-12-08T00:59:09.991Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "tsla-spcx-merger-terminated-dec-7-2026",
+      "categories": [
+        "mna",
+        "mover"
+      ],
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "title": "Tesla (TSLA) -10.36% to $368.12 on Mon Dec 7 2026 — Tesla and SpaceX terminate merger discussions after special committees cannot agree on valuation; Tesla 8-K Item 8.01 says Tesla Special Committee dissolved and advisor engagements terminated; SpaceX (SPCX) -2.89%; CNBC reports talks included a 10–30% premium on Tesla stock but sides could not agree in that range",
+      "org": "Tesla",
+      "date": "2026-12-07",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "summary": "Tesla and SpaceX end combination talks after special committees fail to agree on terms including valuation. TSLA -10.36% to $368.12; SPCX -2.89%. Tesla 8-K confirms Special Committee dissolved and advisors terminated.",
+      "tags": [
+        "mna",
+        "merger-terminated",
+        "tesla",
+        "spacex",
+        "elon-musk",
+        "special-committee",
+        "valuation",
+        "8-k",
+        "mega-cap",
+        "ev",
+        "space"
+      ],
+      "importance": "major",
+      "metrics": {
+        "TSLA": "$368.12 (-10.36%)",
+        "SPCX": "-2.89%",
+        "Talks premium range (reported)": "10%–30% on TSLA",
+        "Filing": "Tesla 8-K Item 8.01 (Dec 7 2026)"
+      },
+      "explainer": {
+        "tagline": "Tesla and SpaceX call off merger talks; TSLA crashes 10% as special committees walk away over valuation.",
+        "whatIsIt": "Tesla and SpaceX publicly ended discussions about a potential business combination on Monday Dec 7 2026. Tesla filed an 8-K (Item 8.01, 'Other Events') disclosing that the special committees of both companies were unable to agree on terms, including valuation. The Tesla Special Committee has been dissolved and the engagements of its advisors terminated. SpaceX filed separately saying it 'will continue to focus on executing its stand-alone strategy and mission.'",
+        "howItWorks": "Per Tesla's 8-K: 'The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination.' CNBC, citing sources familiar, reports the talks contemplated a premium of 10–30% on TSLA but the two sides could not agree within that range. Musk had recused himself from the committee negotiations.",
+        "whyItMatters": "TSLA fell 10.36% to $368.12 and was the second-heaviest single-stock drag on the S&P 500 Monday (behind NVDA). SPCX fell 2.89%. The Street had partially priced a near-term tie-up since early-October disclosure of the committees — unwinding that bid reset expectations. Baird's Ben Kallo told CNBC 'I don't think it's over yet' and the Tesla statement notes a deal 'could still happen at one point.' Kalshi tickets betting on a merger lost value.",
+        "forWho": "mega-cap event-driven traders, TSLA holders, M&A arb",
+        "tryIt": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108315896-1780491649482-gettyimages-1175168392-AFP_1LB3WB.jpeg?v=1781036537&w=1920&h=1080",
+        "alt": "Elon Musk at a public event, used to illustrate Tesla and SpaceX ending merger talks",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Tesla 8-K (SEC EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "label": "CNBC: Termination",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
+        },
+        {
+          "label": "Kalshi Angle",
+          "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
+        }
+      ],
+      "reddit": {
+        "title": "Tesla and SpaceX terminate merger talks — TSLA -10.36% to $368.12, SpaceX -2.89% as valuation gap kills the deal",
+        "body": "Tesla filed an 8-K Monday Dec 7 disclosing that merger talks with SpaceX are over. The Tesla Special Committee has been dissolved and its advisors terminated.\n\n* TSLA closed $368.12, -10.36% on the session\n* SPCX -2.89%\n* Tesla 8-K Item 8.01 quote: special committees \"have been unable to reach agreement on the terms, including among other things, with respect to valuation\"\n* CNBC sources: talks contemplated a 10–30% premium on Tesla stock; sides could not agree in that range\n* SpaceX separate filing: \"will continue to focus on executing its stand-alone strategy and mission\"\n\nWhy it broke:\n\n1. **Valuation gap** — the committees could not land on a combined-entity valuation. Musk had recused himself from negotiations.\n2. **Street had priced in a tie-up** — disclosure of special committees on SpaceX's October earnings call had TSLA bid on merger optionality; today unwinds that premium.\n3. **Not necessarily dead** — Tesla's statement notes a deal \"could still happen at one point.\" Baird's Ben Kallo told CNBC \"I don't think it's over yet.\"\n\nNext catalysts: Fed decision Wed Dec 9–10; any renewed SpaceX / Tesla engagement in H1 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/tsla-spcx-merger-terminated-dec-7-2026](https://stock-tldr.xyz/releases/tsla-spcx-merger-terminated-dec-7-2026)"
+      },
+      "publishDate": "2026-12-08T00:59:09.991Z"
+    },
+    {
+      "id": "us-stocks-dec-7-tesla-nvda-slide-fed-week-2026",
+      "categories": [
+        "macro",
+        "mover"
+      ],
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "TSLA",
+        "NVDA"
+      ],
+      "title": "US stocks Mon Dec 7 2026 — S&P 500 -1.02% to 7,222.54, Nasdaq Comp -1.49% to 23,826.04, Dow -0.67% to 50,420.61 as Tesla (TSLA) -10.36% to $368.12 on SpaceX merger termination and Nvidia (NVDA) -5.72% to $130.87 lead chip-and-growth selldown into Dec 9–10 FOMC; Russell 2000 -1.72% to 2,725.26; VIX +7.34% to 23.26; PHLX Semi Index -3.96% after -6.40% Friday; 10Y Treasury 5.01% (-7bp); WTI crude -2.30% to $81.24",
+      "org": "US Equity Markets",
+      "date": "2026-12-07",
+      "url": "https://stockmarketwatch.com/digest/2026-12-07",
+      "summary": "US stocks sell off ahead of the Dec 9–10 Fed decision. S&P -1.02%, Nasdaq -1.49%, Dow -0.67%, Russell 2000 -1.72%. Tesla -10% on SpaceX merger termination; Nvidia -5.7% ahead of 10-Q filing deadline; semis -4%.",
+      "tags": [
+        "us-stocks",
+        "equities",
+        "sp500",
+        "nasdaq",
+        "dow",
+        "russell-2000",
+        "vix",
+        "semis",
+        "sox",
+        "fomc",
+        "fed-week",
+        "tesla",
+        "nvidia",
+        "treasuries",
+        "10y",
+        "wti"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "7,222.54 (-1.02%)",
+        "Nasdaq Comp": "23,826.04 (-1.49%)",
+        "Dow": "50,420.61 (-0.67%, -340.18 pts)",
+        "Russell 2000": "2,725.26 (-1.72%)",
+        "VIX": "23.26 (+7.34%)",
+        "PHLX Semi Index": "-3.96% (after -6.40% Fri)",
+        "10Y yield": "5.01% (-7bp)",
+        "WTI": "$81.24 (-2.30%)",
+        "TSLA": "$368.12 (-10.36%)",
+        "NVDA": "$130.87 (-5.72%)"
+      },
+      "explainer": {
+        "tagline": "Risk-off to open Fed week: Tesla -10% on called-off SpaceX deal, Nvidia -5.7% ahead of 10-Q deadline, VIX back above 23.",
+        "whatIsIt": "US equities fell across the board Monday as traders de-risked ahead of the Wednesday Dec 9–10 FOMC decision. The Nasdaq Composite led lower at -1.49% to 23,826.04, the S&P 500 fell 1.02% to 7,222.54, and the Dow dropped 340.18 points (-0.67%) to 50,420.61. Russell 2000 lagged at -1.72% to 2,725.26 and the VIX climbed 7.34% to 23.26. Chips extended Friday's rout: the PHLX Semiconductor Index fell another 3.96% after a 6.40% drop Dec 4.",
+        "howItWorks": "Two single-name catalysts anchored the move. Tesla (TSLA) fell 10.36% to $368.12 after Tesla and SpaceX filed 8-Ks ending merger discussions; Nvidia (NVDA) fell 5.72% to $130.87 as a Wednesday 10-Q deadline looms following its Dec 4 NT 10-Q material-weakness disclosure. Software was also hit — Okta -8.61%, CrowdStrike -8.17%, Zscaler -7.78%. The 10Y Treasury yield slipped 7bp to 5.01% as rates-sensitive flows ran the opposite direction of equities. WTI crude fell 2.30% to $81.24.",
+        "whyItMatters": "With a 25bp Fed move widely expected Dec 9–10 (Kalshi-traded ~97% probability of a hike per CNBC), the reaction function is in the dot plot, SEP, and Chair Warsh presser rather than the headline decision. A VIX above 23 and semis down >10% in two sessions signal positioning is unwinding into the print. Tesla alone cost the S&P 500 roughly 10bp today; NVDA remained the single biggest drag.",
+        "forWho": "US equity traders, Fed watchers, vol desks, semis analysts",
+        "tryIt": "https://www.google.com/finance/quote/.INX:INDEXSP"
+      },
+      "image": {
+        "url": "https://cdncache.nyc3.digitaloceanspaces.com/images/digest/2026-12-07__indices-compare.png",
+        "alt": "US indices comparison chart for Dec 7 2026 showing broad sell-off into Fed week",
+        "fit": "contain"
+      },
+      "links": [
+        {
+          "label": "Stock Market Watch",
+          "url": "https://stockmarketwatch.com/digest/2026-12-07"
+        },
+        {
+          "label": "Closing Report",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+        },
+        {
+          "label": "247 Wall St",
+          "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+        },
+        {
+          "label": "Tesla 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks Mon Dec 7: Nasdaq -1.49%, S&P -1.02%, Dow -0.67% into Fed week — Tesla -10% on SpaceX merger break, Nvidia -5.7% ahead of 10-Q deadline",
+        "body": "Risk-off to open FOMC week. Tesla and semis led the slide; 10Y yield slipped as rates-sensitive flows bid duration.\n\n* S&P 500 7,222.54 (-1.02%)\n* Nasdaq Comp 23,826.04 (-1.49%)\n* Dow 50,420.61 (-0.67%, -340.18 pts)\n* Russell 2000 2,725.26 (-1.72%)\n* VIX 23.26 (+7.34%)\n* PHLX Semi Index -3.96% (after -6.40% Friday)\n* 10Y Treasury 5.01% (-7bp); WTI -2.30% to $81.24\n\nSingle-name drivers:\n\n1. **Tesla (TSLA) -10.36% to $368.12** — Tesla and SpaceX filed 8-Ks terminating merger discussions over a valuation gap. Tesla Special Committee dissolved.\n2. **Nvidia (NVDA) -5.72% to $130.87** — Wednesday is the 10-Q filing deadline after the Dec 4 NT 10-Q material-weakness disclosure. NVDA was the single biggest S&P drag.\n3. **Cyber / software hammered** — Okta -8.61%, CrowdStrike -8.17%, Zscaler -7.78%.\n\nNext catalysts: FOMC decision + SEP + dot plot Wed Dec 10 (25bp hike ~97% priced per Kalshi); Chair Warsh presser.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-7-tesla-nvda-slide-fed-week-2026](https://stock-tldr.xyz/releases/us-stocks-dec-7-tesla-nvda-slide-fed-week-2026)"
+      },
+      "publishDate": "2026-12-08T00:59:09.991Z"
+    },
     {
       "id": "btc-rebound-ai-encryption-dec-6-2026",
       "categories": [
