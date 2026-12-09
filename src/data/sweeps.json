@@ -17735,6 +17735,30 @@
         "mover",
         "sector"
       ]
+    },
+    {
+      "id": "sweep-20261209t082446z",
+      "timestamp": "2026-12-09T08:24:46.523Z",
+      "source": "github-actions-sweep",
+      "summary": "Overnight window (Dec 8 US close to Dec 9 ~03:00 ET) was quiet ahead of the Dec 9-10 FOMC decision. One verified addition: Casey's (CASY) Q2 FY27 earnings released after close Dec 8 with a FY27 EBITDA guidance raise.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "casy-q2-fy27-earnings-dec-8-2026",
+          "title": "Casey's (CASY) Q2 FY27 — EPS $5.95 beats, inside SSS +4.0%, raises FY27 EBITDA guide to +10-12%",
+          "category": "earnings",
+          "note": "Casey's General Stores Q2 FY27 earnings release Dec 8 after close — primary-source confirmed via IR, inside SSS +4.0%, EBITDA guide raised to +10-12%."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings"
+      ]
     }
   ]
 }
