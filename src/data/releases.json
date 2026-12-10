@@ -1,8 +1,345 @@
 {
-  "generatedAt": "2026-12-09T08:24:46.523Z",
+  "generatedAt": "2026-12-10T02:03:48.468Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "fomc-dec-2026-25bp-hike-dec-9",
+      "categories": [
+        "macro",
+        "rates"
+      ],
+      "title": "FOMC December 2026 — hikes 25bp to 4.00–4.25% on unanimous 12-0 vote (Wed Dec 9 2026); SEP median dot shows two more 2027 hikes to 4.6% as Warsh keeps 'ample reserves' framework and drops 'accumulation of more information' language from the statement",
+      "org": "Federal Reserve",
+      "date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "summary": "Fed raises target range to 4.00–4.25% in a 12-0 vote; IOER up to 4.15% and primary credit to 4.25% effective Dec 10; 2027 median dot 4.625% implies two more hikes; core PCE projected at 2.7% and GDP at 2.5%.",
+      "tags": [
+        "fomc",
+        "rate-hike",
+        "monetary-policy",
+        "warsh",
+        "sep",
+        "dot-plot",
+        "ample-reserves",
+        "december-fomc",
+        "rates"
+      ],
+      "importance": "seismic",
+      "tickers": [
+        "^TNX",
+        "^GSPC"
+      ],
+      "metrics": {
+        "Target range": "4.00–4.25% (+25bp)",
+        "Vote": "12-0 unanimous",
+        "IOER": "4.15% (eff. Dec 10)",
+        "Primary credit rate": "4.25% (eff. Dec 10)",
+        "ON RRP": "4.00% (limit $160B/counterparty/day)",
+        "2026 median dot": "4.1%",
+        "2027 median dot": "4.6% (implies +2 hikes)",
+        "2028 median dot": "4.1%",
+        "Longer run median": "3.4%",
+        "2027 core PCE": "2.7%",
+        "2027 unemployment": "4.2%",
+        "2027 real GDP": "2.5%"
+      },
+      "explainer": {
+        "tagline": "Second rate hike of 2026 lifts the target range to 4.00–4.25% with a unanimous vote and a dot plot signalling two more increases in 2027.",
+        "whatIsIt": "The Federal Open Market Committee delivered a widely expected 25bp hike at its Dec 8–9 meeting, taking the federal funds target range to 4.00–4.25%. The statement called economic activity 'expanding at a strong pace' with 'strong' productivity growth and 'robust' capital investment, and said 'inflation remains elevated.' The Committee framed the move as helping 'support a timely return of inflation to the Committee's 2 percent goal.'",
+        "howItWorks": "The vote was 12-0 with no dissents. The Board set the interest rate on reserve balances at 4.15% and raised the primary credit rate to 4.25%, both effective Dec 10. Standing ON RRP operations stay offered at 4.00% with a $160B per-counterparty daily limit. The new Summary of Economic Projections puts the 2026 median fed funds midpoint at 4.1%, 2027 at 4.6% (implying two more 25bp hikes), 2028 at 4.1% and the longer-run rate at 3.4%. Median 2027 core PCE is 2.7%, unemployment 4.2% and real GDP 2.5%. The statement dropped October's 'accumulation of more information' phrase.",
+        "whyItMatters": "The hike confirms the hawkish repricing that built through November's hot CPI/PPI and Oct FOMC minutes, and the SEP endorses two more 2027 hikes versus market pricing that had been closer to one. Chair Kevin Warsh framed the moves as 'removing accommodation' rather than restrictive, which traders read as leaving the door open to further action without committing. Long-end Treasury yields fell after the release as traders digested the already-aggressive 2027 path.",
+        "forWho": "rates traders, macro desks",
+        "tryIt": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+        "alt": "Marriner S. Eccles Federal Reserve Board Building in Washington, DC",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "FOMC Statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "label": "Implementation Note",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        },
+        {
+          "label": "SEP Release",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+        },
+        {
+          "label": "SEP Projections Table",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+        },
+        {
+          "label": "Fox Business Recap",
+          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        },
+        {
+          "label": "Kiplinger Live Updates",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        }
+      ],
+      "reddit": {
+        "title": "FOMC hikes 25bp to 4.00–4.25% — unanimous 12-0, dot plot now sees TWO more 2027 hikes to 4.625%",
+        "body": "Fed just delivered the hike markets were pricing in, plus a hawkish 2027 dot plot.\n\n* Target range **4.00–4.25%** (+25bp) — IOER 4.15%, primary credit 4.25% (effective Dec 10)\n* Vote **12-0 unanimous**, zero dissents\n* 2026 median dot 4.1%, **2027 median 4.625%** (implies 2 more hikes), 2028 4.1%, longer run 3.4%\n* 2027 projections: core PCE 2.7%, unemployment 4.2%, real GDP 2.5%\n* Dropped the October statement's 'accumulation of more information' language\n\nThree takeaways:\n\n1. **Hawkish projections, dovish tone** — Warsh framed the moves as 'removing accommodation' rather than restrictive, but the 2027 dot adds a second hike versus most pre-meeting expectations.\n2. **No dissents** — Governor Cook and President Hammack, who dissented at the Oct hold, fell in line after the 2-of-3 hot inflation prints since.\n3. **Curve reaction** — long-end yields FELL after the release as traders digested an already-priced 2027 path; S&P 500 closed essentially flat after a 1.4% intraday swing.\n\nNext catalysts: FOMC minutes Jan 7 2027, then the next FOMC Jan 27–28 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/fomc-dec-2026-25bp-hike-dec-9](https://stock-tldr.xyz/releases/fomc-dec-2026-25bp-hike-dec-9)"
+      },
+      "publishDate": "2026-12-10T02:03:48.468Z"
+    },
+    {
+      "id": "us-stocks-dec-9-fed-hike-swing-close-2026",
+      "categories": [
+        "macro",
+        "mover"
+      ],
+      "title": "US stocks Wed Dec 9 2026 — S&P 500 +0.01% to 7,258.07, Nasdaq Comp +0.16% to 24,063.38, Dow -0.01% to 50,735.17 close essentially flat after a 1.4% intraday swing on the FOMC 25bp hike; Micron (MU) +11% as CHIPS Act buyback restriction expires; long-end Treasury yields fall post-decision; BTC-USD rallies 6.5% back above $50,000 for the first time since Dec 4",
+      "org": "US Equity Markets",
+      "date": "2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "summary": "US stocks reversed a sharp intraday drop to close near flat on Fed day. S&P 500 was down 1.4% intraday before recovering; Micron +11% on buyback restriction expiry; long-end yields fell after the hike; BTC rallied 6.5% above $50K.",
+      "tags": [
+        "us-stocks",
+        "fed-day",
+        "fomc",
+        "intraday-reversal",
+        "micron",
+        "buyback",
+        "bitcoin",
+        "10y-yield"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "MU",
+        "BTC-USD"
+      ],
+      "metrics": {
+        "S&P 500": "+0.01% to 7,258.07",
+        "Nasdaq Comp": "+0.16% to 24,063.38",
+        "Dow": "-0.01% (-3.63) to 50,735.17",
+        "S&P intraday low": "-1.4%",
+        "Nasdaq intraday low": "-1.5%",
+        "Micron (MU)": "+11%",
+        "10Y Treasury pre-decision": "4.985% (-2bp)",
+        "BTC-USD": "~+6.5% back above $50,000"
+      },
+      "explainer": {
+        "tagline": "Fed-day session reverses a sharp drop to close essentially unchanged as long-end yields fall and Micron leads on CHIPS Act buyback-restriction expiry.",
+        "whatIsIt": "US equities swung violently on FOMC day. The S&P 500 was down as much as 1.4% intraday before recovering to close at 7,258.07 (+0.01%); the Nasdaq Composite dipped 1.5% intraday then closed +0.16% at 24,063.38; the Dow was down about 1.2% at the lows and finished -3.63 points at 50,735.17. Bank and retail shares were weakest after the statement; software and chip names led the bounce.",
+        "howItWorks": "The Fed hiked 25bp to 4.00–4.25% as expected but the new dot plot projected two more 2027 hikes versus one that had been priced in. Long-end Treasury yields fell after the release (the 10Y was 4.985% pre-decision, down ~2bp), which helped contain the equity selloff. Micron (MU) jumped about 11% on the day that its CHIPS Act direct-funding agreement restriction expired, allowing the company to resume large open-market buybacks against a $35.16B authorization. Bitcoin rallied 6.5% to trade back above $50,000, the first time there since Dec 4's quantum-fears washout.",
+        "whyItMatters": "The flat close masks how hawkish the SEP was — even with two more hikes now in the median 2027 dot, long-end yields fell, suggesting bond markets think two hikes caps the cycle. A full round-trip on the chip tape with Micron bid up on the buyback 'all-clear' underlines how rate-sensitive the AI complex still is after Nvidia's 10-Q troubles and the BTC quantum slide. Dec 9 after hours set up more volatility with Broadcom and Adobe reporting.",
+        "forWho": "US equity traders, rate-watchers",
+        "tryIt": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108567648-17968464742026-12-09t191119z_2088336719_rc2i4papdrti_rtrmadp_0_usa-markets-fed.jpeg?v=1796846493&w=1920&h=1080",
+        "alt": "Trader on the NYSE floor watches the Federal Reserve rate decision on screen",
+        "fit": "cover",
+        "credit": "CNBC/Reuters"
+      },
+      "links": [
+        {
+          "label": "CNBC Live Blog",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "Stocktitan Market Today",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        },
+        {
+          "label": "Fox Business Fed Recap",
+          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        },
+        {
+          "label": "Kiplinger Live Updates",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        }
+      ],
+      "reddit": {
+        "title": "Stocks swing wild on Fed day — S&P 500 -1.4% intraday, closes essentially flat; Micron +11% as CHIPS Act buyback restriction expires",
+        "body": "Wednesday was a whippy Fed-day session that ended almost exactly where it started.\n\n* S&P 500 **+0.01% to 7,258.07** (intraday low -1.4%)\n* Nasdaq Comp **+0.16% to 24,063.38** (intraday low -1.5%)\n* Dow **-3.63 pts (-0.01%) to 50,735.17** (intraday down ~1.2%)\n* Micron (MU) **+11%** on CHIPS Act buyback restriction expiry\n* 10Y Treasury 4.985% pre-decision; long-end yields fell AFTER the hike\n* BTC-USD rallied **+6.5%** back above $50,000, first time there since Dec 4\n\nWhat drove the round-trip:\n\n1. **Fed delivered the hike but projected two more in 2027** — SEP median 2027 dot moved to 4.625% from one hike previously priced in.\n2. **Long-end yields FELL post-decision** — bond market read the hawkish dots as near-terminal rather than the start of a longer cycle, which capped the stock selloff.\n3. **Micron buyback catalyst** — $35.16B repurchase authorization was pre-approved; today was the first day the CHIPS Act direct-funding restriction allowed it.\n\nNext catalysts: Broadcom (AVGO) + Adobe (ADBE) earnings after Wed close, then CPI Fri Dec 11 and FOMC minutes Jan 7.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-9-fed-hike-swing-close-2026](https://stock-tldr.xyz/releases/us-stocks-dec-9-fed-hike-swing-close-2026)"
+      },
+      "publishDate": "2026-12-10T02:03:48.468Z"
+    },
+    {
+      "id": "avgo-q4-fy26-earnings-dec-9-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Broadcom (AVGO) Q4 FY26 (Wed Dec 9 2026 after close) — record revenue $35.4B (+97% Y/Y), AI semiconductor revenue $22.3B (+245% Y/Y, 63% of mix), non-GAAP EPS $3.91 (+101%) beats ~$3.85 est; infrastructure software $8.9B (+28%); free cash flow $13.3B (38% of revenue); FY26 revenue $106.5B (+67%); Q1 FY27 guide $38.7B (~+100% Y/Y) with AI semi $26.0B; board authorizes up to $20B buyback through Dec 31 2027 and raises quarterly dividend 11% to $0.72/sh",
+      "org": "Broadcom",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "summary": "Broadcom Q4 revenue $35.4B (+97% Y/Y) and AI semi $22.3B (+245%) beat; EPS $3.91 tops ~$3.85 est. FY26 revenue $106.5B. Q1 FY27 guide $38.7B with AI semi $26B; $20B buyback authorization through 2027; dividend +11% to $0.72/sh.",
+      "tags": [
+        "earnings",
+        "eps-beat",
+        "revenue-beat",
+        "ai-chips",
+        "semis",
+        "buyback",
+        "dividend-raise",
+        "guidance-raise",
+        "q4-fy26",
+        "custom-asic"
+      ],
+      "importance": "major",
+      "tickers": [
+        "AVGO",
+        "NVDA",
+        "AMD"
+      ],
+      "metrics": {
+        "Revenue": "$35.4B (+97% Y/Y)",
+        "AI semi revenue": "$22.3B (+245% Y/Y, 63% of mix)",
+        "Infrastructure software": "$8.9B (+28% Y/Y)",
+        "Non-GAAP EPS": "$3.91 (+101% Y/Y, vs ~$3.85 est)",
+        "GAAP diluted EPS": "$3.22 (+85%)",
+        "Free cash flow": "$13.3B (38% of revenue)",
+        "FY26 revenue": "$106.5B (+67%)",
+        "Q1 FY27 revenue guide": "~$38.7B (~+100% Y/Y)",
+        "Q1 FY27 AI semi guide": "$26.0B",
+        "Q1 FY27 non-GAAP op margin": "~66%",
+        "Buyback authorization": "up to $20B through Dec 31 2027",
+        "Quarterly dividend": "$0.72/sh (+11%)"
+      },
+      "explainer": {
+        "tagline": "AVGO prints a record Q4 with AI semi revenue up 245% Y/Y, guides Q1 to $38.7B and authorizes a $20B buyback.",
+        "whatIsIt": "Broadcom reported fiscal Q4 (quarter ended Nov 1 2026) revenue of $35.4B, up 97% year over year and above the ~$34.9B consensus and the company's own $34.8B guidance. AI semiconductor revenue of $22.3B grew 245% Y/Y and represented 63% of total revenue. Infrastructure software was $8.9B, up 28% as VMware normalizes into its new mix. Non-GAAP EPS of $3.91 beat the ~$3.85 estimate and rose 101% Y/Y; GAAP diluted EPS was $3.22.",
+        "howItWorks": "Free cash flow was $13.3B, or 38% of revenue — the custom AI ASIC franchise (hyperscaler accelerators plus switching silicon) continues to print cash while software runs at ~70% operating margin. Fiscal year 2026 revenue totalled $106.5B (+67%). The Q1 FY27 guide calls for about $38.7B of revenue (+~100% Y/Y) with AI semi revenue of $26.0B and non-GAAP operating margin of ~66%. The board authorized up to $20B of share repurchases through Dec 31 2027 and raised the quarterly dividend 11% to $0.72/sh, payable Dec 31 to holders of record Dec 21.",
+        "whyItMatters": "AVGO's AI semi outperformance versus its own prior $21.7B guide widens the gap between custom-silicon accelerators and merchant GPUs at a moment when Nvidia is working through a 10-Q delay and a material-weakness disclosure. The $26B AI semi guide for Q1 implies hyperscaler orderbooks are still accelerating, not plateauing. The $20B repurchase authorization is the largest in AVGO history and lands on a day the broader market was already bid on buyback relief (Micron +11%).",
+        "forWho": "chip-sector traders, mega-cap growth PMs",
+        "tryIt": "https://finance.yahoo.com/quote/AVGO"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Broadcom_Headquarters_San_Jose.jpg/1280px-Broadcom_Headquarters_San_Jose.jpg",
+        "alt": "Broadcom Inc. headquarters campus in San Jose, California",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K (Exhibit 99)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Stocktitan Release",
+          "url": "https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-lwpc49w5bb65.html"
+        },
+        {
+          "label": "Quartz Earnings Recap",
+          "url": "https://qz.com/broadcom-ai-chip-revenue-tripled-earnings-outlook-120926"
+        },
+        {
+          "label": "6ix.com Earnings Release",
+          "url": "https://6ix.com/news/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend"
+        },
+        {
+          "label": "AVGO Chart",
+          "url": "https://finance.yahoo.com/quote/AVGO"
+        }
+      ],
+      "reddit": {
+        "title": "Broadcom (AVGO) Q4: revenue $35.4B (+97% YoY), AI semi $22.3B (+245%), guides Q1 to $38.7B and authorizes $20B buyback",
+        "body": "Broadcom's Q4 blew out guidance and the setup for 2027 keeps getting bigger.\n\n* Revenue **$35.4B (+97% YoY)** — above the $34.9B consensus and company's $34.8B guide\n* AI semiconductor revenue **$22.3B (+245% YoY)** — 63% of total mix\n* Non-GAAP EPS **$3.91** beats $3.85 est, up 101% YoY\n* Infrastructure software **$8.9B (+28%)**; FCF $13.3B (38% of revenue)\n* FY26 total revenue **$106.5B (+67%)**\n* Q1 FY27 guide **$38.7B** (~+100% YoY) with AI semi **$26.0B**\n* Board authorizes **$20B buyback** through Dec 31 2027; dividend raised 11% to $0.72/sh\n\nThree things that matter:\n\n1. **AI semi re-accelerates** — $22.3B tops the $21.7B prior guide and the $26B Q1 call implies hyperscaler orderbooks are still ramping, not peaking.\n2. **Software is still a growth engine** — $8.9B at ~28% growth means VMware's integration has fully baked in without the margin drag many expected.\n3. **Capital return pivots** — the $20B authorization is Broadcom's largest and lands the same day Micron's CHIPS Act buyback window opened — the entire chip sector is bid on buybacks.\n\nNext catalysts: Q1 FY27 report late Feb 2027, CES AI keynotes in Jan 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/avgo-q4-fy26-earnings-dec-9-2026](https://stock-tldr.xyz/releases/avgo-q4-fy26-earnings-dec-9-2026)"
+      },
+      "publishDate": "2026-12-10T02:03:48.468Z"
+    },
+    {
+      "id": "adbe-q4-fy26-earnings-dec-9-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Adobe (ADBE) Q4 FY26 (Wed Dec 9 2026 after close) — record revenue $6.87B (+11% Y/Y, +10% cc) beats ~$6.83B est; non-GAAP EPS $6.38 beats ~$6.33 est and GAAP EPS $4.80; total ending ARR $28.10B (+9.5% Y/Y, BELOW the ~10.2% FY26 target) with Creativity subscription revenue $3.01B (+6%); RPO $23.36B (cRPO 66%); FY26 AI-first revenue tops $450M (>3x Y/Y); FY27 guide revenue $27.90–$28.10B and non-GAAP EPS $28.00–$28.20 with Creativity revenue roughly flat; shares fall after-hours on ARR miss",
+      "org": "Adobe",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "summary": "Adobe Q4 revenue $6.87B (+11% Y/Y) and non-GAAP EPS $6.38 beat, but total ARR $28.10B grew just 9.5% vs ~10.2% target. FY27 guide Rev $27.9–28.1B and EPS $28–28.20; Creativity revenue expected roughly flat. Shares fall AH.",
+      "tags": [
+        "earnings",
+        "eps-beat",
+        "revenue-beat",
+        "arr-miss",
+        "creative-cloud",
+        "ai-first",
+        "q4-fy26",
+        "guidance",
+        "software"
+      ],
+      "importance": "major",
+      "tickers": [
+        "ADBE"
+      ],
+      "metrics": {
+        "Revenue": "$6.87B (+11% Y/Y, +10% cc, vs ~$6.83B est)",
+        "Non-GAAP EPS": "$6.38 (vs ~$6.33 est)",
+        "GAAP EPS": "$4.80",
+        "Total ending ARR": "$28.10B (+9.5% Y/Y; below ~10.2% target)",
+        "Creativity Q4 revenue": "$3.01B (+6% Y/Y)",
+        "Creativity FY26 revenue": "$11.89B (+9% Y/Y)",
+        "RPO": "$23.36B (cRPO 66%)",
+        "FY26 revenue": "$26.64B (+12% as reported / +11% cc)",
+        "FY26 AI-first revenue": ">$450M (>3x Y/Y)",
+        "FY27 revenue guide": "$27.90–$28.10B",
+        "FY27 non-GAAP EPS guide": "$28.00–$28.20",
+        "FY27 Creativity guide": "roughly flat",
+        "FY27 AI-first target": ">$850M",
+        "Q1 FY27 revenue guide": "$7.30–$7.35B"
+      },
+      "explainer": {
+        "tagline": "Adobe beats on revenue and EPS but ARR grows 9.5% versus the ~10.2% target and FY27 Creativity revenue is guided roughly flat, sending shares lower after hours.",
+        "whatIsIt": "Adobe reported fiscal Q4 (quarter ended Nov 27 2026) revenue of $6.87B, up 11% year-over-year and above the ~$6.83B consensus. Non-GAAP EPS of $6.38 beat the ~$6.33 estimate; GAAP EPS was $4.80. Total ending ARR was $28.10B, up 9.5% year-over-year — short of the roughly 10.2% target Adobe had held to earlier in the year. The release called it 'record revenue' but management acknowledged 'ARR growth fell short.'",
+        "howItWorks": "Creativity subscription revenue was $3.01B in Q4 (+6%) and $11.89B for FY26 (+9%). RPO was $23.36B with current RPO at 66% of the total. FY26 AI-first revenue — which Adobe defines as subscription, credit-plan, and enterprise-license revenue from AI-native offerings — topped $450M, more than tripling Y/Y. Adobe guided FY27 revenue to $27.90–$28.10B and non-GAAP EPS to $28.00–$28.20 on a 53-week year (the extra week adds ~$520M). FY27 Creativity revenue is guided to roughly flat with Productivity high-single-digit and CXO low-double-digit growth; ending ARR growth is guided to about 3% (reclassified basis). Q1 FY27 revenue is guided to $7.30–$7.35B. AI-first revenue is targeted at over $850M for FY27.",
+        "whyItMatters": "The ARR miss and flat Creativity outlook crystallize the bull/bear debate — is Adobe losing freelance and SMB creators to Gen-AI-native tools (Figma, Canva, Runway), or merely routing demand through freemium? Management chose the second framing; the market's after-hours reaction leaned the first way. The $850M FY27 AI-first bar is the number traders will track quarter-to-quarter to judge whether Adobe's native AI offerings can offset the stall in classic Creative Cloud expansion.",
+        "forWho": "software sector equity PMs, growth-fund managers",
+        "tryIt": "https://finance.yahoo.com/quote/ADBE"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Adobe_Corporate_logo.svg/1280px-Adobe_Corporate_logo.svg.png",
+        "alt": "Adobe Inc. corporate logo",
+        "fit": "contain",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K (Exhibit 99)",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+        },
+        {
+          "label": "Tikr Recap",
+          "url": "https://www.tikr.com/blog/adobe-nasdaq-adbe-stock-dips-despite-beating-consensus-estimates-in-fiscal-q4"
+        },
+        {
+          "label": "Earnings Release PDF (Adobe IR)",
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+        },
+        {
+          "label": "Earnings Call Script (Adobe IR)",
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/c3w546yjthg.pdf"
+        },
+        {
+          "label": "ADBE Chart",
+          "url": "https://finance.yahoo.com/quote/ADBE"
+        }
+      ],
+      "reddit": {
+        "title": "Adobe (ADBE) Q4: revenue $6.87B beat, EPS $6.38 beat — but ARR grew only 9.5% vs 10.2% target, Creativity guided flat for FY27",
+        "body": "Adobe put up a revenue and EPS beat but the ARR miss and the FY27 Creativity guide sent shares lower after-hours.\n\n* Revenue **$6.87B (+11% YoY, +10% cc)** beats ~$6.83B est\n* Non-GAAP EPS **$6.38** beats ~$6.33 est; GAAP EPS $4.80\n* Total ending ARR **$28.10B (+9.5% YoY)** — below the roughly 10.2% target Adobe had held to\n* Creativity Q4 revenue **$3.01B (+6%)**; FY26 Creativity $11.89B (+9%)\n* FY26 AI-first revenue tops **$450M** (>3x YoY)\n* FY27 guide: revenue **$27.90–$28.10B**, non-GAAP EPS **$28.00–$28.20**, 53-week year\n* FY27 Creativity revenue guided **roughly flat**; AI-first target >$850M\n\nThe story in three bullets:\n\n1. **ARR growth decelerated to 9.5%** — below the 10.2% bar management had defended all year. The release acknowledged 'ARR growth fell short.'\n2. **Creativity is flat in FY27** — the historical growth engine stalls; Productivity (high single digits) and CXO (low double digits) have to carry the segment story.\n3. **AI-first is real but small** — $450M in FY26 to >$850M FY27 is fast growth, but still ~3% of total revenue — not yet enough to offset classic Creative Cloud deceleration.\n\nNext catalysts: Q1 FY27 report mid-March 2027, Adobe MAX 2027 keynotes.\n\nFull breakdown: [https://stock-tldr.xyz/releases/adbe-q4-fy26-earnings-dec-9-2026](https://stock-tldr.xyz/releases/adbe-q4-fy26-earnings-dec-9-2026)"
+      },
+      "publishDate": "2026-12-10T02:03:48.468Z"
+    },
     {
       "id": "casy-q2-fy27-earnings-dec-8-2026",
       "categories": [

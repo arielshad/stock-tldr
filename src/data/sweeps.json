@@ -17759,6 +17759,51 @@
       "coverage": [
         "earnings"
       ]
+    },
+    {
+      "id": "sweep-20261210t020348z",
+      "timestamp": "2026-12-10T02:03:48.468Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 9 2026 was a seismic Fed day: 25bp hike to 4.00-4.25% on a unanimous 12-0 vote with a hawkish SEP pointing to two more 2027 hikes. Added the FOMC decision, the choppy-but-flat US equity close, Broadcom's blowout Q4 (AI semi +245% Y/Y) and Adobe's Q4 beat marred by an ARR miss and a flat FY27 Creativity guide.",
+      "counts": {
+        "added": 4,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "fomc-dec-2026-25bp-hike-dec-9",
+          "title": "FOMC December 2026 — hikes 25bp to 4.00–4.25% on unanimous 12-0 vote (Wed Dec 9 2026); SEP median dot shows two more 2027 hikes to 4.6% as Warsh keeps 'ample reserves' framework and drops 'accumulation of more information' language from the statement",
+          "category": "macro",
+          "note": "Primary-source Fed statement + SEP: 25bp hike to 4.00-4.25%, 12-0 vote, 2027 median dot 4.6% implies two more hikes. Seismic by inclusion scale (FOMC day)."
+        },
+        {
+          "id": "us-stocks-dec-9-fed-hike-swing-close-2026",
+          "title": "US stocks Wed Dec 9 2026 — S&P 500 +0.01% to 7,258.07, Nasdaq Comp +0.16% to 24,063.38, Dow -0.01% to 50,735.17 close essentially flat after a 1.4% intraday swing on the FOMC 25bp hike; Micron (MU) +11% as CHIPS Act buyback restriction expires; long-end Treasury yields fall post-decision; BTC-USD rallies 6.5% back above $50,000 for the first time since Dec 4",
+          "category": "macro",
+          "note": "Fed-day close recap with 1.4% intraday swing and Micron +11% on buyback restriction expiry."
+        },
+        {
+          "id": "avgo-q4-fy26-earnings-dec-9-2026",
+          "title": "Broadcom (AVGO) Q4 FY26 (Wed Dec 9 2026 after close) — record revenue $35.4B (+97% Y/Y), AI semiconductor revenue $22.3B (+245% Y/Y, 63% of mix), non-GAAP EPS $3.91 (+101%) beats ~$3.85 est; infrastructure software $8.9B (+28%); free cash flow $13.3B (38% of revenue); FY26 revenue $106.5B (+67%); Q1 FY27 guide $38.7B (~+100% Y/Y) with AI semi $26.0B; board authorizes up to $20B buyback through Dec 31 2027 and raises quarterly dividend 11% to $0.72/sh",
+          "category": "earnings",
+          "note": "AVGO Q4 revenue $35.4B (+97% Y/Y), AI semi $22.3B (+245%), $20B buyback, dividend raised — primary-source 8-K/exhibit 99."
+        },
+        {
+          "id": "adbe-q4-fy26-earnings-dec-9-2026",
+          "title": "Adobe (ADBE) Q4 FY26 (Wed Dec 9 2026 after close) — record revenue $6.87B (+11% Y/Y, +10% cc) beats ~$6.83B est; non-GAAP EPS $6.38 beats ~$6.33 est and GAAP EPS $4.80; total ending ARR $28.10B (+9.5% Y/Y, BELOW the ~10.2% FY26 target) with Creativity subscription revenue $3.01B (+6%); RPO $23.36B (cRPO 66%); FY26 AI-first revenue tops $450M (>3x Y/Y); FY27 guide revenue $27.90–$28.10B and non-GAAP EPS $28.00–$28.20 with Creativity revenue roughly flat; shares fall after-hours on ARR miss",
+          "category": "earnings",
+          "note": "ADBE Q4 beats but ARR grows only 9.5% vs 10.2% target; FY27 Creativity guide roughly flat; stock down AH — primary-source 8-K."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "rates",
+        "earnings",
+        "mover"
+      ]
     }
   ]
 }
