@@ -17804,6 +17804,57 @@
         "earnings",
         "mover"
       ]
+    },
+    {
+      "id": "sweep-20261211t050429z",
+      "timestamp": "2026-12-11T05:04:29.170Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 10 2026 was a seismic one-day equity selloff: Nov CPI landed at +3.7% Y/Y headline with core reaccelerating to +2.9% a day after the Fed hiked, and Nscale paused its Anthropic-linked West Virginia AI campus, dragging CAT -7.77%. Also captured: Birkenstock -23.05% on soft FY27 guide and Costco's Q1 FY27 beat dulled by one-time items.",
+      "counts": {
+        "added": 5,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-10-cpi-ai-capex-rout-2026",
+          "title": "US stocks Thu Dec 10 2026 — S&P 500 -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -1,586 pts on hot CPI + Nscale AI capex pause",
+          "category": "mover",
+          "note": "Seismic: broad index moves >1%, primary-sourced (BLS CPI, FOMC Dec 9 statement, Nscale statement), wall-of-coverage."
+        },
+        {
+          "id": "us-cpi-nov-2026-dec-10",
+          "title": "US November 2026 CPI (Thu Dec 10 2026, 8:30 a.m. ET) — headline -0.1% M/M, +3.7% Y/Y; core +0.2% M/M, +2.9% Y/Y as gasoline -8.6% offsets +0.4% shelter",
+          "category": "macro",
+          "note": "Major macro release; first clean CPI since shutdown data gap; core reacceleration keeps Jan hike alive."
+        },
+        {
+          "id": "cat-nscale-monarch-pause-dec-10-2026",
+          "title": "Caterpillar (CAT) -7.77% to $530.20 on Thu Dec 10 2026 — Nscale pauses Anthropic-linked Monarch West Virginia AI campus pending $30B+ project financing",
+          "category": "mover",
+          "note": "Major mover + sector: CAT -7.77% and clearest single-name AI-capex read in the Dec 10 rout."
+        },
+        {
+          "id": "birk-q4-fy26-earnings-dec-10-2026",
+          "title": "Birkenstock (BIRK) FY26 results (Thu Dec 10 2026 premarket) — rev €2.35B (+15% CC) beats, FY27 guide just 5–6% CC growth sends stock -23.05%",
+          "category": "earnings",
+          "note": "Major: -23.05% single-day move on a named catalyst (FY27 guide cut from 15% to 5–6% CC growth)."
+        },
+        {
+          "id": "cost-q1-fy27-earnings-dec-10-2026",
+          "title": "Costco (COST) Q1 FY27 (Thu Dec 10 2026 after close) — net sales $74.36B (+12.7%), reported EPS $5.66 (+25.8%, incl $0.73 one-time), adj EPS $4.93 in line",
+          "category": "earnings",
+          "note": "Major earnings print from mega-cap staples; earnings-quality twist from IEEPA tariff refunds."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "mover",
+        "earnings",
+        "sector"
+      ]
     }
   ]
 }

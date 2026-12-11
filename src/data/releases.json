@@ -1,8 +1,381 @@
 {
-  "generatedAt": "2026-12-10T02:03:48.468Z",
+  "generatedAt": "2026-12-11T05:04:29.170Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-10-cpi-ai-capex-rout-2026",
+      "categories": [
+        "mover",
+        "macro"
+      ],
+      "title": "US stocks Thu Dec 10 2026 — S&P 500 -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -1,586 pts on hot CPI + Nscale AI capex pause",
+      "org": "U.S. equity markets",
+      "date": "2026-12-10",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+      "summary": "Worst session since early November. November CPI printed +3.7% Y/Y with core at 2.9% a day after the Fed hiked, and Nscale paused its $45B West Virginia AI campus, taking down CAT -7.77% and NVDA -5.46%.",
+      "tags": [
+        "us-stocks",
+        "selloff",
+        "cpi",
+        "fomc-hangover",
+        "ai-capex",
+        "nscale",
+        "nvda",
+        "cat",
+        "birk",
+        "risk-off"
+      ],
+      "importance": "seismic",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "NVDA",
+        "CAT"
+      ],
+      "metrics": {
+        "S&P 500": "7,046.57 (-2.91%, -211.50)",
+        "Nasdaq Comp": "23,334.34 (-3.03%, -729.04)",
+        "Dow": "49,148.59 (-3.13%, -1,586.58)",
+        "NVDA": "-5.46%",
+        "CAT": "-7.77%",
+        "BIRK": "-23.05%",
+        "10Y yield": "~4.92%",
+        "Gold": "-2.25% to ~$3,716"
+      },
+      "explainer": {
+        "tagline": "Hot core CPI + Nscale's AI data center pause broke the tape — Dow -1,587 pts, chips and industrials led the slide.",
+        "whatIsIt": "Thursday Dec 10 2026 was the worst day for US stocks since early November. The S&P 500 shed 2.91%, the Nasdaq Composite 3.03%, and the Dow lost 1,586.58 points for a 3.13% drop.",
+        "howItWorks": "At 8:30 a.m. ET BLS reported November CPI headline -0.1% M/M but +3.7% Y/Y, with core at +0.2% M/M and +2.9% Y/Y — up from 2.6% Y/Y in September. That landed a day after the FOMC hiked 25bp to 4.00–4.25%. Hours later Nscale said it would ramp down work at its Anthropic-linked Monarch Compute Campus in West Virginia pending financing, triggering an AI-industrial rotation: CAT -7.77% to $530.20, NVDA -5.46% (also digesting its delayed 10-Q and material-weakness disclosure), BIRK -23.05% on a soft FY27 guide, and the Dow's 1,586-point drop.",
+        "whyItMatters": "The combination punctured two pillars at once: hot core inflation reinforced the Fed's new hiking stance and reopened the door to another move in January, while the Nscale pause put a question mark over the AI buildout order book that had been anchoring industrials, utilities, and semicap. Gold -2.25%, 10Y ~4.92%, utilities were the only major sector up.",
+        "forWho": "macro traders, AI-capex watchers, equity index desks",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://www.stocktitan.net/img/articles/stock-market-today-live-december-10-2026-cover3.webp",
+        "alt": "NYSE trading floor on Dec 10 2026 as stocks fall sharply on CPI and AI capex worries",
+        "fit": "cover",
+        "credit": "Stocktitan"
+      },
+      "links": [
+        {
+          "label": "Fool Market Wrap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+        },
+        {
+          "label": "Stocktitan Dec 10 Recap",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+        },
+        {
+          "label": "BLS Nov CPI",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        },
+        {
+          "label": "Nasdaq Comp Chart",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC"
+        }
+      ],
+      "reddit": {
+        "title": "Dow -1,587, S&P 500 -2.91%, Nasdaq -3.03% — hot CPI + Nscale AI data center pause gut the tape",
+        "body": "Thursday Dec 10 was the worst session for US stocks in weeks. Two separate shocks hit before lunch:\n\n* S&P 500 7,046.57 (-2.91%, -211.50)\n* Nasdaq Composite 23,334.34 (-3.03%, -729.04)\n* Dow 49,148.59 (-3.13%, -1,586.58 points)\n* CAT -7.77%, NVDA -5.46%, BIRK -23.05%\n* 10Y yield ~4.92%, Gold -2.25%\n\nWhat broke:\n\n1. **Hot core CPI** — November headline -0.1% M/M but +3.7% Y/Y; core +0.2% M/M, +2.9% Y/Y (vs 2.6% in September). Lands one day after the Fed hiked 25bp to 4.00–4.25% on Dec 9.\n2. **Nscale pauses Monarch** — Nscale said it is ramping down construction on its Anthropic-linked West Virginia AI campus pending project financing. CAT (2GW of gensets on order) led industrials lower.\n3. **NVDA 10-Q** — the chipmaker filed its delayed quarterly report with material-weakness language still in play.\n\nNext catalysts: CPI aftermath into the Jan FOMC, Oracle Q2 FY27 earnings (Dec 14).\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-10-cpi-ai-capex-rout-2026](https://stock-tldr.xyz/releases/us-stocks-dec-10-cpi-ai-capex-rout-2026)"
+      },
+      "publishDate": "2026-12-11T05:04:29.170Z"
+    },
+    {
+      "id": "us-cpi-nov-2026-dec-10",
+      "categories": [
+        "macro"
+      ],
+      "title": "US November 2026 CPI (Thu Dec 10 2026, 8:30 a.m. ET) — headline -0.1% M/M, +3.7% Y/Y; core +0.2% M/M, +2.9% Y/Y as gasoline -8.6% offsets +0.4% shelter",
+      "org": "Bureau of Labor Statistics",
+      "date": "2026-12-10",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "summary": "First normal CPI print since the shutdown data gap. Headline fell on an 8.6% gasoline drop, but core accelerated to 2.9% Y/Y (from 2.6% in September) as shelter rose 0.4% M/M. Fed hiked 25bp a day earlier.",
+      "tags": [
+        "cpi",
+        "inflation",
+        "shelter",
+        "gasoline",
+        "core-cpi",
+        "us-macro",
+        "bls",
+        "fomc-aftermath"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^TNX"
+      ],
+      "metrics": {
+        "Headline M/M": "-0.1% SA",
+        "Headline Y/Y": "+3.7% NSA",
+        "Core M/M": "+0.2% SA",
+        "Core Y/Y": "+2.9%",
+        "Shelter M/M": "+0.4% SA",
+        "Food M/M": "+0.5% SA",
+        "Gasoline M/M": "-8.6% SA"
+      },
+      "explainer": {
+        "tagline": "Headline cooled on gasoline but core reaccelerated to 2.9% Y/Y — the first clean CPI since the shutdown data gap.",
+        "whatIsIt": "The Bureau of Labor Statistics released the Consumer Price Index for November 2026 at 8:30 a.m. ET on Thu Dec 10 2026, the first release with a standard 12-month comparison since the government-shutdown-related gap in October data.",
+        "howItWorks": "On a seasonally-adjusted basis, all-items prices fell 0.1% in November, the first monthly decline since June, driven by an 8.6% drop in the gasoline index. Food rose 0.5%. Over the 12 months, headline was +3.7%. Core CPI (ex food and energy) rose 0.2% M/M after three months at 0.3% or more, with the 12-month rate at +2.9% — up from +2.6% in September. Shelter rose 0.4% M/M (3.7% Y/Y) after +0.3% in October; rent +0.2% and owners' equivalent rent +0.3%.",
+        "whyItMatters": "The print lands one day after the FOMC hiked 25bp to 4.00–4.25%. Core sticking at 2.9% Y/Y with shelter re-firming keeps a January hike on the table and complicates the Fed's inflation-returning-to-target narrative. Equities sold off hard: S&P 500 -2.91%, Dow -1,586, with AI-capex names leading the slide.",
+        "forWho": "macro traders, rates desks, Fed watchers",
+        "tryIt": "https://www.bls.gov/news.release/cpi.t01.htm"
+      },
+      "image": {
+        "url": "https://www.bls.gov/images/bls_emblem_2016.png",
+        "alt": "Bureau of Labor Statistics emblem",
+        "fit": "contain",
+        "credit": "U.S. Bureau of Labor Statistics"
+      },
+      "links": [
+        {
+          "label": "CPI Summary",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "label": "CPI PDF",
+          "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
+        },
+        {
+          "label": "CPI Release Schedule",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        },
+        {
+          "label": "Fool Market Reaction",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+        },
+        {
+          "label": "10Y Yield Chart",
+          "url": "https://finance.yahoo.com/quote/%5ETNX"
+        }
+      ],
+      "reddit": {
+        "title": "US Nov CPI — headline -0.1% M/M, +3.7% Y/Y; core +0.2% M/M and 2.9% Y/Y (up from 2.6%) one day after the Fed hiked",
+        "body": "BLS's Nov CPI, released 8:30 a.m. ET Thursday Dec 10, is the first clean print since the shutdown data gap. Headline fell on gasoline, but core heated up:\n\n* Headline: -0.1% M/M SA; +3.7% Y/Y\n* Core (ex food/energy): +0.2% M/M; +2.9% Y/Y (vs +2.6% in Sept)\n* Shelter: +0.4% M/M; +3.7% Y/Y\n* Gasoline: -8.6% M/M (-11.3% NSA)\n* Food at home: +0.5% M/M\n\nKey drivers:\n\n1. **Gasoline collapse masked a firmer core** — the 8.6% gasoline drop pulled the headline negative, but core accelerated for the third straight month.\n2. **Shelter re-firmed** — rent +0.2%, OER +0.3%; the 3.7% 12-month shelter gain is the fastest print in months.\n3. **Fed just hiked** — Powell took rates 25bp higher to 4.00–4.25% on Wednesday Dec 9. Sticky core keeps a January follow-up alive.\n\nNext catalysts: PPI (Dec), Jan FOMC (Jan 27–28).\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-cpi-nov-2026-dec-10](https://stock-tldr.xyz/releases/us-cpi-nov-2026-dec-10)"
+      },
+      "publishDate": "2026-12-11T05:04:29.170Z"
+    },
+    {
+      "id": "cat-nscale-monarch-pause-dec-10-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "Caterpillar (CAT) -7.77% to $530.20 on Thu Dec 10 2026 — Nscale pauses Anthropic-linked Monarch West Virginia AI campus pending $30B+ project financing",
+      "org": "Caterpillar Inc.",
+      "date": "2026-12-10",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+      "summary": "Nscale said it is ramping down construction at its Monarch Compute Campus in West Virginia — the site supplying Anthropic's $45B compute deal — while it closes financing. CAT fell 7.77%; $3.4B of generators are tied to the site.",
+      "tags": [
+        "cat",
+        "nscale",
+        "anthropic",
+        "ai-capex",
+        "data-centers",
+        "monarch-campus",
+        "west-virginia",
+        "nvda",
+        "financing"
+      ],
+      "importance": "major",
+      "tickers": [
+        "CAT",
+        "NVDA"
+      ],
+      "metrics": {
+        "CAT close": "$530.20 (-$44.67, -7.77%)",
+        "Order at risk": "$3.4B of gensets (~4% of $78B backlog)",
+        "Nscale financing need": "≥$30B",
+        "Target resumption": "Q1 2027"
+      },
+      "explainer": {
+        "tagline": "Nscale called a 'managed ramp-down' at its flagship West Virginia AI campus; Caterpillar, with 2GW of gensets on order, led industrials lower.",
+        "whatIsIt": "Nscale said it is temporarily pausing construction at its Monarch Compute Campus in West Virginia while it finalizes project financing. The site is tied to Anthropic's reported $45 billion six-year compute deal for ~460 MW of Nvidia Vera Rubin capacity.",
+        "howItWorks": "An Nscale spokesperson described the step as a 'managed ramp-down' while financing is arranged, saying current market conditions are stretching the timeline. Nscale estimates the campus needs at least $30 billion to complete. Nvidia, an Nscale investor, has been working on credit guarantees to backstop a bridge loan but no deal has been reached. Caterpillar had disclosed orders for roughly 2GW of on-site generating equipment — about $3.4 billion of revenue, or ~4% of the company's record $78 billion backlog per management commentary, with Baird estimating up to $1.4 billion directly exposed. CAT shares closed -7.77% at $530.20. Nscale said it expects to close financing and resume work in Q1 2027.",
+        "whyItMatters": "Monarch is the single biggest named AI-infrastructure contract tying industrial equipment makers to the hyperscaler buildout. A financing wobble here reprices the 'AI capex = long CAT/VRT/power' trade and ripples through Nvidia (who's helping backstop the deal) and Anthropic, whose compute roadmap partly depends on this capacity.",
+        "forWho": "industrials desks, AI-infrastructure analysts, data-center REIT watchers",
+        "tryIt": "https://finance.yahoo.com/quote/CAT"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/f0ce481e67f6ecd3fbcad479f99a06b7f1d3363f0a6bf2b0cda21298333b3e3a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb6a6d3a2d393a80aa73f9a2a0962d59e",
+        "alt": "Caterpillar yellow logo and equipment representing AI data center buildout",
+        "fit": "cover",
+        "credit": "Yahoo Finance"
+      },
+      "links": [
+        {
+          "label": "Yahoo Finance Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html"
+        },
+        {
+          "label": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+        },
+        {
+          "label": "Fool Midday Recap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+        },
+        {
+          "label": "CAT Chart",
+          "url": "https://finance.yahoo.com/quote/CAT"
+        }
+      ],
+      "reddit": {
+        "title": "CAT -7.77% as Nscale pauses Anthropic-linked $45B West Virginia data center for financing — $3.4B of gensets at risk",
+        "body": "Nscale says it is 'managed ramp-down' at its Monarch Compute Campus in West Virginia while it closes project financing. Caterpillar — the single biggest named industrial supplier — got the brunt.\n\n* CAT close: $530.20, -7.77% (-$44.67) Thu Dec 10 2026\n* Nscale needs ≥$30B to complete the site\n* Caterpillar order: ~2GW of gensets, ~$3.4B of revenue (~4% of $78B backlog)\n* Baird estimates up to $1.4B of direct Caterpillar exposure\n* Nscale targets Q1 2027 to close funding and restart\n\nWhy it matters:\n\n1. **Monarch is the biggest named AI-infra contract linking industrials to hyperscalers** — a wobble here reprices the 'long CAT/VRT/power' AI playbook.\n2. **Nvidia is the backstop** — NVDA is reportedly negotiating credit guarantees for a bridge loan; no deal yet.\n3. **Anthropic exposure** — Anthropic's SEC filings say the compute deal depends on Nscale lining up facility + chip financing.\n\nNext catalysts: Nscale financing close (target Q1 2027), CAT Q4 2026 earnings (late Jan).\n\nFull breakdown: [https://stock-tldr.xyz/releases/cat-nscale-monarch-pause-dec-10-2026](https://stock-tldr.xyz/releases/cat-nscale-monarch-pause-dec-10-2026)"
+      },
+      "publishDate": "2026-12-11T05:04:29.170Z"
+    },
+    {
+      "id": "birk-q4-fy26-earnings-dec-10-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Birkenstock (BIRK) FY26 results (Thu Dec 10 2026 premarket) — rev €2.35B (+15% CC) beats, FY27 guide just 5–6% CC growth sends stock -23.05%",
+      "org": "Birkenstock Holding plc",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm",
+      "summary": "FY26 adj EBITDA €728M beat guidance and FY26 CC revenue growth was 15%, but FY27 guide of just 5–6% CC growth and €2.15–2.30 adj EPS shocked investors. Americas soft on 'too heavy reliance on Boston taupe'.",
+      "tags": [
+        "birk",
+        "earnings",
+        "fy26",
+        "fy27-guidance",
+        "footwear",
+        "consumer-discretionary",
+        "us-slowdown",
+        "boston-taupe"
+      ],
+      "importance": "major",
+      "tickers": [
+        "BIRK"
+      ],
+      "metrics": {
+        "FY26 Revenue": "€2.350B (+12% rpt, +15% CC)",
+        "FY26 Adj EBITDA": "€728M (31.0% margin)",
+        "FY26 Adj EPS": "€2.02 (+9%)",
+        "Q4 FY26 Revenue": "€610M (+15% CC)",
+        "FY27 CC Rev Growth": "5–6%",
+        "FY27 Adj EBITDA": "≥€790M",
+        "FY27 Adj EPS": "€2.15–2.30",
+        "Move": "-23.05%"
+      },
+      "explainer": {
+        "tagline": "A fiscal-year beat crushed by a FY27 guide that cuts constant-currency revenue growth from 15% to just 5–6%.",
+        "whatIsIt": "Birkenstock reported fiscal 2026 full-year results (year ended Sept 30, 2026) before the U.S. open on Thu Dec 10 2026. Shares closed 23.05% lower — the worst single-day drop since its IPO.",
+        "howItWorks": "FY26 revenue was €2.350 billion, +12% reported and +15% in constant currency; adjusted EBITDA €728M at a 31.0% margin, ahead of the firm's raised guidance of ≥€710M. Adjusted EPS €2.02 (+9%). Q4 FY26 revenue was €610M, +15% CC. The reset: FY27 guide of only 5–6% constant-currency revenue growth, €2.53–2.56B reported revenue, adj EBITDA ≥€790M, and adj EPS €2.15–2.30 vs ~€2.45 consensus. Management called out a soft U.S. holiday start and 'too heavy reliance on the Boston taupe' clog, with the Americas flat after +14% a year ago. FY26 saw €661M of share repurchases, lifting net leverage ~0.9x.",
+        "whyItMatters": "The guide implies the category-defining growth story has converged with a tired U.S. consumer. BIRK was one of the few discretionary names still compounding at mid-teens; an abrupt step-down pulls forward concerns about peak brand momentum and inventory carry into holiday. The sell-off wiped out ~a year's worth of relative performance in one session.",
+        "forWho": "consumer discretionary analysts, apparel-and-footwear desks, IPO-vintage holders",
+        "tryIt": "https://finance.yahoo.com/quote/BIRK"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/01e15f0b5cbaeafd537f1583fc95a59f53fb5425d7d913dd3f96a89aa6806f02/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finvestorshub_458%2Feccc1313c22e863f3496cd13435933e2.jpg",
+        "alt": "Birkenstock Boston clogs on display in a retail store",
+        "fit": "cover",
+        "credit": "Yahoo Finance"
+      },
+      "links": [
+        {
+          "label": "SEC 6-K (Press Release)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001977102/000119312526492602/birk-ex99_1.htm"
+        },
+        {
+          "label": "Yahoo Finance Recap",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-shares-fall-14-fy2027-114644615.html"
+        },
+        {
+          "label": "Yahoo Outlook Recap",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-sinks-17-slower-outlook-143746529.html"
+        },
+        {
+          "label": "BIRK Chart",
+          "url": "https://finance.yahoo.com/quote/BIRK"
+        }
+      ],
+      "reddit": {
+        "title": "BIRK -23.05% as FY27 guide cuts constant-currency growth from 15% to just 5–6% — 'too reliant on the Boston taupe'",
+        "body": "Birkenstock beat its own raised FY26 targets but torched the stock with a weak FY27 outlook.\n\n* FY26 Revenue €2.350B (+12% rpt, +15% CC)\n* FY26 Adj EBITDA €728M at 31.0% margin (vs ≥€710M guide)\n* FY26 Adj EPS €2.02 (+9%)\n* Q4 FY26 Revenue €610M (+15% CC)\n* FY27 guide: 5–6% CC growth, €2.53–2.56B rpt, adj EBITDA ≥€790M, adj EPS €2.15–2.30\n* Stock: -23.05% on Thu Dec 10 2026 (closed at a 52-week low)\n\nWhat the market saw:\n\n1. **Growth cliff** — going from +15% to +5–6% CC is the sharpest deceleration since the IPO.\n2. **Americas just stopped** — management said U.S. holiday 'started softer than expected' with elevated inventory, especially on the Boston clog in taupe; Americas flat after +14% prior year.\n3. **Capital returns kept** — €661M repurchased in FY26 (net leverage +0.9x); up to $200M planned for FY27.\n\nNext catalysts: Q1 FY27 report (Feb 2027 holiday read).\n\nFull breakdown: [https://stock-tldr.xyz/releases/birk-q4-fy26-earnings-dec-10-2026](https://stock-tldr.xyz/releases/birk-q4-fy26-earnings-dec-10-2026)"
+      },
+      "publishDate": "2026-12-11T05:04:29.170Z"
+    },
+    {
+      "id": "cost-q1-fy27-earnings-dec-10-2026",
+      "categories": [
+        "earnings"
+      ],
+      "title": "Costco (COST) Q1 FY27 (Thu Dec 10 2026 after close) — net sales $74.36B (+12.7%), reported EPS $5.66 (+25.8%, incl $0.73 one-time), adj EPS $4.93 in line",
+      "org": "Costco Wholesale Corporation",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9928-k121026.htm",
+      "summary": "Reported EPS of $5.66 (+25.8%) beat a ~$4.94 consensus, but $0.73 came from tax benefits and IEEPA tariff refunds. Adjusted EPS $4.93 was in line. Comp sales +11.0% (adj +7.7%), US +12.2% rpt.",
+      "tags": [
+        "cost",
+        "earnings",
+        "q1-fy27",
+        "comp-sales",
+        "ieepa-tariff-refund",
+        "retail",
+        "consumer-staples"
+      ],
+      "importance": "major",
+      "tickers": [
+        "COST"
+      ],
+      "metrics": {
+        "Revenue": "$75.77B total (net sales $74.36B, +12.7% Y/Y)",
+        "Net income": "$2.51B (+25.6%)",
+        "Diluted EPS": "$5.66 (+25.8%)",
+        "Adjusted EPS": "$4.93 (in line, vs ~$4.94 est)",
+        "One-time benefits": "$0.73/sh (tax + IEEPA tariff refunds)",
+        "Comp sales": "+11.0% total (+7.7% adj ex-gas/FX)",
+        "Comp traffic": "+4.5%"
+      },
+      "explainer": {
+        "tagline": "Headline beat, but $0.73 of the $5.66 EPS came from one-time items — underlying growth 13.5–13.6%.",
+        "whatIsIt": "Costco reported Q1 fiscal 2027 (12-week quarter ending Nov 22 2026, 13-week period for sales reporting) after the close on Thu Dec 10 2026.",
+        "howItWorks": "Net sales $74.36B (+12.7% Y/Y); total revenue $75.77B. Net income $2.51B (+25.6%); diluted EPS $5.66 (+25.8%) vs consensus near $4.94. Of the headline EPS, ~$0.73/share came from two one-time tax benefits plus refunds of tariffs collected under IEEPA. Excluding those, adjusted EPS was $4.93 — in line. Comparable sales +11.0% total, or +7.7% adjusted for gasoline deflation and FX. US comp +12.2% reported; traffic +4.5%, ticket +6.2%. Management is reinvesting most of the IEEPA refunds in member value, not retaining them as margin.",
+        "whyItMatters": "Shows the staples/membership-warehouse engine still compounding mid-teens on an underlying basis despite tariff noise and a wobbly discretionary tape elsewhere (see BIRK, retail). Earnings quality is the twist — a +25.8% reported print rests on tariff refunds that management is giving back to members, so the clean comp is +7.7% / underlying EPS in line.",
+        "forWho": "consumer staples analysts, retail generalists, tariff-sensitive desks",
+        "tryIt": "https://finance.yahoo.com/quote/COST"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Costco_Wholesale_logo_2010-10-26.svg/1280px-Costco_Wholesale_logo_2010-10-26.svg.png",
+        "alt": "Costco Wholesale corporate logo",
+        "fit": "contain",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K Exhibit 99.2",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9928-k121026.htm"
+        },
+        {
+          "label": "Stock Analysis Recap",
+          "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+        },
+        {
+          "label": "November Sales Release",
+          "url": "https://finviz.com/news/429396/costco-wholesale-corporation-reports-november-sales-results"
+        },
+        {
+          "label": "COST Chart",
+          "url": "https://finance.yahoo.com/quote/COST"
+        }
+      ],
+      "reddit": {
+        "title": "COST Q1 FY27 — reported EPS $5.66 (+25.8%) looks great, but $0.73 is one-time; adj EPS $4.93 in line, adj comps +7.7%",
+        "body": "Costco's Q1 FY27 print after the close Thu Dec 10 is a textbook 'read the footnotes' quarter.\n\n* Net sales $74.36B (+12.7% Y/Y); total revenue $75.77B\n* Net income $2.51B (+25.6%)\n* Reported diluted EPS $5.66 (+25.8%) vs ~$4.94 est\n* Adjusted EPS $4.93 — in line\n* Comp sales +11.0% total; +7.7% adj (ex-gas, ex-FX); US +12.2% rpt\n* Traffic +4.5%; ticket +6.2%\n\nWhat's one-time:\n\n1. **$0.73/share of benefits** — two tax items plus refunds of tariffs collected under IEEPA.\n2. **Management is giving the tariff refunds back to members** — no margin retention, no FY27 EPS lift from this.\n3. **Underlying growth ~13.5% net income / 13.6% EPS** — strong, but 'beat' optics are flattered.\n\nNext catalysts: December monthly sales (mid-Jan), Q2 FY27 earnings (early March).\n\nFull breakdown: [https://stock-tldr.xyz/releases/cost-q1-fy27-earnings-dec-10-2026](https://stock-tldr.xyz/releases/cost-q1-fy27-earnings-dec-10-2026)"
+      },
+      "publishDate": "2026-12-11T05:04:29.170Z"
+    },
     {
       "id": "fomc-dec-2026-25bp-hike-dec-9",
       "categories": [
