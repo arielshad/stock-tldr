@@ -17855,6 +17855,55 @@
         "earnings",
         "sector"
       ]
+    },
+    {
+      "id": "sweep-20261212t045013z",
+      "timestamp": "2026-12-12T04:50:13.527Z",
+      "source": "github-actions-sweep",
+      "summary": "Friday Dec 11 2026 sweep: added 4 items — Dec 11 US stocks wrap (chip rebound + oil-driven energy rout, mixed close), WTI -6% / Brent -6% four-month low on Netanyahu ouster + US House Iran war halt, GameStop 600M-share ATM shelf (119% of float) sending GME -~13%, and RH Q3 FY26 miss + Q4 guidance cut to 7-9% growth from 16-21%.",
+      "counts": {
+        "added": 4,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-11-oil-plunge-chip-rebound-2026",
+          "title": "US stocks Fri Dec 11 2026 — S&P 500 +0.28% to 7,066.17, Nasdaq Comp +1.09% to 23,587.96, Dow -0.31% to 48,993.88 as chips rebound (PHLX Semi +4.24%) and WTI crude -5.98% to $77.01 hammers energy; UAL +10.81%, AVGO +8.72%, Dell -8.85%, Chevron -5.53%; Russell 2000 -0.26% to 2,646.16, VIX -11.12% to 23.31; S&P -3.16% / Nasdaq -2.5% / Dow -3.5% on the week",
+          "category": "sector",
+          "note": "Fri Dec 11 close rounds out the Fed/CPI week with a narrow chip-led rebound masking an energy rout driven by -6% oil."
+        },
+        {
+          "id": "wti-crude-iran-deescalation-dec-11-2026",
+          "title": "WTI crude -5.8% to $77.20 and Brent -6% to $84.77 on Fri Dec 11 2026 — four-month low as Israeli parliament replaces Netanyahu with former army chief Gadi Eisenkot and US House narrowly passes non-binding Massie resolution to end Iran war without congressional authorization",
+          "category": "commodity",
+          "note": "Four-month low on simultaneous US House Iran war halt resolution and Israel's Netanyahu-to-Eisenkot government change — a primary-source confirmed, index-moving commodity event."
+        },
+        {
+          "id": "gme-atm-600m-ebay-dec-11-2026",
+          "title": "GameStop (GME) -~13% Fri Dec 11 2026 — files prospectus supplement for at-the-market offering of up to 600,000,000 Class A shares via Jefferies (~119% of 504,885,143 shares outstanding as of Dec 3 2026); proceeds targeted at general corporate purposes including a potential cash portion of the rejected $56B eBay bid",
+          "category": "mover",
+          "note": "Filed SEC 424(b)(5) authorizes 600M shares — ~119% of float — biggest dilution shelf in 2026 US retail; -13% move clears the single-name bar."
+        },
+        {
+          "id": "rh-q3-fy26-earnings-dec-10-2026",
+          "title": "RH (RH) Q3 FY26 (Thu Dec 10 2026 after close, quarter ended Oct 31 2026) — net revenue $909M (+2.9% Y/Y) misses ~$932M est and adj EPS -$0.16 whiffs vs +$0.69 est; adj EBITDA margin 12.7% at low end of guide; Q4 revenue growth guide slashed to +7-9% from prior +16-21% and FY26 revenue growth cut to +2.7-3.2%; RH -~10% premarket Fri Dec 11",
+          "category": "earnings",
+          "note": "After-the-close Dec 10 print missed both lines; Q4 revenue growth guide cut from 16-21% to 7-9% is one of the sharpest discretionary cuts of 2026."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "sector",
+        "mover",
+        "commodity",
+        "earnings",
+        "insider",
+        "macro",
+        "rates",
+        "crypto"
+      ]
     }
   ]
 }

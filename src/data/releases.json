@@ -1,8 +1,312 @@
 {
-  "generatedAt": "2026-12-11T05:04:29.170Z",
+  "generatedAt": "2026-12-12T04:50:13.527Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-11-oil-plunge-chip-rebound-2026",
+      "categories": [
+        "sector",
+        "mover"
+      ],
+      "title": "US stocks Fri Dec 11 2026 — S&P 500 +0.28% to 7,066.17, Nasdaq Comp +1.09% to 23,587.96, Dow -0.31% to 48,993.88 as chips rebound (PHLX Semi +4.24%) and WTI crude -5.98% to $77.01 hammers energy; UAL +10.81%, AVGO +8.72%, Dell -8.85%, Chevron -5.53%; Russell 2000 -0.26% to 2,646.16, VIX -11.12% to 23.31; S&P -3.16% / Nasdaq -2.5% / Dow -3.5% on the week",
+      "org": "US Equity Markets",
+      "date": "2026-12-11",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+      "summary": "Nasdaq +1.09% and S&P +0.28% as chip stocks rebounded (SOX +4.24%) and crude -6% pushed airlines up (UAL +10.8%) while energy got crushed; Dow -0.31% as Chevron and ExxonMobil each lost >5%.",
+      "tags": [
+        "us-stocks",
+        "sp500",
+        "nasdaq",
+        "dow",
+        "sox",
+        "semis",
+        "oil",
+        "energy",
+        "airlines",
+        "vix",
+        "friday-close",
+        "week-wrap"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX"
+      ],
+      "metrics": {
+        "S&P 500": "7,066.17 (+0.28%)",
+        "Nasdaq Comp": "23,587.96 (+1.09%)",
+        "Dow Jones": "48,993.88 (-0.31%)",
+        "Russell 2000": "2,646.16 (-0.26%)",
+        "VIX": "23.31 (-11.12%)",
+        "PHLX Semi": "9,167.84 (+4.24%)",
+        "WTI": "$77.01 (-5.98%)",
+        "Week (S&P / Nasdaq / Dow)": "-3.16% / -2.5% / -3.5%"
+      },
+      "links": [
+        {
+          "label": "The Motley Fool Wrap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "label": "CNBC Movers",
+          "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "label": "CNBC Live Blog",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        }
+      ],
+      "explainer": {
+        "tagline": "Chips bounced and airlines flew on crashing oil; the Dow and energy stocks took it on the chin.",
+        "whatIsIt": "A split tape to close a rough week. The S&P 500 edged +0.28% to 7,066.17 and the Nasdaq Composite rose +1.09% to 23,587.96 as semiconductors rebounded, while the Dow slipped -0.31% to 48,993.88 under the weight of energy names after WTI crude settled -5.98% to $77.01, a four-month low.",
+        "howItWorks": "The PHLX Semiconductor Index jumped +4.24%, led by Broadcom (AVGO) +8.72% on the AI-chip outlook from its Dec 9 print, Micron +6.6%, and Meta +~6% after a JPMorgan 2027 top-pick call. Cheaper fuel sent airlines surging — UAL +10.81%, LUV +>9%, AAL +>9% — while Chevron -5.53%, ExxonMobil -5%+, APA -~6% and the energy ETF XLE fell -4.8%. AI-infrastructure names stayed weak with CoreWeave -5%, Nebius -6%, and Iren -10%. Russell 2000 slipped -0.26% to 2,646.16, VIX fell -11.12% to 23.31. For the week the S&P 500 lost ~3.16%, the Nasdaq ~2.5%, and the Dow ~3.5%.",
+        "whyItMatters": "The rebound was narrow — chips and large-cap tech led, while the Dow's price-weighted construction left it exposed to the oil-driven energy plunge. Oil's drop on Iran de-escalation hopes and Israel's leadership change moved hedging into airlines/transports and out of E&P, and the VIX unwind suggests Thursday's CPI panic cooled. Direction next week still turns on inflation and whether the Fed's hawkish path from Dec 10 (SEP showing two more 2027 hikes) holds.",
+        "forWho": "US cash-equity desks, sector rotation traders",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108569555-1797025891878-108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797025917&w=1920&h=1080",
+        "alt": "Traders on the floor of the New York Stock Exchange",
+        "fit": "cover",
+        "credit": "Getty Images via CNBC"
+      },
+      "reddit": {
+        "title": "Stocks close mixed Fri Dec 11: Nasdaq +1.1% as chips roar back and oil -6% sends airlines flying, Dow -0.3% on energy rout",
+        "body": "Friday Dec 11 was the chip rebound + oil-crash day — a messy split tape to end a rough week.\n\n* S&P 500 +0.28% to 7,066.17, Nasdaq Comp +1.09% to 23,587.96, Dow -0.31% to 48,993.88\n* PHLX Semiconductor Index +4.24% to 9,167.84 — Broadcom +8.72%, Micron +6.6%\n* WTI crude -5.98% to $77.01 (lowest since August) — airlines fly: UAL +10.81%, LUV +>9%, AAL +>9%\n* Energy crushed: Chevron -5.53%, ExxonMobil -5%+, APA -6%, XLE -4.8%\n* VIX -11.12% to 23.31 as Thursday's CPI panic cooled\n* On the week: S&P -3.16%, Nasdaq -2.5%, Dow -3.5%\n\nThree things were moving in one tape:\n\n1. **Chip rebound** — AVGO +8.72% on its $22.3B AI semi print (Dec 9) lifted the SOX +4.24%; Micron and Meta each ~+6%.\n2. **Oil plunge → airline squeeze** — crude broke to a 4-month low on Iran de-escalation hopes (US House halt vote, Netanyahu ouster), sending cheaper-fuel beneficiaries like UAL, LUV, AAL up double digits.\n3. **AI-infra cracks persist** — CoreWeave -5%, Nebius -6%, Iren -10% as investors kept splitting \"AI chip sellers\" from \"AI capex spenders.\"\n\nNext catalysts: BoE decision Dec 18, PCE Dec 23, next FOMC Jan 27–28 with hawkish Dec dot plot in the rearview.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-11-oil-plunge-chip-rebound-2026](https://stock-tldr.xyz/releases/us-stocks-dec-11-oil-plunge-chip-rebound-2026)"
+      },
+      "publishDate": "2026-12-12T04:50:13.527Z"
+    },
+    {
+      "id": "wti-crude-iran-deescalation-dec-11-2026",
+      "categories": [
+        "commodity"
+      ],
+      "title": "WTI crude -5.8% to $77.20 and Brent -6% to $84.77 on Fri Dec 11 2026 — four-month low as Israeli parliament replaces Netanyahu with former army chief Gadi Eisenkot and US House narrowly passes non-binding Massie resolution to end Iran war without congressional authorization",
+      "org": "Crude Oil Market",
+      "date": "2026-12-11",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "summary": "WTI January -5.8% to $77.20 and Brent February -6% to $84.77 — both benchmarks at August lows on fifth negative week in six as Israel installs Eisenkot-led minority government and US House votes to halt Iran war.",
+      "tags": [
+        "oil",
+        "wti",
+        "brent",
+        "crude",
+        "iran",
+        "israel",
+        "netanyahu",
+        "eisenkot",
+        "war-powers",
+        "massie",
+        "hormuz",
+        "de-escalation",
+        "four-month-low",
+        "commodity"
+      ],
+      "importance": "major",
+      "tickers": [
+        "CL=F",
+        "BZ=F"
+      ],
+      "metrics": {
+        "WTI (Jan settle)": "$77.20 (-5.8%)",
+        "Brent (Feb settle)": "$84.77 (-6.0%)",
+        "Time at low": "Since late August 2026",
+        "Weekly streak": "5th lower week in 6"
+      },
+      "links": [
+        {
+          "label": "CNBC Oil Wrap",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+        },
+        {
+          "label": "Reuters via Virginia Business",
+          "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+        },
+        {
+          "label": "AOL UK",
+          "url": "https://aol.co.uk/articles/oil-prices-drop-lowest-level-101035000.html"
+        }
+      ],
+      "explainer": {
+        "tagline": "Brent and WTI tumble 6% to four-month lows as political shifts in Jerusalem and Washington drain the Iran war premium.",
+        "whatIsIt": "Crude oil cratered Friday on two overlapping signals that the Iran conflict may cool. WTI January crude settled -5.8% at $77.20 and Brent February settled -6% at $84.77 — both at their lowest levels since late August and on track for their fifth losing week in six.",
+        "howItWorks": "Overnight Thursday the Israeli parliament installed a minority government led by former IDF chief of staff Gadi Eisenkot — seen as materially less hawkish on Iran than ousted PM Benjamin Netanyahu — by a confidence vote of 58-50 with 12 abstentions. Hours later, the US House narrowly passed Rep. Thomas Massie's non-binding concurrent resolution to direct President Trump to end military action against Iran absent congressional authorization. ING's Ewa Manthey and Warren Patterson warned that recent Iranian attacks have stretched beyond Hormuz, keeping shipping risk alive even as the geopolitical premium drained.",
+        "whyItMatters": "A less hawkish Israeli government plus formal congressional pressure on Trump pulls the war-risk premium out of the barrel: energy stocks sold off (XOM, CVX each -5%+, XLE -4.8%), while airlines (UAL +10.8%, LUV +>9%, AAL +>9%) and transports caught a bid on the cheaper-jet-fuel read-through. If the Massie resolution translates into a binding Senate push after the Jan 3 Democratic House handover, crude could hold its 4-month low; a Houthi or IRGC attack would snap it back fast.",
+        "forWho": "energy desks, airline longs, macro/commodity traders",
+        "tryIt": "https://finance.yahoo.com/quote/CL%3DF"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080",
+        "alt": "Crude oil storage tanks at a refinery",
+        "fit": "cover",
+        "credit": "Getty Images via CNBC"
+      },
+      "reddit": {
+        "title": "Oil -6% Friday Dec 11 to 4-month low: Israel ousts Netanyahu for Eisenkot, US House votes to halt Iran war — WTI $77.20, Brent $84.77",
+        "body": "The Iran war premium drained in one session. Here's what moved crude -6% on Friday:\n\n* WTI January settled -5.8% at $77.20, lowest since late August\n* Brent February settled -6% at $84.77, also at an August low\n* Both benchmarks on pace for their 5th losing week in 6\n* Energy equities crushed: Chevron -5.53%, ExxonMobil -5%+, APA -6%, XLE -4.8%\n* Airlines ripped on cheap fuel: UAL +10.81%, LUV +>9%, AAL +>9%\n\nTwo political shifts flipped the trade:\n\n1. **Israel changed governments overnight** — the Knesset installed a minority government under former IDF chief of staff Gadi Eisenkot, ending Netanyahu's tenure by a 58-50 confidence vote. Eisenkot is seen as materially less hawkish on Iran.\n2. **US House passed the Massie resolution** — a non-binding concurrent resolution directing Trump to end military action against Iran without congressional authorization. Democratic leaders have pledged to make ending the war a priority when they take the House on Jan 3.\n\nING warned that Iranian attacks have stretched beyond Hormuz — one Houthi or IRGC strike and the premium snaps back.\n\nNext catalysts: Jan 3 US House handover, next OPEC+ meeting, any Eisenkot/Trump engagement on Iran.\n\nFull breakdown: [https://stock-tldr.xyz/releases/wti-crude-iran-deescalation-dec-11-2026](https://stock-tldr.xyz/releases/wti-crude-iran-deescalation-dec-11-2026)"
+      },
+      "publishDate": "2026-12-12T04:50:13.527Z"
+    },
+    {
+      "id": "gme-atm-600m-ebay-dec-11-2026",
+      "categories": [
+        "mover",
+        "insider"
+      ],
+      "title": "GameStop (GME) -~13% Fri Dec 11 2026 — files prospectus supplement for at-the-market offering of up to 600,000,000 Class A shares via Jefferies (~119% of 504,885,143 shares outstanding as of Dec 3 2026); proceeds targeted at general corporate purposes including a potential cash portion of the rejected $56B eBay bid",
+      "org": "GameStop",
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001326380/000119312526493254/d76227d424b5.htm",
+      "summary": "GameStop files a shelf takedown for up to 600M Class A shares — ~119% of the 504.9M currently outstanding — sold through Jefferies at a 1.5% fee. Proceeds may fund part of the already-rejected $56B eBay takeover bid.",
+      "tags": [
+        "gme",
+        "gamestop",
+        "atm-offering",
+        "capital-raise",
+        "dilution",
+        "jefferies",
+        "ebay",
+        "ryan-cohen",
+        "sec-filing",
+        "424b5"
+      ],
+      "importance": "major",
+      "tickers": [
+        "GME",
+        "EBAY"
+      ],
+      "metrics": {
+        "Shares offered (max)": "600,000,000 Class A",
+        "Shares outstanding (Dec 3)": "504,885,143",
+        "Shelf vs float": "~119%",
+        "Sales agent fee": "Up to 1.5%",
+        "Day move": "~-13%"
+      },
+      "links": [
+        {
+          "label": "SEC 424(b)(5) Filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001326380/000119312526493254/d76227d424b5.htm"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-wants-sell-more-shares-152333775.html"
+        },
+        {
+          "label": "Rolling Out",
+          "url": "https://rollingout.com/2026/12/11/gamestop-stock-drops-600-million-shares/"
+        },
+        {
+          "label": "CNBC Movers",
+          "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+        }
+      ],
+      "explainer": {
+        "tagline": "GameStop registers 600M new shares — enough to more than double the float — to help fund Ryan Cohen's rejected eBay bid.",
+        "whatIsIt": "GameStop filed a Form 424(b)(5) prospectus supplement to sell up to 600,000,000 Class A common shares through Jefferies under its May 17, 2024 ATM sales agreement. The ceiling is roughly 119% of the 504,885,143 shares outstanding as of Dec 3 2026, so a full take-down would more than double the float.",
+        "howItWorks": "Jefferies acts as sales agent for fees of up to 1.5% of gross proceeds and sells shares at prevailing market prices over time — the company is not obligated to sell any specific amount or on any schedule. The filing lists 'general corporate purposes' as the use of proceeds, with a specific carve-out for funding part of the cash consideration of the proposed eBay acquisition. GameStop's May 3 2026 non-binding $56B bid for eBay ($125/sh in cash and stock) was rejected by eBay's board on May 12 and the company still owns 9.9% of eBay (~43.4M shares).",
+        "whyItMatters": "A 119%-of-float ATM shelf is one of the largest equity-dilution authorizations in US retail history for a currently-profitable name, and the signal — 'we're going hostile' — spooked holders into the Dec 11 drop. Even if Jefferies spreads it out, it caps GME's price by converting retail-driven rallies into supply. The next tell is monthly 8-Ks or 10-Qs reporting actual sales under the facility, which will clarify whether Cohen is pressuring eBay or just raising a war chest.",
+        "forWho": "GME traders, event-driven desks, eBay arb",
+        "tryIt": "https://finance.yahoo.com/quote/GME"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/6824fab852848e2ec9f4576fcc8da15a67f146c328c34c179b1807aaf989ec65/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F551ecade6c8227ca3deb1c53e5c7fc22.jpg",
+        "alt": "GameStop storefront exterior signage",
+        "fit": "cover",
+        "credit": "24/7 Wall St. via Yahoo Finance"
+      },
+      "reddit": {
+        "title": "GameStop registers 600M share ATM — ~119% of its current float — to fund Cohen's rejected eBay bid; GME -~13% Friday",
+        "body": "GME dropped ~13% Friday on one of the largest equity dilution authorizations in US retail history.\n\n* 600,000,000 Class A shares registered under Jefferies ATM agreement\n* vs 504,885,143 shares outstanding as of Dec 3 2026 — a ceiling of ~119% of the float\n* Jefferies earns up to 1.5% of gross proceeds as sales agent\n* Stated use of proceeds: general corporate purposes, including funding part of the cash portion of the proposed eBay acquisition\n* GameStop still owns 9.9% of eBay (~43.4M shares) at Friday close\n\nHow the deal pile fits together:\n\n1. **May 3 2026** — Ryan Cohen sends eBay a non-binding $56B proposal, $125/share in cash + stock\n2. **May 12 2026** — eBay's board rejects it\n3. **Dec 10–11 2026** — GameStop files the 600M ATM shelf; stock craters ~13%\n\nThe shelf is not a commitment to sell — Jefferies drips it in at market — but it puts a ceiling on every GME rally by converting retail enthusiasm into immediate supply. Watch future 8-Ks for the actual pace of sales.\n\nNext catalysts: next monthly 8-K / 10-Q disclosure of ATM sales, any eBay board response, Cohen comments.\n\nFull breakdown: [https://stock-tldr.xyz/releases/gme-atm-600m-ebay-dec-11-2026](https://stock-tldr.xyz/releases/gme-atm-600m-ebay-dec-11-2026)"
+      },
+      "publishDate": "2026-12-12T04:50:13.527Z"
+    },
+    {
+      "id": "rh-q3-fy26-earnings-dec-10-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "RH (RH) Q3 FY26 (Thu Dec 10 2026 after close, quarter ended Oct 31 2026) — net revenue $909M (+2.9% Y/Y) misses ~$932M est and adj EPS -$0.16 whiffs vs +$0.69 est; adj EBITDA margin 12.7% at low end of guide; Q4 revenue growth guide slashed to +7-9% from prior +16-21% and FY26 revenue growth cut to +2.7-3.2%; RH -~10% premarket Fri Dec 11",
+      "org": "RH",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001528849/000110465926136259/rh-20261210x8k.htm",
+      "summary": "RH's fiscal Q3 missed on both top and bottom lines and management slashed Q4 revenue growth guidance to 7-9% from 16-21%, citing housing-market weakness as 30-year mortgages climbed from mid-6% to mid-7%. Shares -~10% in Dec 11 premarket.",
+      "tags": [
+        "rh",
+        "restoration-hardware",
+        "earnings",
+        "q3-fy26",
+        "guidance-cut",
+        "housing",
+        "mortgage-rates",
+        "furniture",
+        "consumer-discretionary",
+        "revenue-miss"
+      ],
+      "importance": "major",
+      "tickers": [
+        "RH"
+      ],
+      "metrics": {
+        "Revenue": "$909M (+2.9% Y/Y)",
+        "Revenue vs est": "$909M vs ~$932M",
+        "Adj EPS": "-$0.16 vs +$0.69 est",
+        "Adj EBITDA margin": "12.7% (low end of guide)",
+        "Q4 revenue growth guide": "+7-9% (was +16-21%)",
+        "FY26 revenue growth": "+2.7-3.2% (cut)",
+        "FY26 adj EBITDA margin": "12.7-13.2% (unchanged)",
+        "Day move": "~-10% Dec 11 premarket"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001528849/000110465926136259/rh-20261210x8k.htm"
+        },
+        {
+          "label": "RH IR Release",
+          "url": "https://ir.rh.com/news-releases/news-release-details/rh-reports-third-quarter-fiscal-2026-results"
+        },
+        {
+          "label": "Yahoo Earnings Call",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rh-rh-q3-2026-earnings-152924004.html"
+        },
+        {
+          "label": "CNBC Movers",
+          "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+        }
+      ],
+      "explainer": {
+        "tagline": "RH's fiscal Q3 missed and management slashed Q4 revenue growth guidance to 7-9% from 16-21% on housing weakness.",
+        "whatIsIt": "RH reported fiscal Q3 2026 results after Thursday's close for the quarter ended October 31, 2026. Net revenue of $909 million grew just 2.9% year over year, missing the roughly $932 million consensus, and adjusted EPS of -$0.16 badly missed the +$0.69 estimate.",
+        "howItWorks": "Adjusted EBITDA margin came in at 12.7%, the low end of the prior outlook. Management cut Q4 revenue growth guidance to +7-9% from the prior +16-21% and lowered full-year FY26 revenue growth to +2.7-3.2%, while keeping the FY26 adjusted EBITDA margin at 12.7-13.2% and targeting about $200M of FY26 free cash flow plus asset sales and equity-method distributions. Capex drops from $260M in FY26 to a planned $100-120M in FY27. CEO Gary Friedman tied the slowdown to 30-year mortgage rates climbing from the mid-6% range in late August to the mid-7% range by mid-October.",
+        "whyItMatters": "RH is a premium housing-adjacent indicator: when 30-year mortgages add a hundred basis points, luxury furniture demand prints are first to go. The Q4 guide cut of roughly 900bp at the midpoint is one of the largest intra-year high-end-discretionary cuts of 2026. Wells Fargo downgraded the stock on the print; comp high-end furniture names (RH, W, ETD, LZB) face a tougher Q4 comp setup, and the read-through extends to tangential housing plays like HD, LOW, and any mortgage lender pricing off the 30Y.",
+        "forWho": "consumer-discretionary analysts, housing-cycle traders",
+        "tryIt": "https://finance.yahoo.com/quote/RH"
+      },
+      "image": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_bb4092c3de31ef134e98cd015d78b1ed/rh/db/3606/32603/social_image_resized.jpg",
+        "alt": "RH (Restoration Hardware) brand logo",
+        "fit": "cover",
+        "credit": "RH Investor Relations"
+      },
+      "reddit": {
+        "title": "RH -~10% premarket after Q3 miss + Q4 revenue growth guide slashed to 7-9% from 16-21% — luxury furniture meets mid-7% mortgages",
+        "body": "RH's fiscal Q3 FY26 missed on both lines and management ripped up the Q4 bar.\n\n* Revenue $909M (+2.9% Y/Y) vs ~$932M est\n* Adjusted EPS -$0.16 vs +$0.69 est\n* Adjusted EBITDA margin 12.7% — low end of prior guide\n* Q4 revenue growth guide +7-9% (was +16-21%)\n* FY26 revenue growth cut to +2.7-3.2%; adj EBITDA margin unchanged at 12.7-13.2%\n* FY26 FCF + asset sales + equity-method distributions ~$200M\n* FY27 capex planned at $100-120M vs $260M in FY26\n* Wells Fargo downgraded after the print\n\nCEO Gary Friedman's framing in one line:\n\n1. **Mortgage rates broke the plan** — 30-year climbed from mid-6% in late August to mid-7% by mid-October, and luxury furniture went first.\n2. **Capex getting cut hard** — FY27 planned at $100-120M vs $260M in FY26.\n3. **No change to margins** — the miss is top-line, not cost structure.\n\nRead-through: comp furniture names (W, ETD, LZB), housing retail (HD, LOW), and anything priced off the 30Y.\n\nNext catalysts: Q4 print in early March 2027, any mortgage-rate thaw into spring selling season.\n\nFull breakdown: [https://stock-tldr.xyz/releases/rh-q3-fy26-earnings-dec-10-2026](https://stock-tldr.xyz/releases/rh-q3-fy26-earnings-dec-10-2026)"
+      },
+      "publishDate": "2026-12-12T04:50:13.527Z"
+    },
     {
       "id": "us-stocks-dec-10-cpi-ai-capex-rout-2026",
       "categories": [
