@@ -17904,6 +17904,34 @@
         "rates",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261213t033114z",
+      "timestamp": "2026-12-13T03:31:14.431Z",
+      "source": "github-actions-sweep",
+      "summary": "One add Sat Dec 13 2026 sweep: Trump signed H.R. 1520 on Sat Dec 12 funding most federal agencies through March 19 2027, with full-year FY27 funding for Legislative Branch, Military Construction and Veterans Affairs. Senate 82-14 late Fri Dec 11, House 344-74 Wed Dec 9.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "hr-1520-stopgap-signed-dec-12-2026",
+          "title": "Trump signs H.R. 1520 Sat Dec 12 2026 — Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 funds most federal agencies through March 19 2027 and gives full-year FY27 appropriations to the Legislative Branch, Military Construction and Veterans Affairs; Senate passed 82-14 late Fri Dec 11 roughly three hours before midnight expiration, House passed 344-74 on Wed Dec 9",
+          "category": "macro",
+          "note": "Primary-source (whitehouse.gov) confirmed macro event signed Sat Dec 12 2026, inside 72h cap; averts Dec 11 midnight shutdown; no existing feed item covers the CR/stopgap."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "regulatory",
+        "mna",
+        "crypto",
+        "commodity"
+      ]
     }
   ]
 }

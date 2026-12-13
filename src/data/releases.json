@@ -1,8 +1,77 @@
 {
-  "generatedAt": "2026-12-12T04:50:13.527Z",
+  "generatedAt": "2026-12-13T03:31:14.431Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "hr-1520-stopgap-signed-dec-12-2026",
+      "categories": [
+        "macro",
+        "regulatory"
+      ],
+      "title": "Trump signs H.R. 1520 Sat Dec 12 2026 — Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 funds most federal agencies through March 19 2027 and gives full-year FY27 appropriations to the Legislative Branch, Military Construction and Veterans Affairs; Senate passed 82-14 late Fri Dec 11 roughly three hours before midnight expiration, House passed 344-74 on Wed Dec 9",
+      "org": "The White House",
+      "date": "2026-12-12",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "summary": "Trump signs H.R. 1520 Sat Dec 12 — stopgap funds most federal agencies through March 19 2027 and gives full-year FY27 funding to Legislative Branch, Military Construction and Veterans Affairs; Senate 82-14 late Fri, House 344-74 Wed Dec 9.",
+      "tags": [
+        "stopgap",
+        "continuing-resolution",
+        "shutdown-averted",
+        "appropriations",
+        "fy27",
+        "hr-1520",
+        "congress",
+        "white-house",
+        "military-construction",
+        "veterans-affairs"
+      ],
+      "importance": "major",
+      "metrics": {
+        "House vote": "344-74 (Wed Dec 9)",
+        "Senate vote": "82-14 (late Fri Dec 11)",
+        "Signed": "Sat Dec 12 2026",
+        "Next funding deadline": "March 19 2027",
+        "Full-year FY27 funded": "Legislative Branch, Mil-Con, VA"
+      },
+      "explainer": {
+        "tagline": "Trump signs H.R. 1520 Sat Dec 12 2026, funding most federal agencies through March 19 2027 and averting a holiday shutdown.",
+        "whatIsIt": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, keeps most federal agencies funded through March 19 2027 at current levels. It also gives full-year FY2027 appropriations to three categories — the Legislative Branch, Military Construction and Veterans Affairs. The bill reached the president's desk hours before a Fri Dec 11 midnight funding cliff and was signed Sat Dec 12.",
+        "howItWorks": "The House passed H.R. 1520 344-74 on Wed Dec 9, and the Senate cleared it 82-14 late Fri Dec 11, roughly three hours before funding was set to expire at midnight. Trump signed the bill on Sat Dec 12. Beyond continuing appropriations and three full-year FY27 funding streams, the law extends various expiring programs and authorities. It does not resolve the National Defense Authorization Act and does not include the new restrictions Democrats sought on funding offensive military operations against Iran.",
+        "whyItMatters": "A Dec 11 shutdown would have hit federal workforce pay, agency operations and the data pipeline (BLS, BEA, Census) through year-end. The stopgap removes that overhang and buys Congress time to negotiate full-year bills for the remaining agencies before March 19 2027. It also sets up the next funding fight for the incoming Congress, where Democrats are slated to control both chambers after the Nov 2026 sweep.",
+        "forWho": "macro traders, rates desks, federal contractors",
+        "tryIt": "https://www.congress.gov/bill/119th-congress/house-bill/1520"
+      },
+      "image": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg",
+        "alt": "U.S. Capitol dome lit at dusk after Senate clears stopgap funding bill",
+        "fit": "cover",
+        "credit": "NBC News"
+      },
+      "links": [
+        {
+          "label": "White House Statement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+        },
+        {
+          "label": "NBC News Coverage",
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+        },
+        {
+          "label": "TIME: Trump Signs",
+          "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+        },
+        {
+          "label": "AP: House 344-74",
+          "url": "https://www.opb.org/article/2026/12/09/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown"
+        }
+      ],
+      "reddit": {
+        "title": "Trump signs H.R. 1520 Saturday — stopgap funds federal government through March 19, 2027 and averts midnight shutdown",
+        "body": "President Trump signed the stopgap funding bill on Saturday Dec 12, averting the midnight shutdown Congress was racing to prevent.\n\n* House 344-74 on Wed Dec 9\n* Senate 82-14 late Fri Dec 11 — ~3 hours before funding expired at midnight\n* Signed Sat Dec 12 as H.R. 1520, the *Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027*\n* Most federal agencies funded through **March 19, 2027**\n* Full-year FY27 appropriations for the **Legislative Branch**, **Military Construction** and **Veterans Affairs**\n\nThree things the deal does NOT do:\n\n1. **No NDAA** — the National Defense Authorization Act was not resolved and is not part of this package.\n2. **No Iran restrictions** — Democrats' push to curb funding for offensive U.S. military operations against Iran was left out.\n3. **No long-term fix** — Congress must pass full-year bills for the remaining agencies before the next cliff.\n\nNext catalysts: next funding deadline Mar 19 2027 (the incoming Congress, with Democrats set to control both chambers, inherits the fight).\n\nFull breakdown: [https://stock-tldr.xyz/releases/hr-1520-stopgap-signed-dec-12-2026](https://stock-tldr.xyz/releases/hr-1520-stopgap-signed-dec-12-2026)"
+      },
+      "publishDate": "2026-12-13T03:31:14.431Z"
+    },
     {
       "id": "us-stocks-dec-11-oil-plunge-chip-rebound-2026",
       "categories": [
