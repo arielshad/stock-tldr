@@ -1,8 +1,82 @@
 {
-  "generatedAt": "2026-12-13T03:31:14.431Z",
+  "generatedAt": "2026-12-14T02:53:02.225Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "boj-tankan-dec-2026-record-highs",
+      "categories": [
+        "macro"
+      ],
+      "title": "BOJ December 2026 Tankan (Mon Dec 14 2026, 08:50 JST / 23:50 UTC Dec 13) — large manufacturers business conditions DI +27 beats +26 est and tops September's +24 (highest in LSEG data back to 2004), large non-manufacturers DI +36 (vs +35 est) also a record; FY2026 all-enterprises capex plan revised up to +8.5% Y/Y; Nikkei 225 rallies ~2% in Monday morning trade and SoftBank Group +6.66% as print keeps BOJ rate-hike case alive",
+      "org": "Bank of Japan",
+      "date": "2026-12-14",
+      "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "summary": "BOJ's Dec 2026 Tankan: large manufacturers DI +27 (vs +26 est, prior +24) is the highest since 2004 per LSEG; large non-manufacturers DI +36 (vs +35 est). FY2026 capex plan +8.5% Y/Y. Nikkei +~2% in morning trade, SoftBank +6.66%.",
+      "tags": [
+        "boj",
+        "tankan",
+        "japan",
+        "macro",
+        "business-sentiment",
+        "capex",
+        "manufacturers",
+        "rate-hike",
+        "yen",
+        "nikkei",
+        "q4-2026"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Large Mfg DI": "+27 (vs +26 est, prior +24)",
+        "Large Non-Mfg DI": "+36 (vs +35 est, prior +35)",
+        "All Enterprises DI": "+22 (prior +21)",
+        "Small Mfg DI": "+18 (prior +14)",
+        "Small Non-Mfg DI": "+17 (prior +15)",
+        "FY2026 all-enterprises capex": "+8.5% Y/Y (revised +0.8)",
+        "FY2026 all-enterprises current profits": "+9.0% Y/Y (revised +6.6)",
+        "FY2026 USD/JPY assumption": "155.36 (vs 154.23 in Sep survey)",
+        "Response rate": "99.4% (9,067 enterprises)",
+        "Nikkei 225 (morning trade)": "+~2%",
+        "SoftBank Group (9984.T)": "+6.66%"
+      },
+      "explainer": {
+        "tagline": "Japan's Dec 2026 Tankan posts record large-manufacturer and large-non-manufacturer sentiment, keeping the BOJ rate-hike case live and lifting the Nikkei.",
+        "whatIsIt": "The Bank of Japan's December 2026 Tankan — the quarterly survey of ~9,000 businesses — printed stronger than consensus across every major headline. Large manufacturers' business conditions diffusion index rose to +27 from +24 in September, beating a Reuters poll of +26 and marking the highest reading in LSEG's series going back to 2004. Large non-manufacturers rose to +36 from +35, also a record. The survey was released Monday Dec 14 at 08:50 Tokyo time (23:50 UTC Dec 13).",
+        "howItWorks": "The Tankan DI is the share of respondents reporting 'favorable' conditions minus the share reporting 'unfavorable.' Response rate was 99.4% across 9,067 sample enterprises, with answers collected Nov 10–Dec 11. Small manufacturers rose to +18 from +14; small non-manufacturers to +17 from +15; all-enterprises DI +22 from +21. March 2027 forecasts moderated (large mfg +23, all enterprises +16), consistent with the historical pattern of firms under-projecting forward DI. Capex plans for FY2026 were revised up to +8.5% Y/Y for all enterprises (prior +7.7%), with large manufacturers at +11.4% and large non-manufacturers at +11.4%. FY2026 current profits forecast was revised to +9.0% Y/Y from +2.4%. Inflation expectations softened a touch: 1-year ahead general prices to +2.5% from +2.6%. The USD/JPY assumption embedded in corporate plans rose to 155.36 for FY2026 from 154.23 in the September survey.",
+        "whyItMatters": "The print lands into a tight BOJ debate after the central bank held at 1.25% on Oct 30 with Takata dissenting for a hike and raised its FY2027 core CPI forecast to +2.6%. Solid sentiment plus upwardly revised profit and capex plans strengthens the hawks' case for further tightening into early 2027. In Monday morning Tokyo trade the Nikkei 225 rose over 2%, with SoftBank Group +6.66%, Lasertec +6.16%, Advantest +4.02% and Tokyo Electron +1.46% leading AI-linked names higher; the Topix added 0.99% and the Kospi +1.79%. Japanese banks and exporters benefit from a firmer tightening path, while yen-sensitive importers face the crosscurrent of a weaker-than-assumed exchange rate (corporate USD/JPY assumption 155.36 vs spot generally stronger of late).",
+        "forWho": "macro traders, JPY desks, Japan equity allocators",
+        "tryIt": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bank_of_Japan_2010.jpg/1280px-Bank_of_Japan_2010.jpg",
+        "alt": "Bank of Japan head office building in Nihonbashi, Tokyo",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "BOJ Dec 2026 Tankan",
+          "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+        },
+        {
+          "label": "BOJ Summary PDF",
+          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+        },
+        {
+          "label": "CNBC Asia Markets",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "Tankan Release Page",
+          "url": "https://www.boj.or.jp/en/statistics/tk/index.htm"
+        }
+      ],
+      "reddit": {
+        "title": "Japan BOJ Dec Tankan smashes expectations — large-manufacturer DI +27 highest since 2004, large non-manufacturer +36 record; Nikkei +2%, SoftBank +6.66%",
+        "body": "Japan's December Tankan, released Mon Dec 14 08:50 JST, came in hot across the board and keeps the BOJ rate-hike case alive.\n\n* Large manufacturers DI +27 vs +26 est (prior +24) — highest in LSEG series back to 2004\n* Large non-manufacturers DI +36 vs +35 est — also a record\n* All enterprises DI +22 (prior +21); small mfg +18 (from +14); small non-mfg +17 (from +15)\n* FY2026 all-enterprises capex plan revised to +8.5% Y/Y; current profits forecast +9.0% Y/Y (vs +2.4% in Sep)\n* Corporate USD/JPY assumption for FY2026 nudged up to 155.36 from 154.23\n\nMarket reaction in Tokyo morning trade:\n\n1. **Nikkei 225 up ~2%** with Topix +0.99%\n2. **AI-chip names leading** — SoftBank Group +6.66%, Lasertec +6.16%, Advantest +4.02%, Tokyo Electron +1.46%\n3. **Rate-hike case firms** — print follows BOJ's Oct 30 hold at 1.25% with Takata dissenting for a hike and an FY2027 core CPI forecast lifted to +2.6%\n\nNext catalysts: Oracle earnings Monday, US November PPI Tue Dec 15, Micron Thursday.\n\nFull breakdown: [https://stock-tldr.xyz/releases/boj-tankan-dec-2026-record-highs](https://stock-tldr.xyz/releases/boj-tankan-dec-2026-record-highs)"
+      },
+      "publishDate": "2026-12-14T02:53:02.225Z"
+    },
     {
       "id": "hr-1520-stopgap-signed-dec-12-2026",
       "categories": [

@@ -17932,6 +17932,30 @@
         "crypto",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261214t025302z",
+      "timestamp": "2026-12-14T02:53:02.225Z",
+      "source": "github-actions-sweep",
+      "summary": "Thin weekend sweep: Sat Dec 12 and Sun Dec 13 produced little incremental market-moving news beyond items already in the feed (H.R. 1520 stopgap, WTI Iran de-escalation, Fri Dec 11 close, GME ATM, RH miss, Nov CPI, FOMC hike). The one clear add is the BOJ Dec 2026 Tankan released at 23:50 UTC Dec 13 (08:50 JST Dec 14), with record large-mfg DI +27 and large non-mfg DI +36, driving a ~2% Nikkei rally and reinforcing the BOJ tightening case.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "boj-tankan-dec-2026-record-highs",
+          "title": "BOJ December 2026 Tankan (Mon Dec 14 2026, 08:50 JST / 23:50 UTC Dec 13) — large manufacturers business conditions DI +27 beats +26 est and tops September's +24 (highest in LSEG data back to 2004), large non-manufacturers DI +36 (vs +35 est) also a record; FY2026 all-enterprises capex plan revised up to +8.5% Y/Y; Nikkei 225 rallies ~2% in Monday morning trade and SoftBank Group +6.66% as print keeps BOJ rate-hike case alive",
+          "category": "macro",
+          "note": "Dec 2026 BOJ Tankan beat consensus across the board; large-mfg DI +27 is the highest since 2004 per LSEG; moves Nikkei +~2% in Monday morning trade."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro"
+      ]
     }
   ]
 }
