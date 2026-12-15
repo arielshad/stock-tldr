@@ -1,8 +1,317 @@
 {
-  "generatedAt": "2026-12-14T02:53:02.225Z",
+  "generatedAt": "2026-12-15T09:12:08.818Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-14-banks-tech-slide-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "US stocks Mon Dec 14 2026 — S&P 500 -1.15% to 6,984.58, Dow -1.01% to 48,499.55, Nasdaq -1.18% to 23,308.75 as early rally fades on bank + tech slide; 9 of 11 sectors down, VIX +5.85% to 24.61, 10Y eases to 4.86%; BMY -8.4% on stroke-trial fail, Boeing -5.44%, Intel -5.11%",
+      "org": "New York Stock Exchange",
+      "date": "2026-12-14",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+      "summary": "US equities gave up morning gains, with banks and chips leading nine of 11 sectors lower on rate and cyber concerns. BMY sank 8.4% after milvexian stroke fail; Oracle +1.5% RTH then rallied AH on earnings.",
+      "tags": [
+        "us-stocks",
+        "sp500",
+        "dow",
+        "nasdaq",
+        "russell2000",
+        "banks",
+        "semis",
+        "vix",
+        "10y-yield",
+        "bmy",
+        "boeing",
+        "intel",
+        "oracle",
+        "dec-14-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "^IXIC",
+        "^RUT"
+      ],
+      "metrics": {
+        "S&P 500": "6,984.58 (-1.15%, -81.59 pts)",
+        "Dow": "48,499.55 (-1.01%, -494.33 pts)",
+        "Nasdaq Comp": "23,308.75 (-1.18%, -279.21 pts)",
+        "Russell 2000": "2,620.58 (-0.97%, -25.58 pts)",
+        "PHLX Semi (SOX)": "8,886.08 (-3.07%)",
+        "VIX": "24.61 (+5.85%)",
+        "10Y yield": "4.86% (-2bp)",
+        "Brent crude": "$84.78/bbl"
+      },
+      "explainer": {
+        "tagline": "Stocks drop Monday Dec 14 as bank and chip names fade an early rally, with BMY's trial miss headlining a broad decline.",
+        "whatIsIt": "The S&P 500 lost 1.15% to 6,984.58 on Monday, extending a stretch of weakness as cyclicals and large-cap tech sold off into the close. The Dow fell 494 points to 48,499.55, the Nasdaq Composite dropped 1.18% to 23,308.75 and the Russell 2000 slipped 0.97% to 2,620.58. The S&P had been up almost 1% intraday.",
+        "howItWorks": "Nine of 11 sector ETFs finished red. Financials and tech were the heaviest drags: JPM -2.91%, BAC -2.36%, WFC -2.21% on rate-hike-into-recession and cybersecurity worries; the PHLX Semi fell 3.07% with Intel -5.11%, Qualcomm -4.69% and Lam Research -4.21%. Boeing -5.44% led industrial losers and BMY cratered 8.4% after its Librexia-STROKE Phase 3 missed its primary endpoint. Winners were thin: Tesla +3.84% to $362.57, Skydance +9.63%, Incyte +5.90% on myelofibrosis data. VIX jumped 5.85% to 24.61; 10Y Treasury eased 2bp to 4.86%; Brent settled at $84.78.",
+        "whyItMatters": "The tape confirms that December's post-FOMC path of higher-for-longer rates — with the SEP median showing two more 2027 hikes — is weighing on cyclicals and funding-sensitive AI capex names. Oracle (+1.5% RTH) and Cloudflare both rose in after-hours on earnings beats and a mega AI deal, but breadth is deteriorating ahead of Tuesday PPI and Wednesday retail sales.",
+        "forWho": "US equity desks, macro traders, sector rotation watchers",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/960px-New_York_Stock_Exchange_Facade_2015.jpg",
+        "alt": "New York Stock Exchange facade on Wall Street",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "AP Market Close",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "label": "Stock Titan Recap",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        },
+        {
+          "label": "Bell Recap",
+          "url": "https://bellrecap.com/stock-market-today-december-14-2026"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "label": "Nasdaq Chart",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        }
+      ],
+      "reddit": {
+        "title": "S&P 500 -1.15%, Dow -494 pts, 9 of 11 sectors red — banks and chips drag Monday 12/14 close into the Fed's 'higher for longer' cloud",
+        "body": "Monday's tape gave up an early rally and finished broadly lower.\n\n* S&P 500 6,984.58, -1.15% (-81.59)\n* Dow 48,499.55, -1.01% (-494.33)\n* Nasdaq Comp 23,308.75, -1.18% (-279.21)\n* Russell 2000 2,620.58, -0.97%\n* PHLX Semi (SOX) -3.07%; VIX +5.85% to 24.61; 10Y 4.86% (-2bp)\n\nThree drivers lined up:\n\n1. **Banks under pressure** — JPM -2.91%, BAC -2.36%, WFC -2.21% as higher-for-longer rates + global-financial-cyber headlines weighed.\n2. **Chips led tech lower** — Intel -5.11%, Qualcomm -4.69%, Lam Research -4.21% hit the PHLX Semi for 3.07%.\n3. **Single-name wipeout** — BMY -8.4% after Librexia-STROKE Phase 3 missed primary endpoint; Boeing -5.44%.\n\nUpside standouts: Tesla +3.84%, Incyte +5.90% on MF data. Oracle +1.5% RTH then popped after-hours on Q2 cloud-infra +146%; Cloudflare also higher AH on a $8.6B CPU deal.\n\nNext catalysts: Tue PPI 8:30 ET, Wed retail sales, Micron earnings Thu.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-14-banks-tech-slide-2026](https://stock-tldr.xyz/releases/us-stocks-dec-14-banks-tech-slide-2026)"
+      },
+      "publishDate": "2026-12-15T09:12:08.818Z"
+    },
+    {
+      "id": "orcl-q2-fy27-earnings-dec-14-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Oracle (ORCL) Q2 FY27 (Mon Dec 14 2026 after close, quarter ended Nov 30 2026) — revenue $22.1B (+38% Y/Y) beats ~$21.3B est, non-GAAP EPS $2.04 beats $1.89 est and tops $1.85–$1.93 guide; cloud infra revenue $10.0B (+146%) supplies ~99% of the growth; RPO $638B (down from $664B at Aug 31, miss vs $691.83B est) raises financing-model questions as FCF stays at -$24.4B (7th straight negative quarter) on $30.8B Q2 capex; FY27 capex reaffirmed at $90–95B and non-GAAP EPS raised above $8.10; stock closed $98.60 (+1.46%) and briefly ran to $105.74 after-hours before fading to $99.52",
+      "org": "Oracle",
+      "date": "2026-12-14",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "summary": "Oracle's Q2 FY27 revenue jumped 38% to $22.1B on cloud-infra +146%, beating guidance. But RPO dropped to $638B vs $691B est, FCF stayed at -$24.4B and capex hit $30.8B, keeping the AI-capex funding debate alive.",
+      "tags": [
+        "earnings",
+        "q2-fy27",
+        "cloud-infrastructure",
+        "oci",
+        "ai-capex",
+        "rpo-decline",
+        "negative-fcf",
+        "ampere",
+        "softbank",
+        "dec-14-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "ORCL"
+      ],
+      "metrics": {
+        "Revenue": "$22.1B (+38% Y/Y) vs ~$21.3B est, above 30–34% guide",
+        "Cloud revenue": "$14.3B (+80%)",
+        "Cloud infrastructure (OCI)": "$10.0B (+146%)",
+        "Non-GAAP EPS": "$2.04 vs $1.89 est and $1.85–$1.93 guide",
+        "GAAP EPS": "$1.58 vs $2.10 Y/Y",
+        "RPO": "$638B (down from $664B Aug 31; vs ~$691.83B est; +$115B Y/Y)",
+        "Q2 capex": "$30.8B vs $6.4B op cash flow",
+        "Free cash flow": "-$24.4B (7th straight negative quarter)",
+        "Debt / cash": "$134.9B long-term debt vs $33.9B cash",
+        "Q3 guide": "rev +36–40%, cloud +75–81%, non-GAAP EPS $2.03–$2.11",
+        "FY27 guide": "revenue >$90B, non-GAAP EPS >$8.10, capex $90–95B",
+        "Close / AH high / AH last": "$98.60 (+1.46%) / $105.74 / $99.52"
+      },
+      "explainer": {
+        "tagline": "Oracle crushes Q2 top line on 146% OCI growth, but RPO decline, -$24B FCF and $135B debt keep the AI-funding question center stage.",
+        "whatIsIt": "Oracle reported fiscal Q2 2027 (quarter ended Nov 30 2026) on Monday after the close. Revenue of $22.1B grew 38% and non-GAAP EPS of $2.04 beat consensus and Oracle's own $1.85–$1.93 guide. Cloud infrastructure (OCI) more than doubled to $10.0B, supplying essentially all of the quarter's $6.0B incremental revenue.",
+        "howItWorks": "Cloud revenue hit $14.3B (+80%), well above the 65–71% guide; apps grew 10%, while on-prem software fell 4% to $5.64B. The headline negative: remaining performance obligations dropped to $638B from $664B at August 31 and missed the $691.83B consensus, the company offering no explanation. Capex was $30.8B against $6.4B of operating cash flow, leaving free cash flow at -$24.4B and marking the seventh straight negative-FCF quarter. Long-term debt rose to $134.9B against $33.9B of cash. For Q3, Oracle guided revenue growth of 36–40%, cloud 75–81% and non-GAAP EPS of $2.03–$2.11. For FY27 it reaffirmed revenue above $90B and raised non-GAAP EPS guidance to above $8.10 while reaffirming $90–95B of full-year capex. The board declared a $0.50 quarterly dividend. ORCL closed at $98.60 (+1.46%) in regular trading, spiked to $105.74 after the release and traded at $99.52 at 5:16 p.m. ET.",
+        "whyItMatters": "The print is the clearest AI-cloud revenue beat since Oracle began carrying hyperscaler training workloads, but it hard-codes the question that has been driving the stock lower since its $116 November offering: can Oracle finance a $90–95B capex program with free cash flow deep in the red, debt near $135B and a backlog that unexpectedly shrank this quarter? New CEO Clay Magouyrk and CFO Hilary Maxson have reiterated no plan to raise additional capital through FY2030 beyond refinancings; the AH round-trip ($105.74 high to $99.52) suggests the Street took the beat but refused to pay up until RPO turns back higher.",
+        "forWho": "AI/cloud analysts, enterprise-software funds, credit desks tracking hyperscaler capex",
+        "tryIt": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/1280px-Oracle_Campus_in_Austin_2018.jpg",
+        "alt": "Oracle campus building in Austin, Texas",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K (Dec 14)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+        },
+        {
+          "label": "CNBC Report",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "label": "StockTitan Analysis",
+          "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+        },
+        {
+          "label": "ORCL Quote",
+          "url": "https://finance.yahoo.com/quote/ORCL/"
+        }
+      ],
+      "reddit": {
+        "title": "Oracle Q2 FY27: revenue +38% to $22.1B on cloud infra +146% — but RPO drops to $638B (miss) and FCF is -$24.4B on $30.8B Q2 capex",
+        "body": "Oracle just put up the cleanest AI-cloud revenue print of the cycle and still left the funding debate open.\n\n* Revenue $22.1B (+38%), beats ~$21.3B est and tops 30–34% guide\n* Non-GAAP EPS $2.04 vs $1.89 est and $1.85–$1.93 guide\n* Cloud revenue $14.3B (+80%); Cloud infrastructure $10.0B (+146%)\n* RPO $638B — DOWN from $664B in August and vs ~$691.83B est\n* Q2 capex $30.8B against $6.4B op cash flow; FCF -$24.4B, 7th straight negative quarter\n* Long-term debt $134.9B vs $33.9B cash; $0.50 quarterly dividend declared\n\nGuidance:\n\n1. **Q3**: rev +36–40%, cloud +75–81%, non-GAAP EPS $2.03–$2.11\n2. **FY27**: revenue >$90B, non-GAAP EPS raised to >$8.10, capex reaffirmed $90–95B\n\nStock closed $98.60 (+1.46%), ran to $105.74 after-hours then faded to $99.52 — still 14% below the $116 November offering price.\n\nNext catalysts: Tue PPI, Thu Micron earnings, FY27 Q3 report ~March 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/orcl-q2-fy27-earnings-dec-14-2026](https://stock-tldr.xyz/releases/orcl-q2-fy27-earnings-dec-14-2026)"
+      },
+      "publishDate": "2026-12-15T09:12:08.818Z"
+    },
+    {
+      "id": "bmy-milvexian-librexia-stroke-fail-dec-14-2026",
+      "categories": [
+        "mover",
+        "regulatory"
+      ],
+      "title": "Bristol-Myers Squibb (BMY) -~8.4% to ~$55 on Mon Dec 14 2026 — Phase 3 Librexia-STROKE trial of milvexian 25mg BID + antiplatelet therapy misses primary endpoint vs placebo in secondary stroke prevention; drug showed numerical reduction in recurrent strokes but no statistically significant superiority and no excess major bleeding; stock on pace for worst session since January 2019; J&J (JNJ, co-developer) -~1% premarket; Phase 3 Librexia-AF at 100mg BID vs Eliquis with Q1 2027 topline is now the lone remaining shot after Librexia-ACS was halted Nov 2025",
+      "org": "Bristol Myers Squibb",
+      "date": "2026-12-14",
+      "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-drops-milvexian-134400874.html",
+      "summary": "BMY sank ~8.4% as Phase 3 Librexia-STROKE missed its primary endpoint — milvexian 25mg twice daily added to antiplatelets was not statistically superior to placebo. Librexia-AF Q1 2027 is the last remaining shot on goal.",
+      "tags": [
+        "pharma",
+        "biotech",
+        "clinical-trial",
+        "phase-3",
+        "librexia-stroke",
+        "milvexian",
+        "factor-xia",
+        "jnj-partnership",
+        "worst-day-since-2019",
+        "dec-14-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "BMY",
+        "JNJ"
+      ],
+      "metrics": {
+        "BMY move (intraday)": "-~10% morning, settling ~-8.4%",
+        "BMY price": "~$55 (premarket $55.58, down from $60+ Friday)",
+        "JNJ premarket": "-~1%",
+        "Trial": "Phase 3 Librexia-STROKE (NCT05702034)",
+        "Dose tested": "Milvexian 25mg twice daily + antiplatelet vs placebo",
+        "Primary endpoint": "Missed — numerical reduction in recurrent stroke, not statistically superior",
+        "Safety": "No excess major bleeding vs placebo",
+        "Pace": "Worst session for BMY since January 2019"
+      },
+      "explainer": {
+        "tagline": "Milvexian misses in stroke — BMY's Factor XIa program loses its second Phase 3 of the cycle, leaving the Eliquis-killer bet riding on atrial fibrillation.",
+        "whatIsIt": "Bristol Myers Squibb and partner Johnson & Johnson disclosed on Monday that their Phase 3 Librexia-STROKE trial of the oral Factor XIa inhibitor milvexian missed its primary endpoint of reducing recurrent ischemic stroke in patients who had suffered a prior stroke or TIA. The drug was dosed at 25mg twice daily on top of antiplatelet therapy and compared with placebo.",
+        "howItWorks": "The study showed a numerical reduction in recurrent strokes on milvexian but failed to demonstrate statistical superiority over placebo. Safety was clean — no excess major bleeding was seen. BMY shares traded down more than 10% in morning trading before settling about 8.4% lower near $55, putting the stock on pace for its worst day since January 2019. J&J, the partner, was down roughly 1% in premarket. The last standing registrational milvexian study is the Phase 3 Librexia-AF trial, which tests the drug at 100mg twice daily head-to-head against Bristol-Myers/Pfizer's Eliquis in atrial fibrillation; topline is expected in Q1 2027. A sister Librexia-ACS trial in acute coronary syndrome was halted for futility in November 2025.",
+        "whyItMatters": "The Factor XIa class has been positioned since 2022 as the heir-apparent to the $18B/year Eliquis/Xarelto franchise, with clean bleeding profiles enabling broader use. Back-to-back Phase 3 failures (ACS in 2025, STROKE in 2026) deflate milvexian's commercial case even if the AF readout is positive, and compress the pipeline optionality analysts had assigned to BMY's cardiovascular franchise ahead of Eliquis's late-decade LOE cliff. Bayer's competing Factor XIa inhibitor asundexian (Oceanic-STROKE) also failed, but the class's lone recent positive readout came from Oceanic-AF.",
+        "forWho": "biotech specialists, long-only pharma analysts, cardiovascular desks",
+        "tryIt": "https://finance.yahoo.com/quote/BMY/"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bristolmyersprincetonfacility.jpg/1280px-Bristolmyersprincetonfacility.jpg",
+        "alt": "Bristol Myers Squibb Princeton facility exterior",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "Yahoo/Proactive Coverage",
+          "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-drops-milvexian-134400874.html"
+        },
+        {
+          "label": "Stocktwits Trading Desk",
+          "url": "https://stocktwits.com/news-articles/markets/equity/bristol-myers-late-stage-stroke-trial-fails-to-meet-primary-goal-bmy-stock-on-track-for-worst-day-in-nearly-8-years/cN5vUolR961"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05702034",
+          "url": "https://classic.clinicaltrials.gov/ct2/show/results/NCT05702034"
+        },
+        {
+          "label": "BMY Quote",
+          "url": "https://finance.yahoo.com/quote/BMY/"
+        },
+        {
+          "label": "JNJ Quote",
+          "url": "https://finance.yahoo.com/quote/JNJ/"
+        }
+      ],
+      "reddit": {
+        "title": "BMY -~8.4% to ~$55 — Phase 3 milvexian Librexia-STROKE misses primary endpoint, worst day since January 2019 for Bristol-Myers",
+        "body": "Another big Factor XIa setback for Bristol-Myers and J&J.\n\n* BMY -more than 10% in morning trading, settling ~-8.4% near $55\n* JNJ -~1% premarket (co-developer)\n* Phase 3 Librexia-STROKE missed primary endpoint — milvexian 25mg BID + antiplatelet failed to beat placebo on recurrent stroke\n* Drug showed a *numerical* reduction but no statistical superiority\n* Safety clean — no excess major bleeding\n* Worst session for BMY since January 2019\n\nContext — this is the second back-to-back Phase 3 miss for milvexian:\n\n1. **Librexia-ACS**: halted for futility November 2025\n2. **Librexia-STROKE**: missed today\n3. **Librexia-AF**: last remaining shot — tests milvexian 100mg BID vs Eliquis in AF, topline expected Q1 2027\n\nThe Factor XIa class had been pitched since 2022 as the Eliquis / Xarelto successor; Bayer's competing asundexian (Oceanic-STROKE) also failed.\n\nNext catalysts: Librexia-AF Q1 2027 readout; JPM Healthcare conference early January.\n\nFull breakdown: [https://stock-tldr.xyz/releases/bmy-milvexian-librexia-stroke-fail-dec-14-2026](https://stock-tldr.xyz/releases/bmy-milvexian-librexia-stroke-fail-dec-14-2026)"
+      },
+      "publishDate": "2026-12-15T09:12:08.818Z"
+    },
+    {
+      "id": "net-8-6b-ai-deal-dec-14-2026",
+      "categories": [
+        "mover"
+      ],
+      "title": "Cloudflare (NET) 8-K Mon Dec 14 2026 after close — announces 7-year agreement worth more than $8.6B with unnamed 'leading U.S.-based AI company', $7.9B for CPU compute infrastructure plus pool-of-funds >$750M in cloud services; ~$1.2B average annual contract value and ~$2.3B incremental capex funded from $5.1B of balance-sheet cash/securities (Q3 FY26); ~45% of capacity deployed by end of Q2 FY27, fully deployed by year-end FY27; Q4 FY26 revenue guided $875.0–876.0M and FY26 revenue guided $2,993.0–2,994.0M reflect de minimis benefit; stock rallied in AH alongside Oracle",
+      "org": "Cloudflare",
+      "date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+      "summary": "Cloudflare signed a 7-year, $8.6B+ CPU compute and cloud-services deal with an unnamed leading US AI company, $1.2B ACV. Shares rallied after-hours alongside Oracle's print.",
+      "tags": [
+        "cloud",
+        "ai-capex",
+        "cpu-compute",
+        "contract-win",
+        "8-k",
+        "guidance",
+        "dec-14-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "NET"
+      ],
+      "metrics": {
+        "Deal value": ">$8.6B over 7 years",
+        "CPU compute contract": "$7.9B",
+        "Cloud services pool-of-funds": ">$750M",
+        "Avg annual contract value": "~$1.2B",
+        "Incremental capex": "~$2.3B (funded from $5.1B cash/securities as of Q3 FY26)",
+        "Deployment timing": "~45% by Q2 FY27 end, fully deployed by year-end FY27",
+        "Customer": "Leading U.S.-based AI company (unnamed)",
+        "Q4 FY26 revenue guide": "$875.0–876.0M",
+        "FY26 revenue guide": "$2,993.0–2,994.0M"
+      },
+      "explainer": {
+        "tagline": "Cloudflare lands its biggest-ever deal: a 7-year, $8.6B+ CPU-compute contract with an unnamed AI giant, with full deployment by year-end 2027.",
+        "whatIsIt": "In an 8-K filed after the close Monday, Cloudflare announced a seven-year agreement with 'a leading U.S.-based AI company' valued at more than $8.6B. The contract has two parts: a $7.9B commitment for CPU compute infrastructure and an expansion of the customer's existing pool-of-funds commitment for more than $750M in cloud services.",
+        "howItWorks": "The deal averages about $1.2B in annual contract value, roughly 40% of Cloudflare's current FY26 revenue run-rate. Cloudflare will fund an estimated $2.3B of incremental capex from the $5.1B of cash and securities on its balance sheet at Q3 FY26, with about 45% of capacity deployed by the end of Q2 FY27 and full deployment by year-end FY27. The company also reaffirmed Q4 FY26 revenue guidance of $875.0–876.0M and FY26 revenue of $2,993.0–2,994.0M, both of which it said reflect only 'de minimis' benefit from the new agreement — i.e. revenue recognition starts in earnest in FY27. CEO Matthew Prince and CFO Thomas Seifert said the contract has 'best-in-class unit economics' and is 'significantly accretive' to long-term margin targets.",
+        "whyItMatters": "The announcement is Cloudflare's largest single contract ever and signals that AI-workload demand is beginning to spill from GPU training onto distributed CPU inference / edge compute, where Cloudflare's 300+ PoP network is a differentiator. It sits alongside Oracle's same-day OCI print as another data point that hyperscaler-tier capex contracts are now moving into tier-2 infrastructure vendors. Shares rose in after-hours trading alongside Oracle.",
+        "forWho": "cloud infrastructure analysts, AI-capex watchers, software growth funds",
+        "tryIt": "https://finance.yahoo.com/quote/NET/"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/1280px-Cloudflare_office_entrance_area.jpg",
+        "alt": "Cloudflare office entrance area",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K Exhibit 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+        },
+        {
+          "label": "NET Quote",
+          "url": "https://finance.yahoo.com/quote/NET/"
+        }
+      ],
+      "reddit": {
+        "title": "Cloudflare (NET) 8-K: $8.6B+, 7-year CPU-compute deal with unnamed 'leading US AI company' — $1.2B ACV, full deployment by end-FY27",
+        "body": "Cloudflare just dropped an 8-K after the close with its biggest contract ever.\n\n* 7-year agreement worth more than $8.6B with an unnamed leading U.S.-based AI company\n* $7.9B CPU compute infrastructure + >$750M pool-of-funds for cloud services\n* ~$1.2B average annual contract value — roughly 40% of current FY26 revenue run-rate\n* ~$2.3B incremental capex, funded from $5.1B cash/securities as of Q3 FY26\n* ~45% of capacity live by end Q2 FY27; fully deployed by year-end FY27\n* Q4 FY26 rev reaffirmed at $875.0–876.0M; FY26 at $2,993.0–2,994.0M — says new deal is 'de minimis' to FY26\n* CFO: 'best-in-class unit economics', 'significantly accretive' to long-term margin targets\n\nThe AI-capex story is bleeding out from GPU-centric hyperscalers into CPU/inference/edge infrastructure where Cloudflare's 300+ PoP footprint is a differentiator. Stock moved higher after-hours alongside Oracle's print.\n\nNext catalysts: Q4 FY26 earnings Feb 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/net-8-6b-ai-deal-dec-14-2026](https://stock-tldr.xyz/releases/net-8-6b-ai-deal-dec-14-2026)"
+      },
+      "publishDate": "2026-12-15T09:12:08.818Z"
+    },
     {
       "id": "boj-tankan-dec-2026-record-highs",
       "categories": [

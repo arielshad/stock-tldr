@@ -17956,6 +17956,52 @@
       "coverage": [
         "macro"
       ]
+    },
+    {
+      "id": "sweep-20261215t091208z",
+      "timestamp": "2026-12-15T09:12:08.818Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 15 2026 09:00 UTC sweep — covered Monday Dec 14 market close (S&P -1.15%), Oracle Q2 FY27 (cloud infra +146%, RPO $638B surprise decline), BMY milvexian Librexia-STROKE Phase 3 failure (-8.4%), and Cloudflare's $8.6B+ 7-year CPU compute deal filed via 8-K after close.",
+      "counts": {
+        "added": 4,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-14-banks-tech-slide-2026",
+          "title": "US stocks Mon Dec 14 2026 — S&P 500 -1.15% to 6,984.58, Dow -1.01% to 48,499.55, Nasdaq -1.18% to 23,308.75 as early rally fades on bank + tech slide; 9 of 11 sectors down, VIX +5.85% to 24.61, 10Y eases to 4.86%; BMY -8.4% on stroke-trial fail, Boeing -5.44%, Intel -5.11%",
+          "category": "mover",
+          "note": "Daily market close — broad selloff after morning rally, bank + semi sector leadership down, VIX +5.85%, ahead of Tue PPI / Wed retail sales."
+        },
+        {
+          "id": "orcl-q2-fy27-earnings-dec-14-2026",
+          "title": "Oracle (ORCL) Q2 FY27 (Mon Dec 14 2026 after close, quarter ended Nov 30 2026) — revenue $22.1B (+38% Y/Y) beats ~$21.3B est, non-GAAP EPS $2.04 beats $1.89 est and tops $1.85–$1.93 guide; cloud infra revenue $10.0B (+146%) supplies ~99% of the growth; RPO $638B (down from $664B at Aug 31, miss vs $691.83B est) raises financing-model questions as FCF stays at -$24.4B (7th straight negative quarter) on $30.8B Q2 capex; FY27 capex reaffirmed at $90–95B and non-GAAP EPS raised above $8.10; stock closed $98.60 (+1.46%) and briefly ran to $105.74 after-hours before fading to $99.52",
+          "category": "earnings",
+          "note": "Primary AI-cloud revenue beat but RPO dropped $26B QoQ ($691B miss vs est), FCF -$24.4B keeps funding debate open — stock round-tripped the AH pop."
+        },
+        {
+          "id": "bmy-milvexian-librexia-stroke-fail-dec-14-2026",
+          "title": "Bristol-Myers Squibb (BMY) -~8.4% to ~$55 on Mon Dec 14 2026 — Phase 3 Librexia-STROKE trial of milvexian 25mg BID + antiplatelet therapy misses primary endpoint vs placebo in secondary stroke prevention; drug showed numerical reduction in recurrent strokes but no statistically significant superiority and no excess major bleeding; stock on pace for worst session since January 2019; J&J (JNJ, co-developer) -~1% premarket; Phase 3 Librexia-AF at 100mg BID vs Eliquis with Q1 2027 topline is now the lone remaining shot after Librexia-ACS was halted Nov 2025",
+          "category": "mover",
+          "note": "Single-name mover (-~8.4%) on Phase 3 Librexia-STROKE primary-endpoint miss; worst BMY session since 2019; Librexia-AF Q1 2027 is last-remaining readout."
+        },
+        {
+          "id": "net-8-6b-ai-deal-dec-14-2026",
+          "title": "Cloudflare (NET) 8-K Mon Dec 14 2026 after close — announces 7-year agreement worth more than $8.6B with unnamed 'leading U.S.-based AI company', $7.9B for CPU compute infrastructure plus pool-of-funds >$750M in cloud services; ~$1.2B average annual contract value and ~$2.3B incremental capex funded from $5.1B of balance-sheet cash/securities (Q3 FY26); ~45% of capacity deployed by end of Q2 FY27, fully deployed by year-end FY27; Q4 FY26 revenue guided $875.0–876.0M and FY26 revenue guided $2,993.0–2,994.0M reflect de minimis benefit; stock rallied in AH alongside Oracle",
+          "category": "mover",
+          "note": "Largest-ever Cloudflare contract ($8.6B / 7yr / unnamed AI customer), after-hours rally — sits alongside Oracle Q2 print as AI capex spillover into CPU/edge infra."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings",
+        "mover",
+        "macro",
+        "sector",
+        "regulatory"
+      ]
     }
   ]
 }
