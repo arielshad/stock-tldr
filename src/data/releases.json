@@ -1,8 +1,249 @@
 {
-  "generatedAt": "2026-12-15T09:12:08.818Z",
+  "generatedAt": "2026-12-16T05:29:03.829Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-15-ppi-dow-rout-2026",
+      "categories": [
+        "mover",
+        "macro"
+      ],
+      "title": "US stocks Tue Dec 15 2026 — Dow -1.62% to 47,713.51 (-786 pts, 5th straight loss) ERASES 2026 gains, S&P 500 -1.30% to 6,893.46, Nasdaq -0.87% to 23,106.43 as hot core PPI +0.4% M/M (2x est) lifts Jan Fed hike odds to 85%; all 11 S&P sectors lower, VIX 25.40 (+3.2%), 10Y 4.84% (-2bp); ORCL +9.89% to $108.32 on earnings halo, NVDA -3.63% to $119.13 (new 52wk low), PFE -4.9% on 2027 guide cut",
+      "org": "New York Stock Exchange",
+      "date": "2026-12-15",
+      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+      "summary": "US stocks sold off broadly on a +0.4% core PPI print — double the +0.2% consensus — as traders priced 85% odds of a January Fed hike. Dow fell for a 5th straight session and turned negative on the year.",
+      "tags": [
+        "us-stocks",
+        "sp500",
+        "dow",
+        "nasdaq",
+        "russell2000",
+        "vix",
+        "10y-yield",
+        "ppi",
+        "fed",
+        "january-hike",
+        "oracle",
+        "nvidia",
+        "pfizer",
+        "dec-15-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^DJI",
+        "^IXIC",
+        "^RUT"
+      ],
+      "metrics": {
+        "S&P 500": "6,893.46 (-1.30%, -91.12 pts)",
+        "Dow": "47,713.51 (-1.62%, -786.04 pts)",
+        "Nasdaq Comp": "23,106.43 (-0.87%, -202.32 pts)",
+        "Russell 2000": "2,585.55 (-1.34%, -35.03 pts)",
+        "VIX": "25.40 (+3.2%)",
+        "10Y yield": "4.84% (-2bp)",
+        "2Y yield": "4.67% (-5bp)",
+        "WTI crude": "$76.02 (-1.9%)",
+        "Gold (Feb)": "$3,730/oz (+1.1%)"
+      },
+      "explainer": {
+        "tagline": "Hot core PPI drives a 786-point Dow loss as January Fed hike odds jump to 85%.",
+        "whatIsIt": "US equities fell broadly on Tuesday Dec 15 after the November PPI report showed core producer prices (ex food, energy, trade) rising +0.4% M/M against a +0.2% consensus, the second straight hot reading. The Dow Jones Industrial Average dropped 786.04 points (-1.62%) to 47,713.51, its fifth straight session of losses, turning the index negative for 2026 (YTD -0.7%). S&P 500 -1.30% to 6,893.46 and the Nasdaq Composite -0.87% to 23,106.43.",
+        "howItWorks": "All 11 S&P sectors closed red. Energy (-2.3%), materials (-2.2%) and industrials (-1.8%) led declines; technology fell -0.8% despite Oracle's (ORCL) +9.89% to $108.32 reaction to Monday's earnings beat. Nvidia (NVDA) -3.63% to $119.13 (new 52-week low); Pfizer (PFE) -4.9% after cutting 2027 revenue guidance. The 2-year yield fell 5bp to 4.67% and the 10-year yield fell 2bp to 4.84% as traders priced a higher terminal rate but weaker growth. CME FedWatch January hike odds jumped to 85% following the print. NY Fed President John Williams said in a speech that 'inflation is much too high' and suggested further tightening next year.",
+        "whyItMatters": "Markets are now pricing a second consecutive 25bp hike at the Jan 27-28 FOMC, two hikes after the Dec 9 move to 4.00-4.25%. The core PPI stickiness — margins up, services inflation still sticky — makes PCE unlikely to support the Fed's dovish inflection expected in early 2027. The Dow turning negative on the year marks the first time the index has given up a full-year gain since the 2022 bear market.",
+        "forWho": "US equity desks, macro traders, rate watchers",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Facade_2015.jpg/960px-New_York_Stock_Exchange_Facade_2015.jpg",
+        "alt": "New York Stock Exchange facade on Wall Street",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "Company Chronicle Recap",
+          "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+        },
+        {
+          "label": "Vista Daily Wrap",
+          "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "label": "Nasdaq Chart",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        }
+      ],
+      "reddit": {
+        "title": "Dow -786 pts (-1.62%), S&P -1.30%, Nasdaq -0.87% — Dow turns NEGATIVE for 2026 on hot core PPI (+0.4% vs +0.2% est); Jan Fed hike odds now 85%",
+        "body": "Tuesday Dec 15 was the Dow's fifth straight losing session and pushed it into the red for 2026 (-0.7% YTD):\n\n* Dow 47,713.51 (-786.04 / -1.62%) — all 30 names mostly weaker; Dow now -0.7% YTD\n* S&P 500 6,893.46 (-91.12 / -1.30%) — all 11 sectors red\n* Nasdaq Comp 23,106.43 (-202.32 / -0.87%)\n* Russell 2000 2,585.55 (-35.03 / -1.34%)\n* VIX 25.40 (+3.2% from 24.61 Monday)\n* 10Y Treasury 4.84% (-2bp), 2Y 4.67% (-5bp) — curve flattens on growth worry\n\nWhat broke:\n\n1. **Hot core PPI** — November PPI ex food/energy/trade +0.4% M/M, DOUBLE the +0.2% consensus. CME FedWatch now prices 85% odds of a 25bp hike at the Jan 27-28 FOMC — a second consecutive hike after last week's move to 4.00-4.25%.\n2. **Williams hawks it** — NY Fed President John Williams said 'inflation is much too high' and suggested further tightening next year.\n3. **Single-name bleed** — Nvidia (NVDA) -3.63% to $119.13 (fresh 52-week low); Pfizer (PFE) -4.9% after cutting 2027 revenue guidance. Oracle (ORCL) +9.89% to $108.32 bucking the move on Monday's earnings halo.\n\nNext catalysts: November retail sales (Wed Dec 16), housing starts Thu Dec 17, Jan 27-28 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-15-ppi-dow-rout-2026](https://stock-tldr.xyz/releases/us-stocks-dec-15-ppi-dow-rout-2026)"
+      },
+      "publishDate": "2026-12-16T05:29:03.829Z"
+    },
+    {
+      "id": "us-ppi-nov-2026-dec-15",
+      "categories": [
+        "macro",
+        "rates"
+      ],
+      "title": "US November 2026 PPI (Tue Dec 15 2026, 8:30 a.m. ET) — headline -0.1% M/M / +5.7% Y/Y (down from Oct +6.5%), core ex food/energy/trade +0.4% M/M (2x +0.2% est) / +4.9% Y/Y as goods -1.4% on gasoline -15.6% but services +0.5% M/M (trade +0.8%, transportation +0.9%); CME January hike odds jump to 85% on CME FedWatch",
+      "org": "Bureau of Labor Statistics",
+      "date": "2026-12-15",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "summary": "November wholesale prices fell 0.1% M/M headline on a 15.6% gasoline drop, but core PPI (ex food, energy, trade) ran +0.4% M/M — double consensus — hardening the Fed's hawkish lean after last week's 25bp hike.",
+      "tags": [
+        "ppi",
+        "producer-prices",
+        "inflation",
+        "core-ppi",
+        "bls",
+        "fed",
+        "january-hike",
+        "fomc",
+        "services-inflation",
+        "gasoline",
+        "nov-2026",
+        "dec-15-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^TNX"
+      ],
+      "metrics": {
+        "Final demand M/M": "-0.1% (seasonally adj)",
+        "Final demand Y/Y": "+5.7% (unadj, down from Oct +6.5%)",
+        "Core (ex food/energy/trade) M/M": "+0.4% (vs +0.2% est)",
+        "Core Y/Y": "+4.9%",
+        "Final demand goods M/M": "-1.4%",
+        "Gasoline M/M": "-15.6%",
+        "Final demand services M/M": "+0.5%",
+        "Trade services M/M": "+0.8%",
+        "Transportation & warehousing M/M": "+0.9%",
+        "Jan hike odds (CME)": "~85%"
+      },
+      "explainer": {
+        "tagline": "Headline PPI cools as gasoline tanks, but the Fed-relevant core measure runs double consensus for a second month.",
+        "whatIsIt": "The Bureau of Labor Statistics released the November 2026 Producer Price Index on Tuesday Dec 15 at 8:30 a.m. ET. Final demand prices fell 0.1% M/M (seasonally adjusted) on a 15.6% gasoline collapse, while the 12-month rate eased to +5.7% from October's +6.5% peak. The core measure (ex food, energy, trade services) rose +0.4% M/M against a +0.2% consensus — the same hot pace as October — keeping the 12-month core at +4.9%.",
+        "howItWorks": "Final demand goods -1.4% M/M: energy -6.8% (gasoline -15.6% accounted for more than 80% of the goods decline), foods -0.8%; goods less foods and energy rose +0.4%. Final demand services +0.5% M/M: trade services margins +0.8% (fuels and lubricants retailing margins alone up 27.4%, accounting for over 40% of the services increase), transportation & warehousing +0.9%, other services +0.3%. Printed circuit assemblies/boards +31.2%; crude petroleum -13.0%. CME FedWatch January 27-28 FOMC hike odds moved to ~85% following the print.",
+        "whyItMatters": "The second straight hot core print — the measure that feeds the Fed's preferred PCE deflator — tells the Warsh FOMC that the Dec 9 hike to 4.00-4.25% was not a one-and-done. Services inflation remains the stickiness: retailer margin expansion and transportation costs are both accelerating even as goods disinflate via energy. Treasury curve flattened — 2Y -5bp as a faster hiking path is priced, 10Y -2bp on growth worry.",
+        "forWho": "macro traders, rates desks, Fed-watchers",
+        "tryIt": "https://www.bls.gov/ppi/"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Bureau_of_Labor_Statistics_logo.svg/1280px-Bureau_of_Labor_Statistics_logo.svg.png",
+        "alt": "Bureau of Labor Statistics seal for the November 2026 PPI release",
+        "fit": "contain",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "BLS PPI Nov 2026",
+          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+        },
+        {
+          "label": "BLS PPI Home",
+          "url": "https://www.bls.gov/ppi/"
+        },
+        {
+          "label": "10Y Chart",
+          "url": "https://finance.yahoo.com/quote/%5ETNX/"
+        },
+        {
+          "label": "BLS Schedule",
+          "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+        }
+      ],
+      "reddit": {
+        "title": "US Nov PPI: headline -0.1% M/M on 15.6% gas drop, but core +0.4% M/M is DOUBLE the +0.2% est — Jan Fed hike odds now 85%",
+        "body": "The November 2026 Producer Price Index was a tale of two numbers: a soft headline hiding a hot core that is what matters for the Fed's PCE translation.\n\n* Final demand -0.1% M/M, +5.7% Y/Y (down from October's +6.5% 4-yr high)\n* Core (ex food, energy, trade services) +0.4% M/M — DOUBLE the +0.2% consensus, same hot pace as October\n* Core Y/Y +4.9%\n* Goods -1.4% M/M (gasoline -15.6% did over 80% of the goods decline)\n* Services +0.5% M/M — trade services margins +0.8%, transportation & warehousing +0.9%\n* Fuels and lubricants retailing margins +27.4% — alone drove over 40% of the services increase\n\nMarkets reacted:\n\n1. **January hike priced** — CME FedWatch jumped to 85% odds of a 25bp hike at the Jan 27-28 FOMC, a second consecutive hike after last week's move to 4.00-4.25%.\n2. **Curve flattens** — 2Y Treasury yield -5bp to 4.67% on the faster-hike path, 10Y -2bp to 4.84%.\n3. **Equities dump** — S&P 500 -1.30% to 6,893.46, Dow -786 pts and NOW NEGATIVE for 2026.\n\nNext catalysts: November PCE deflator Fri Dec 19, Jan 27-28 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-ppi-nov-2026-dec-15](https://stock-tldr.xyz/releases/us-ppi-nov-2026-dec-15)"
+      },
+      "publishDate": "2026-12-16T05:29:03.829Z"
+    },
+    {
+      "id": "azn-rhythm-11-2b-acquisition-dec-15-2026",
+      "categories": [
+        "mna"
+      ],
+      "title": "AstraZeneca (AZN) to acquire Rhythm Pharmaceuticals (RYTM) for $128/share cash + $14 CVR — Tue Dec 15 2026 definitive agreement values Rhythm at ~$10.1B upfront + up to $1.1B CVR (max $11.2B) at 48% / 64% premium to the Nov 3 unaffected $86.44 close; expected close H1 2027 subject to RYTM shareholder + regulatory approvals; dilutive to core EPS through 2029, accretive from 2030",
+      "org": "AstraZeneca",
+      "date": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm",
+      "summary": "AstraZeneca signs definitive agreement to buy Rhythm Pharmaceuticals for $128/share cash + a $14/share CVR on the first of certain regulatory milestones. Deal adds Imcivree and rare obesity to the Alexion rare-disease unit.",
+      "tags": [
+        "mna",
+        "pharma",
+        "rare-disease",
+        "obesity",
+        "mc4r",
+        "setmelanotide",
+        "imcivree",
+        "alexion",
+        "cvr",
+        "cash-deal",
+        "dec-15-2026"
+      ],
+      "importance": "major",
+      "tickers": [
+        "AZN",
+        "RYTM"
+      ],
+      "metrics": {
+        "Upfront price": "$128.00/sh cash",
+        "Upfront equity value": "~$10.1B",
+        "CVR": "$14.00/sh on first regulatory milestone (~$1.1B total)",
+        "Max deal value": "~$11.2B (upfront + CVR)",
+        "Premium (upfront)": "48% to Nov 3 unaffected close of $86.44",
+        "Premium (upfront vs 30-day VWAP)": "41% to $90.56",
+        "Premium (max incl CVR)": "64% to Nov 3 close; 57% to 30-day VWAP",
+        "Expected close": "H1 2027",
+        "Financing": "New debt, fully committed bridge",
+        "EPS impact": "Dilutive low-to-mid single digit % through 2029; accretive 2030+"
+      },
+      "explainer": {
+        "tagline": "AstraZeneca pays up to $11.2B for rare-obesity specialist Rhythm Pharmaceuticals, extending the Alexion franchise.",
+        "whatIsIt": "AstraZeneca (NYSE: AZN) and Rhythm Pharmaceuticals (Nasdaq: RYTM) signed a definitive agreement on Tue Dec 15 2026 for AstraZeneca to acquire Rhythm. The deal pays $128.00 per Rhythm share in cash — an equity value of ~$10.1B — plus one non-tradeable contingent value right (CVR) per share worth $14.00 in cash upon achievement of the first of certain regulatory milestones (~$1.1B in aggregate). Both boards of directors unanimously approved the transaction.",
+        "howItWorks": "The $128 upfront is a 48% premium to Rhythm's Nov 3 2026 unaffected close of $86.44 and 41% to the 30-day VWAP of $90.56; the maximum per-share consideration of $142 is a 64% premium to the unaffected close. Rhythm will join Alexion, AstraZeneca Rare Disease. The target drug is Imcivree (setmelanotide), the first and only approved treatment for MC4R pathway impairment in certain rare obesity diseases, with pipeline in acquired hypothalamic obesity and Prader-Willi. AstraZeneca will fund with new debt backed by fully committed bridge financing led by BofA Securities, Goldman Sachs Bank USA and JPMorgan Chase Bank N.A. London. Rhythm's exclusive financial advisor is Morgan Stanley; AstraZeneca is advised by PJT Partners UK, BofA Securities, Goldman Sachs International and J.P. Morgan Securities plc. Transaction expected to close in H1 2027, subject to Rhythm shareholder and regulatory approvals.",
+        "whyItMatters": "This is AstraZeneca's largest acquisition since the $39B Alexion takeover in 2020 and extends the Alexion rare-disease platform into rare obesity, a space previously dominated by GLP-1 makers. The deal reads across to rare-disease and obesity-adjacent small caps as Big Pharma signals willingness to pay mid-forties premiums for differentiated mechanisms. EPS modeling is dilutive to core EPS by a low- to mid-single-digit percentage through 2029 and accretive from 2030.",
+        "forWho": "pharma equity desks, rare-disease / obesity-space allocators, M&A arbitrage",
+        "tryIt": "https://finance.yahoo.com/quote/RYTM/"
+      },
+      "image": {
+        "url": "https://www.cityam.com/wp-content/uploads/2026/08/Astrazeneca.jpg",
+        "alt": "AstraZeneca signage",
+        "fit": "cover",
+        "credit": "City AM"
+      },
+      "links": [
+        {
+          "label": "Rhythm 8-K Press Release",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+        },
+        {
+          "label": "AstraZeneca 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
+        },
+        {
+          "label": "City AM Deal Coverage",
+          "url": "https://cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop"
+        },
+        {
+          "label": "RYTM Quote",
+          "url": "https://finance.yahoo.com/quote/RYTM/"
+        }
+      ],
+      "reddit": {
+        "title": "AstraZeneca is buying Rhythm Pharmaceuticals (RYTM) for $128/share cash + $14 CVR — ~$10.1B upfront, up to $11.2B total, 48%/64% premium to the Nov 3 unaffected close",
+        "body": "AstraZeneca signed its biggest deal since the 2020 Alexion takeover on Dec 15 — a definitive agreement to acquire rare-obesity specialist Rhythm Pharmaceuticals.\n\n* $128.00/share in cash upfront — ~$10.1B equity value\n* Plus one non-tradeable CVR per share worth $14.00 in cash on the first of certain regulatory milestones (~$1.1B total)\n* Max per-share value: $142 (upfront + CVR)\n* Premium: 48% to Rhythm's Nov 3 unaffected close of $86.44; 41% to the 30-day VWAP of $90.56; 64% / 57% including the CVR\n* Both boards unanimously approved; expected close H1 2027 subject to RYTM shareholder + regulatory approvals\n* Financing: new debt, fully committed bridge from BofA, Goldman and JPMorgan\n\nWhat Rhythm brings to AstraZeneca's Alexion rare-disease unit:\n\n1. **Imcivree (setmelanotide)** — the first and only approved MC4R-pathway therapy for certain rare obesity diseases; Rhythm's lone marketed product\n2. **Pipeline** — candidates for acquired hypothalamic obesity and Prader-Willi syndrome\n3. **EPS math** — low-to-mid single-digit % dilution to core EPS through 2029, accretive from 2030\n\nNext catalysts: Rhythm special shareholder meeting date, HSR / EC antitrust clearance.\n\nFull breakdown: [https://stock-tldr.xyz/releases/azn-rhythm-11-2b-acquisition-dec-15-2026](https://stock-tldr.xyz/releases/azn-rhythm-11-2b-acquisition-dec-15-2026)"
+      },
+      "publishDate": "2026-12-16T05:29:03.829Z"
+    },
     {
       "id": "us-stocks-dec-14-banks-tech-slide-2026",
       "categories": [

@@ -18002,6 +18002,45 @@
         "sector",
         "regulatory"
       ]
+    },
+    {
+      "id": "sweep-20261216t052903z",
+      "timestamp": "2026-12-16T05:29:03.829Z",
+      "source": "github-actions-sweep",
+      "summary": "Three Dec 15 2026 items: Tuesday's broad US equity selloff (Dow -786/-1.62%, erases 2026 gains) on hot core PPI; the November PPI print itself (+0.4% M/M core vs +0.2% est, Jan hike odds to 85%); and AstraZeneca's $11.2B definitive agreement to acquire Rhythm Pharmaceuticals (RYTM) at $128/sh cash + $14 CVR.",
+      "counts": {
+        "added": 3,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-15-ppi-dow-rout-2026",
+          "title": "US stocks Tue Dec 15 2026 — Dow -1.62% to 47,713.51 (-786 pts, 5th straight loss) ERASES 2026 gains, S&P 500 -1.30% to 6,893.46, Nasdaq -0.87% to 23,106.43 as hot core PPI +0.4% M/M (2x est) lifts Jan Fed hike odds to 85%; all 11 S&P sectors lower, VIX 25.40 (+3.2%), 10Y 4.84% (-2bp); ORCL +9.89% to $108.32 on earnings halo, NVDA -3.63% to $119.13 (new 52wk low), PFE -4.9% on 2027 guide cut",
+          "category": "mover",
+          "note": "Daily US equity recap for Tue Dec 15 — 5th straight Dow down day, Dow now negative for 2026 on hot core PPI reaction."
+        },
+        {
+          "id": "us-ppi-nov-2026-dec-15",
+          "title": "US November 2026 PPI (Tue Dec 15 2026, 8:30 a.m. ET) — headline -0.1% M/M / +5.7% Y/Y (down from Oct +6.5%), core ex food/energy/trade +0.4% M/M (2x +0.2% est) / +4.9% Y/Y as goods -1.4% on gasoline -15.6% but services +0.5% M/M (trade +0.8%, transportation +0.9%); CME January hike odds jump to 85% on CME FedWatch",
+          "category": "macro",
+          "note": "Primary-source BLS macro print. Core +0.4% M/M (2x consensus) is the real story under the gasoline-led headline cool-off."
+        },
+        {
+          "id": "azn-rhythm-11-2b-acquisition-dec-15-2026",
+          "title": "AstraZeneca (AZN) to acquire Rhythm Pharmaceuticals (RYTM) for $128/share cash + $14 CVR — Tue Dec 15 2026 definitive agreement values Rhythm at ~$10.1B upfront + up to $1.1B CVR (max $11.2B) at 48% / 64% premium to the Nov 3 unaffected $86.44 close; expected close H1 2027 subject to RYTM shareholder + regulatory approvals; dilutive to core EPS through 2029, accretive from 2030",
+          "category": "mna",
+          "note": "~$11.2B pharma M&A; largest AstraZeneca deal since Alexion 2020; extends rare-disease platform to rare obesity."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mover",
+        "macro",
+        "mna",
+        "rates"
+      ]
     }
   ]
 }
