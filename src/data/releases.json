@@ -1,8 +1,166 @@
 {
-  "generatedAt": "2026-12-16T05:29:03.829Z",
+  "generatedAt": "2026-12-16T20:37:49.969Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "jbl-q1-fy27-earnings-dec-16-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Jabil (JBL) Q1 FY27 (Wed Dec 16 2026 premarket, quarter ended Nov 30 2026) — revenue $12.5B (+51% Y/Y) beats ~$11.0B est, core EPS $4.96 (+74%) beats $4.05 est and tops $3.80–$4.20 guide; raises FY27 outlook to $50.4B revenue (prior $44.5B) and $22.25 core EPS (prior $17.55) with adj FCF >$1.8B (prior ~$1.6B); AI-related FY27 revenue guided to ~$27.6B (+92% Y/Y, ~55% of mix); Intelligent Infrastructure segment $7.6B (+97% Y/Y); repurchased $699M of stock in Q1; stock +19.42% to $283.70",
+      "org": "Jabil",
+      "date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm",
+      "summary": "Jabil Q1 FY27 crushes estimates with $12.5B revenue (+51% Y/Y) and $4.96 core EPS; FY27 outlook raised by ~$6B of revenue and ~$5 of EPS, AI revenue now guided at ~$27.6B; JBL +19.4% to $283.70.",
+      "tags": [
+        "earnings",
+        "eps-beat",
+        "revenue-beat",
+        "guidance-raise",
+        "q1-fy27",
+        "contract-manufacturing",
+        "ems",
+        "ai-infrastructure",
+        "ai-capex",
+        "data-center",
+        "hyperscaler",
+        "buyback"
+      ],
+      "importance": "major",
+      "tickers": [
+        "JBL"
+      ],
+      "metrics": {
+        "Revenue": "$12.5B vs ~$11.0B est (+51% Y/Y)",
+        "Core EPS": "$4.96 vs $4.05 est (+74% Y/Y)",
+        "GAAP EPS": "$3.88",
+        "Core op margin": "5.9% (+40 bps)",
+        "Adj FCF": "$428M (Q1)",
+        "Intelligent Infra": "$7.6B (+97% Y/Y)",
+        "FY27 Revenue guide": "$50.4B (prior $44.5B)",
+        "FY27 Core EPS guide": "$22.25 (prior $17.55)",
+        "FY27 AI revenue": "~$27.6B (+92% Y/Y)",
+        "FY27 Adj FCF": ">$1.8B (prior ~$1.6B)",
+        "Q1 buybacks": "$699M",
+        "Move": "+19.42% to $283.70"
+      },
+      "explainer": {
+        "tagline": "Jabil crushes Q1 estimates and raises FY27 outlook by ~$6B of revenue; AI capex pull-through drives 97% Y/Y growth in Intelligent Infrastructure.",
+        "whatIsIt": "Jabil reported fiscal Q1 2027 results (quarter ended Nov 30 2026) before the market open on Wed Dec 16 2026 and simultaneously raised its FY27 outlook across every line. Revenue, core operating margin, core EPS and free cash flow all beat the guidance midpoints, and management attributed the upside to accelerating customer demand, supply-chain execution, share gains and new capacity.",
+        "howItWorks": "Q1 revenue was $12.55B (+51% Y/Y) vs ~$11.01B FactSet consensus and core diluted EPS was $4.96 (+74%) vs $4.05 est; GAAP EPS was $3.88 and core operating income $735M (5.9% margin). Intelligent Infrastructure (hyperscaler AI servers, networking, capital equipment) grew 97% Y/Y to $7.6B (61% of mix); Regulated Industries +14% to $3.5B; Intelligent Devices & Robotics +4% to $1.4B. Jabil raised FY27 revenue guide to ~$50.4B (from $44.5B), core EPS to $22.25 (from $17.55), core operating margin to 6.5% (from 6.1%) and adj FCF to >$1.8B (from ~$1.6B). AI-related revenue is now guided to ~$27.6B (+92% Y/Y, ~55% of total). Q2 FY27 guide: revenue $11.5–$12.5B, core EPS $4.79–$5.39. Jabil repurchased $699M of stock in Q1.",
+        "whyItMatters": "Jabil is a key electronics manufacturing services (EMS) bellwether tied directly to hyperscaler AI server, networking and capital-equipment capex. The beat-and-raise says the AI build-out continues to accelerate even as the broader AI trade has been shaken by Oracle's cash-burn concerns, Nvidia's China halt and Nscale's $30B Monarch pause. Shares rallied +19.4% to $283.70 and comp EMS names (FLEX, CLS) moved with it. The raise is a direct read on pass-through hyperscaler orders rather than a margin story — midpoint Q2 revenue implies similar run-rate to Q1.",
+        "forWho": "AI capex watchers, EMS analysts, hyperscaler supply-chain traders",
+        "tryIt": "https://finance.yahoo.com/quote/JBL"
+      },
+      "image": {
+        "url": "https://pinhole.finance.yahoo.com/chart/JBL/__screenshot",
+        "alt": "Jabil (JBL) quote and chart on Yahoo Finance",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Q1 FY27 8-K Earnings PR",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm"
+        },
+        {
+          "label": "AP Earnings Snapshot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-fiscal-q1-earnings-snapshot-202140888.html"
+        },
+        {
+          "label": "Earnings Call Transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/16/jabil-jbl-q1-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "JBL Quote",
+          "url": "https://finance.yahoo.com/quote/JBL"
+        }
+      ],
+      "reddit": {
+        "title": "Jabil (JBL) +19% to $283.70 — Q1 FY27 blowout: revenue $12.5B (+51% Y/Y) vs $11B est, core EPS $4.96 vs $4.05 est, raises FY27 outlook by ~$6B of revenue",
+        "body": "Jabil reported fiscal Q1 2027 results premarket Wed Dec 16 2026 and raised its FY27 outlook across the board. Every line beat the Street.\n\n* Revenue $12.5B vs \\~$11.0B est (+51% Y/Y)\n* Core EPS $4.96 vs $4.05 est (+74% Y/Y); GAAP EPS $3.88\n* Core operating margin 5.9% (+40 bps)\n* Intelligent Infrastructure (hyperscaler AI servers + networking) $7.6B, +97% Y/Y\n* $699M of stock repurchased in Q1; adj FCF $428M\n\nFY27 guidance raised across the board:\n\n1. **Revenue** $50.4B — up ~$6B vs prior $44.5B guide (and $44.8B consensus)\n2. **Core EPS** $22.25 — up ~$5 vs prior $17.55 guide\n3. **AI-related revenue** ~$27.6B (+92% Y/Y, ~55% of total mix)\n4. **Adj FCF** >$1.8B vs prior ~$1.6B\n\nQ2 FY27 guide: revenue $11.5–$12.5B, core EPS $4.79–$5.39 — well above consensus.\n\nContext: this is a direct read on hyperscaler AI server + capital-equipment pull-through at a time when ORCL's FCF and NVDA's China halt have investors reassessing the AI trade. Comp EMS tickers (FLEX, CLS) rallied with JBL.\n\nFull breakdown: [https://stock-tldr.xyz/releases/jbl-q1-fy27-earnings-dec-16-2026](https://stock-tldr.xyz/releases/jbl-q1-fy27-earnings-dec-16-2026)"
+      },
+      "publishDate": "2026-12-16T20:37:49.969Z"
+    },
+    {
+      "id": "trmb-tl-divestiture-2-2b-dec-15-2026",
+      "categories": [
+        "mna",
+        "mover"
+      ],
+      "title": "Trimble (TRMB) +~8% Mon Dec 15 2026 — agrees to sell entire Transportation & Logistics segment for $2.2B cash in two deals (Advent International + Generation Investment Management $1.575B for Transporeon/Enterprise/Forestry; Welsh, Carson, Anderson & Stowe $600M + up to $25M earnout for Trimble Maps); expects ~$2.1B net after-tax proceeds; board authorizes new $1.7B buyback through end-2028 (replaces $1.0B program with $266M remaining as of Dec 11); T&L had $545M TTM revenue / $139M EBITDA (15.8x) and will be reported as discontinued ops starting Q4 FY26; close expected H1 2027 pending regulatory approvals",
+      "org": "Trimble",
+      "date": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+      "summary": "Trimble sells its entire Transportation & Logistics segment to Advent/Generation ($1.575B) and Welsh Carson ($600M + $25M earnout) for $2.2B cash; authorizes new $1.7B buyback through 2028; TRMB +~8% to $55.71.",
+      "tags": [
+        "mna",
+        "divestiture",
+        "private-equity",
+        "buyback",
+        "construction-tech",
+        "transportation-tech",
+        "freight-tms",
+        "software",
+        "capital-return",
+        "spinoff"
+      ],
+      "importance": "major",
+      "tickers": [
+        "TRMB"
+      ],
+      "metrics": {
+        "Total deal": "$2.2B all-cash",
+        "Advent/Generation": "$1.575B for Transporeon/Enterprise/Forestry",
+        "Welsh Carson": "$600M + up to $25M earnout for Trimble Maps",
+        "Net after-tax proceeds": "~$2.1B",
+        "T&L TTM revenue": "~$545M",
+        "T&L TTM EBITDA": "~$139M",
+        "T&L ARR": "~$520M",
+        "Implied multiple": "15.8x TTM EBITDA",
+        "New buyback": "$1.7B through end-2028",
+        "Prior buyback remaining": "$266M (of $1.0B) as of Dec 11",
+        "Close expected": "H1 2027",
+        "Move": "+7.97% to $55.71"
+      },
+      "explainer": {
+        "tagline": "Trimble exits transportation tech for $2.2B cash and launches a $1.7B buyback, pivoting to a pure-play construction technology company.",
+        "whatIsIt": "Trimble announced Mon Dec 15 2026 it will sell its entire Transportation & Logistics (T&L) segment in two separate, independent transactions worth a combined $2.2B in cash, subject to closing adjustments. The board simultaneously authorized a new $1.7B share repurchase program to run through the end of 2028.",
+        "howItWorks": "Advent International (with Generation Investment Management as minority co-investor) will pay $1,575M for the Transporeon, Enterprise and Forestry divisions. Welsh, Carson, Anderson & Stowe will pay $600M for Trimble Maps, plus a potential $25M earnout. Trimble expects ~$2.1B net after-tax proceeds and plans to report T&L as discontinued operations starting Q4 FY26. On a TTM basis through Q3 2026 the segment generated ~$545M revenue, ~$139M EBITDA (15.8x multiple) and ~$520M of ARR. The two transactions are independent; the Advent deal can be terminated if closing has not occurred by Sept 10 2027. The new $1.7B buyback replaces a $1.0B program with $266M remaining as of Dec 11 2026. Closings expected H1 2027 subject to regulatory approvals.",
+        "whyItMatters": "Trimble completes its pivot to a focused construction-technology company, exiting a decade of attempts to own freight TMS software (including Transporeon, bought for ~$2B in 2023). The $1.7B buyback is ~5–6% of market cap and signals capital-return priority for the proceeds. For PE: Advent/Generation beats out an earlier Platform Science-style buyer for the trucking-TMS assets, continuing the trend of carve-outs of non-core logistics software from strategics. T&L will cleanse FY27 financials and lift group operating margin.",
+        "forWho": "enterprise-software M&A watchers, freight-tech PE investors, TRMB shareholders",
+        "tryIt": "https://finance.yahoo.com/quote/TRMB"
+      },
+      "image": {
+        "url": "https://pinhole.finance.yahoo.com/chart/TRMB/__screenshot",
+        "alt": "Trimble (TRMB) quote and chart on Yahoo Finance",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "8-K Press Release",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm"
+        },
+        {
+          "label": "Transport Topics Coverage",
+          "url": "https://www.ttnews.com/articles/trimble-transportation-sale"
+        },
+        {
+          "label": "Securities.io Analysis",
+          "url": "https://www.securities.io/trimble-agrees-to-2-2-billion-transportation-and-logistics-sale/"
+        },
+        {
+          "label": "TRMB Quote",
+          "url": "https://finance.yahoo.com/quote/TRMB"
+        }
+      ],
+      "reddit": {
+        "title": "Trimble (TRMB) +8% to $55.71 — selling its entire Transportation & Logistics segment for $2.2B cash and launching a $1.7B buyback through 2028",
+        "body": "Trimble announced Mon Dec 15 2026 it will sell its entire Transportation & Logistics (T&L) segment in two separate deals for $2.2B total in cash, and the board authorized a new $1.7B share buyback program. Two buyers, two deals, one pivot:\n\n* Advent International + Generation Investment Management → **$1.575B** for Transporeon, Enterprise and Forestry\n* Welsh, Carson, Anderson & Stowe → **$600M + up to $25M earnout** for Trimble Maps\n* Net after-tax cash proceeds: **~$2.1B**\n* T&L segment TTM revenue ~$545M, EBITDA ~$139M → **15.8x EBITDA** multiple\n* T&L reported as discontinued ops starting Q4 FY26\n\nCapital return:\n\n1. **New $1.7B buyback** authorized through end-2028 — replaces a $1.0B program with only $266M remaining as of Dec 11\n2. **Focus on construction technology** — Trimble says this completes its pivot to a pure-play construction-tech company (around Trimble Connect)\n3. **PE wins the carve-out** — Advent/Generation outbid rival trucking-TMS suitors; this follows the 2025 sale of PeopleNet to Platform Science\n\nContext: Trimble bought Transporeon in 2023 for ~$2B; the full segment is being sold at close to that mark three years later. Close expected H1 2027 pending regulatory approvals.\n\nFull breakdown: [https://stock-tldr.xyz/releases/trmb-tl-divestiture-2-2b-dec-15-2026](https://stock-tldr.xyz/releases/trmb-tl-divestiture-2-2b-dec-15-2026)"
+      },
+      "publishDate": "2026-12-16T20:37:49.969Z"
+    },
     {
       "id": "us-stocks-dec-15-ppi-dow-rout-2026",
       "categories": [

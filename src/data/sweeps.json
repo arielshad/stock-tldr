@@ -18041,6 +18041,41 @@
         "mna",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261216t203749z",
+      "timestamp": "2026-12-16T20:37:49.969Z",
+      "source": "github-actions-sweep",
+      "summary": "Two fresh adds: Jabil Q1 FY27 blowout + raised FY27 guide (JBL +19% on AI capex pull-through) and Trimble selling its entire Transportation & Logistics segment for $2.2B cash with a new $1.7B buyback.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "jbl-q1-fy27-earnings-dec-16-2026",
+          "title": "Jabil (JBL) Q1 FY27 (Wed Dec 16 2026 premarket, quarter ended Nov 30 2026) — revenue $12.5B (+51% Y/Y) beats ~$11.0B est, core EPS $4.96 (+74%) beats $4.05 est and tops $3.80–$4.20 guide; raises FY27 outlook to $50.4B revenue (prior $44.5B) and $22.25 core EPS (prior $17.55) with adj FCF >$1.8B (prior ~$1.6B); AI-related FY27 revenue guided to ~$27.6B (+92% Y/Y, ~55% of mix); Intelligent Infrastructure segment $7.6B (+97% Y/Y); repurchased $699M of stock in Q1; stock +19.42% to $283.70",
+          "category": "earnings",
+          "note": "Dec 16 premarket earnings blowout with FY27 guide raised by ~$6B of revenue and ~$5 of EPS; AI capex pull-through named catalyst. Verified via SEC 8-K + Investing.com + Motley Fool transcript + Yahoo quote."
+        },
+        {
+          "id": "trmb-tl-divestiture-2-2b-dec-15-2026",
+          "title": "Trimble (TRMB) +~8% Mon Dec 15 2026 — agrees to sell entire Transportation & Logistics segment for $2.2B cash in two deals (Advent International + Generation Investment Management $1.575B for Transporeon/Enterprise/Forestry; Welsh, Carson, Anderson & Stowe $600M + up to $25M earnout for Trimble Maps); expects ~$2.1B net after-tax proceeds; board authorizes new $1.7B buyback through end-2028 (replaces $1.0B program with $266M remaining as of Dec 11); T&L had $545M TTM revenue / $139M EBITDA (15.8x) and will be reported as discontinued ops starting Q4 FY26; close expected H1 2027 pending regulatory approvals",
+          "category": "mna",
+          "note": "Dec 15 strategic divestiture + new $1.7B buyback announced via 8-K; verified against Trimble's own press release, Transport Topics coverage, Securities.io and Yahoo quote (TRMB +7.97% intraday)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings",
+        "mover",
+        "mna",
+        "macro",
+        "crypto",
+        "rates"
+      ]
     }
   ]
 }
