@@ -18116,6 +18116,42 @@
         "sector",
         "mna"
       ]
+    },
+    {
+      "id": "sweep-20261217t173227z",
+      "timestamp": "2026-12-17T17:32:27.264Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 17 2026 sweep: added two Thursday movers — Moderna/Merck (MRNA +~22%, MRK +~5%) on Phase 2 INTerpath-005 bladder-cancer interim DFS threshold hit, and Micron's $25B Marcy, NY advanced packaging site paired with a $600M Wolfspeed collaboration (WOLF +~36%, MU +~3%).",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "mrna-mrk-interpath-005-bladder-interim-dec-17-2026",
+          "title": "Moderna (MRNA) ~+22% to ~$269 and Merck (MRK) ~+5% on Thu Dec 17 2026 — joint announcement that Phase 2 INTerpath-005 study of intismeran autogene + Keytruda in resected high-risk muscle-invasive urothelial cancer met pre-specified administrative interim efficacy threshold for disease-free survival in 210-patient adjuvant cohort; trial will continue to final analysis",
+          "category": "mover",
+          "note": "First non-melanoma Phase 2 signal for intismeran autogene; wall-of-coverage mover (MRNA +~22% intraday) with jointly-issued press release."
+        },
+        {
+          "id": "mu-wolf-marcy-ny-25b-packaging-dec-17-2026",
+          "title": "Micron (MU) and Wolfspeed (WOLF) Thu Dec 17 2026 — Micron announces $25B Marcy, New York advanced packaging site for HBM (3,000 direct / ~18,000 total jobs, production in 2031) paired with $600M strategic collaboration including $200M equity investment at 20% premium; WOLF ~+36% to ~$29.40, MU ~+3% YTD +~190%",
+          "category": "mover",
+          "note": "Major U.S. onshoring + packaging announcement with primary-source confirmation (Hochul ESD release + Wolfspeed IR) and large WOLF +36% intraday move."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mover",
+        "sector",
+        "earnings",
+        "macro",
+        "mna",
+        "regulatory",
+        "crypto"
+      ]
     }
   ]
 }
