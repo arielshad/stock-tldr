@@ -18076,6 +18076,46 @@
         "crypto",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261217t035214z",
+      "timestamp": "2026-12-17T03:52:14.697Z",
+      "source": "github-actions-sweep",
+      "summary": "Three Dec 16 2026 adds: (1) Apple-Micron $8.5B strategic memory supply agreements for first U.S. production of LPDDR5X at Manassas, VA; (2) US stocks Dec 16 chip-led rebound that snapped a five-session slide; (3) Lennar Q4 FY26 earnings miss with sub-12% home-sale margins and a weak FY27 plan.",
+      "counts": {
+        "added": 3,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "mu-apple-8-5b-memory-deal-dec-16-2026",
+          "title": "Micron (MU) +7.87% to $801.79 on Wed Dec 16 2026 — Apple and Micron announce ~$8.5B strategic memory supply agreements for first U.S. production of advanced LPDDR5X at Manassas, Virginia",
+          "category": "mover",
+          "note": "Dominant Dec 16 catalyst — first U.S. LPDDR5X production, drove MU +7.87% and the broader chip rebound."
+        },
+        {
+          "id": "us-stocks-dec-16-tech-rebound-2026",
+          "title": "US stocks Wed Dec 16 2026 — S&P 500 +1.17% to 6,974.08, Nasdaq Comp +1.48% to 23,448.50, Dow +0.43% (+202.91 pts) to 47,916.42 as Apple-Micron deal sparks chip-led rebound ending five-session slide; SMH +5%, MU +7.87%, AMD +9.30%, NVDA +3.41%",
+          "category": "macro",
+          "note": "Daily close recap: Apple-Micron deal and semiconductor rally end a five-session losing streak."
+        },
+        {
+          "id": "len-q4-fy26-earnings-dec-16-2026",
+          "title": "Lennar (LEN) Q4 FY26 (Wed Dec 16 2026 after close, quarter ended Nov 30 2026) — total revenue $7.6B (-19% Y/Y), GAAP EPS $0.06 and adj EPS $0.79 miss as deliveries -16% to 19,448 homes and new orders -20% to 15,954; Q1 FY27 guide calls for just ~15,500 deliveries and ~11% home-sale gross margin; FY27 deliveries targeted at ~70,000 (vs 77,670 in FY26); shares -7.12% in overnight trade to $64.95",
+          "category": "earnings",
+          "note": "Q4 miss and FY27 volume plan (-10% Y/Y) confirm no stabilization in the U.S. new-home market; shares -7% overnight."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings",
+        "mover",
+        "macro",
+        "sector",
+        "mna"
+      ]
     }
   ]
 }
