@@ -18152,6 +18152,43 @@
         "regulatory",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261218t030904z",
+      "timestamp": "2026-12-18T03:09:04.977Z",
+      "source": "github-actions-sweep",
+      "summary": "Added Thu Dec 17 2026 US market close (S&P +3.19%, 2nd-best day of 2026, chip-led relief rally) and Micron Q1 FY27 earnings (record $63.61B revenue, Q2 guide RAISED to $68B, $36B buyback boost). No other items met the 72h inclusion bar.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-17-chip-rebound-nvda-2026",
+          "title": "US stocks Thu Dec 17 2026 — S&P 500 +3.19% to 7,196.60 (2nd-best day of 2026), Nasdaq Comp +4.14% to 24,420.18, Dow +2.21% (+1,057 pts) to 48,973.79 as PHLX Semi +8.65% leads broad relief rally; NVDA +11.75% to $137.77, AMD +11.6% to $507.18, AVGO +7.87%, ARM +12.77%, MU +7.24% to $859.81 into after-close earnings; VIX -14.26% to 20.38; WTI +2.94% to $80.64 on Red Sea tanker loss; initial jobless claims 181,000 (lowest since 1969)",
+          "category": "mover",
+          "note": "Second-best S&P session of 2026 (+3.19%), Nasdaq +4.14%, PHLX Semi +8.65% — new daily close not yet in feed."
+        },
+        {
+          "id": "mu-q1-fy27-earnings-dec-17-2026",
+          "title": "Micron (MU) Q1 FY27 (Thu Dec 17 2026 after close, quarter ended Dec 3 2026) — record revenue $63.61B (+366% Y/Y) beats ~$62.12B LSEG est; non-GAAP EPS $39.93 beats ~$38.34 est and tops $38.15 ± $1.00 guide; GAAP EPS $41.19; non-GAAP gross margin 87.0% (GAAP 86.7%); adj FCF $36.52B; cloud memory revenue $20.91B (+296% Y/Y); Q2 FY27 guide RAISED to $68.0B ± $1.5B revenue and non-GAAP EPS $43.50 ± $1.00 (~87% GM); board raises buyback authorization by $36.00B and declares $0.15/sh dividend; stock closed Thu +7.24% to $859.81 before the print",
+          "category": "earnings",
+          "note": "Blowout Q1 FY27 earnings event; separate from prior Dec 16 Apple deal and Dec 17 Marcy NY/Wolfspeed deal — distinct 8-K filing with new quarterly numbers and $36B buyback."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "mover",
+        "earnings",
+        "sector",
+        "macro",
+        "crypto",
+        "fx",
+        "commodity"
+      ]
     }
   ]
 }

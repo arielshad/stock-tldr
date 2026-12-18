@@ -1,8 +1,179 @@
 {
-  "generatedAt": "2026-12-17T17:32:27.264Z",
+  "generatedAt": "2026-12-18T03:09:04.977Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-17-chip-rebound-nvda-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "US stocks Thu Dec 17 2026 — S&P 500 +3.19% to 7,196.60 (2nd-best day of 2026), Nasdaq Comp +4.14% to 24,420.18, Dow +2.21% (+1,057 pts) to 48,973.79 as PHLX Semi +8.65% leads broad relief rally; NVDA +11.75% to $137.77, AMD +11.6% to $507.18, AVGO +7.87%, ARM +12.77%, MU +7.24% to $859.81 into after-close earnings; VIX -14.26% to 20.38; WTI +2.94% to $80.64 on Red Sea tanker loss; initial jobless claims 181,000 (lowest since 1969)",
+      "org": "US Equity Markets",
+      "date": "2026-12-17",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+      "summary": "S&P 500 posts second-best session of 2026 (+3.19% to 7,196.60), Nasdaq +4.14%, Dow +1,057 pts as Philly Semi index +8.65% leads chip-led rebound. NVDA +11.75%, AMD +11.6%. VIX -14.26% to 20.38.",
+      "tags": [
+        "us-stocks",
+        "chip-rebound",
+        "sox",
+        "nvda",
+        "amd",
+        "avgo",
+        "mu",
+        "arm",
+        "vix",
+        "jobless-claims",
+        "lutnick-testimony",
+        "relief-rally",
+        "ai-trade",
+        "dec-17-2026"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "+3.19% to 7,196.60",
+        "Nasdaq Comp": "+4.14% to 24,420.18",
+        "Dow": "+2.21% (+1,057 pts) to 48,973.79",
+        "Russell 2000": "+2.34% to 2,667.86",
+        "VIX": "-14.26% to 20.38",
+        "PHLX Semi Index": "+8.65%",
+        "NVDA": "+11.75% to $137.77",
+        "AMD": "+11.6% to $507.18",
+        "AVGO": "+7.87% to $389.05",
+        "ARM": "+12.77%",
+        "MU": "+7.24% to $859.81 (pre-earnings)",
+        "WTI crude": "+2.94% to $80.64",
+        "Gold": "+2.22% to $3,719.50",
+        "DXY": "-0.53% to 106.06",
+        "Initial jobless claims": "181,000 (57-year low)"
+      },
+      "explainer": {
+        "tagline": "Wall Street's second-best day of 2026 — chips lead a 4% Nasdaq snap-back off the Dec 10/15 AI-rout lows with NVDA +11.75%.",
+        "whatIsIt": "Thursday Dec 17 2026 was a broad, chip-led relief rally on Wall Street. The S&P 500 closed +3.19% at 7,196.60 (its second-best session of 2026, though still 8.0% under the Oct 6 record of 7,818.93). The Nasdaq Composite jumped 4.14% to 24,420.18 and the Dow rose 1,057 points, +2.21% to 48,973.79.",
+        "howItWorks": "Semiconductors led: the Philadelphia Semi Index +8.65% and the VanEck SMH ETF +8.33%. Nvidia +11.75% to $137.77, AMD +11.6% to $507.18, Broadcom +7.87% to $389.05, Arm +12.77%, Micron +7.24% to $859.81 into its after-close Q1 FY27 earnings report. VIX collapsed 14.26% to 20.38; initial jobless claims came in at 181,000, the lowest since 1969. WTI crude +2.94% to $80.64 after a tanker loss near Bab al-Mandab. Mega-caps also rallied: GOOG +5.1%, MSFT +4.0%, META +3.8%, AMZN +3.7%, TSLA +3.4%. Breadth was narrower than the headline suggests — the equal-weight S&P 500 (RSP) rose only 1.73% vs +3.30% for cap-weighted SPY. The move built through Commerce Secretary Howard Lutnick's Senate Banking testimony on China chip export controls.",
+        "whyItMatters": "Snaps a brutal 1-week stretch for the AI/chip complex that saw Dec 10 (-2.91% S&P on hot CPI + Nscale Monarch pause) and Dec 15 (-1.30% S&P as hot PPI lifted Jan Fed-hike odds to 85%) rout the Nasdaq. A +4.14% Nasdaq single-day is in the top handful of up-days for the year and pulls the S&P back within 8% of its October record. The rally sets up Micron's after-close print as the biggest near-term read on whether memory and AI capex can carry the tape into year-end.",
+        "forWho": "US equity traders, semi desks, AI-trade allocators",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://thecompanychronicle.com/assets/stories/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026.png",
+        "alt": "US stock indexes close sharply higher on Thursday December 17 2026",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Chronicle Dec 17 Recap",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+        },
+        {
+          "label": "Motley Fool Dec 17",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over"
+        },
+        {
+          "label": "Market Digest Dec 17",
+          "url": "https://stockmarketwatch.com/digest/2026-12-17"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        }
+      ],
+      "reddit": {
+        "title": "S&P 500 +3.19%, Nasdaq +4.14%, Dow +1,057 pts — chips rip +8.65% in Wall Street's 2nd-best day of 2026",
+        "body": "Thursday Dec 17 2026 was the broad relief rally the AI complex needed after last week's rout.\n\n* S&P 500 +3.19% to 7,196.60 — 2nd-best session of 2026 (still -8.0% vs Oct 6 record of 7,818.93)\n* Nasdaq Composite +4.14% to 24,420.18\n* Dow +2.21% (+1,057 pts) to 48,973.79\n* Philly Semi Index +8.65%, SMH ETF +8.33%\n* VIX -14.26% to 20.38; equal-weight RSP only +1.73% (breadth was narrow)\n\nBiggest single-name moves on a day where chips led everything:\n\n1. **NVDA +11.75% to $137.77** — rally built through Commerce Secretary Howard Lutnick's Senate Banking testimony on China AI-chip export controls.\n2. **AMD +11.6% to $507.18, ARM +12.77%, AVGO +7.87%** — full chip beta trade.\n3. **MU +7.24% to $859.81** into its after-close Q1 FY27 report (which later posted record $63.61B revenue).\n4. **Jobless claims 181K, lowest since 1969** — kept the \"resilient labor market\" story alive despite Dec 4 NFP -6K.\n\nMega-caps: GOOG +5.1%, MSFT +4.0%, META +3.8%, AMZN +3.7%, TSLA +3.4%. WTI +2.94% to $80.64 on a Red Sea tanker loss; gold +2.22% to $3,719.50; DXY -0.53%.\n\nNext catalysts: BoJ rate decision Fri Dec 18 03:00 UTC (expected +25bp to 1.5%), Darden (DRI) + Carnival (CCL) pre-open Fri.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-17-chip-rebound-nvda-2026](https://stock-tldr.xyz/releases/us-stocks-dec-17-chip-rebound-nvda-2026)"
+      },
+      "publishDate": "2026-12-18T03:09:04.977Z"
+    },
+    {
+      "id": "mu-q1-fy27-earnings-dec-17-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Micron (MU) Q1 FY27 (Thu Dec 17 2026 after close, quarter ended Dec 3 2026) — record revenue $63.61B (+366% Y/Y) beats ~$62.12B LSEG est; non-GAAP EPS $39.93 beats ~$38.34 est and tops $38.15 ± $1.00 guide; GAAP EPS $41.19; non-GAAP gross margin 87.0% (GAAP 86.7%); adj FCF $36.52B; cloud memory revenue $20.91B (+296% Y/Y); Q2 FY27 guide RAISED to $68.0B ± $1.5B revenue and non-GAAP EPS $43.50 ± $1.00 (~87% GM); board raises buyback authorization by $36.00B and declares $0.15/sh dividend; stock closed Thu +7.24% to $859.81 before the print",
+      "org": "Micron Technology",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "summary": "Micron (MU) Q1 FY27 revenue $63.61B (+366% Y/Y) beats ~$62.1B est, non-GAAP EPS $39.93 beats ~$38.34 est; Q2 FY27 guide RAISED to $68.0B revenue / $43.50 EPS; board adds $36B to buyback authorization.",
+      "tickers": [
+        "MU"
+      ],
+      "tags": [
+        "earnings",
+        "q1-fy27",
+        "memory",
+        "dram",
+        "nand",
+        "hbm",
+        "ai-memory",
+        "ai-capex",
+        "revenue-beat",
+        "eps-beat",
+        "guide-raise",
+        "buyback",
+        "dividend",
+        "cloud-memory",
+        "mehrotra"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Revenue": "$63.61B (+366% Y/Y vs $13.64B; +17.3% Q/Q vs $54.23B)",
+        "Revenue vs est": "beats ~$62.12B LSEG est",
+        "GAAP EPS": "$41.19",
+        "Non-GAAP EPS": "$39.93 vs $38.34 est (tops $38.15 ± $1.00 guide)",
+        "Non-GAAP gross margin": "87.0% (GAAP 86.7%)",
+        "Non-GAAP op margin": "83.6% (GAAP 82.9%)",
+        "Operating cash flow": "$48.25B",
+        "Adj free cash flow": "$36.52B",
+        "Net capex": "$11.73B",
+        "Cash + marketable securities": "$119.15B",
+        "Cloud Memory BU": "$20.91B (+296% Y/Y vs $5.28B)",
+        "Core Data Center BU": "$20.89B (+778% Y/Y vs $2.38B)",
+        "Mobile & Client BU": "$13.49B",
+        "Automotive & Embedded BU": "$8.32B",
+        "Q2 FY27 revenue guide": "$68.0B ± $1.5B",
+        "Q2 FY27 non-GAAP EPS guide": "$43.50 ± $1.00",
+        "Q2 FY27 GAAP EPS guide": "$43.15 ± $1.00",
+        "Q2 FY27 gross margin guide": "~87%",
+        "Buyback authorization increase": "+$36.00B",
+        "Quarterly dividend": "$0.15/sh (payable Jan 13 2027)",
+        "Regular-session close": "$859.81 (+7.24% Thu Dec 17)",
+        "Market cap at close": "~$972.8B"
+      },
+      "explainer": {
+        "tagline": "Micron posts a blowout Q1 FY27 with record $63.61B revenue (+366% Y/Y) and guides Q2 to $68.0B + $43.50 EPS, far above the Street.",
+        "whatIsIt": "Micron reported fiscal Q1 2027 results after the close Thursday Dec 17 2026 for the quarter ended Dec 3 2026. Revenue of $63.61B jumped from $13.64B a year earlier (+366% Y/Y) and from $54.23B last quarter, beating the ~$62.12B LSEG consensus. Non-GAAP diluted EPS was $39.93 (GAAP $41.19), topping the ~$38.34 estimate and the company's own $38.15 ± $1.00 guide.",
+        "howItWorks": "Non-GAAP gross margin hit 87.0% (GAAP 86.7%), well above the 86.25% guided level, as both DRAM pricing and HBM mix remained extreme. Operating cash flow was $48.25B and adjusted free cash flow $36.52B after $11.73B of net capex. By business unit, Cloud Memory posted $20.91B (+296% Y/Y) and Core Data Center $20.89B (+778% Y/Y) — together 66% of revenue — Mobile & Client $13.49B, Auto & Embedded $8.32B. Q2 FY27 guide was RAISED to $68.0B ± $1.5B revenue with non-GAAP EPS $43.50 ± $1.00 (~87% gross margin). Board added $36.00B to the buyback authorization (repurchases to follow CHIPS Act direct-funding agreements) and declared a $0.15 quarterly dividend payable Jan 13 2027 to holders of record Dec 28 2026. CEO Sanjay Mehrotra said revenue and EPS both exceeded the high end of the guide and that Micron expects 'another record quarter in fiscal Q2.'",
+        "whyItMatters": "Second-largest print in the AI/memory stack after Nvidia and Broadcom, and the clearest read on whether the HBM/DRAM pricing cycle is still accelerating. The $68B Q2 guide implies another +7% Q/Q and lands ~$8B above sell-side consensus, counter to recent 'AI capex is peaking' concerns tied to the Nscale Monarch pause and OpenAI revenue shortfall. The $36B buyback addition, paired with the Dec 16 $8.5B Apple memory deal and the Dec 17 $25B Marcy NY packaging/Wolfspeed partnership, puts Micron's capital-return and US-manufacturing posture firmly on the table. Positive read-across to Samsung and SK Hynix (not directly listed in US) and to WDC and SMCI.",
+        "forWho": "semi desks, AI/memory supply-chain analysts, HBM customers",
+        "tryIt": "https://finance.yahoo.com/quote/MU"
+      },
+      "image": {
+        "url": "https://images.weserv.nl/?url=files-tr8.s3.ap-southeast-1.amazonaws.com%2Fblog-posts%2F876ff3f2201bfafacf3e9236%2Ffeature-images%2F6b2469869b92f-feature-image.jpg&w=1200&q=75",
+        "alt": "Micron Technology memory chip packaging — Q1 FY27 record earnings Dec 17 2026",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "8-K Exhibit 99.1 (EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+        },
+        {
+          "label": "Earnings Recap",
+          "url": "https://www.heygotrade.com/en/news/micron-fiscal-q1-2027-earnings-record-revenue/"
+        },
+        {
+          "label": "MU Chart",
+          "url": "https://finance.yahoo.com/quote/MU"
+        }
+      ],
+      "reddit": {
+        "title": "Micron (MU) Q1 FY27: record $63.61B revenue (+366% Y/Y) beats, Q2 guide RAISED to $68B / $43.50 EPS, board adds $36B to buyback",
+        "body": "Micron just posted the biggest single-quarter dollar beat in memory history and guided Q2 even higher.\n\n* **Revenue $63.61B** (+366% Y/Y vs $13.64B; +17.3% Q/Q) vs ~$62.1B LSEG est\n* **Non-GAAP EPS $39.93** (GAAP $41.19) vs ~$38.34 est — tops $38.15 ± $1.00 guide\n* **Non-GAAP gross margin 87.0%** (GAAP 86.7%) — well above the 86.25% guide\n* Adj FCF **$36.52B** on operating cash flow of $48.25B after $11.73B net capex\n* Cloud Memory $20.91B (+296% Y/Y), Core Data Center $20.89B (+778% Y/Y) — together 66% of mix\n\nQ2 FY27 guide was RAISED across the board:\n\n1. **Revenue $68.0B ± $1.5B** — implies +7% Q/Q and ~$8B above Street consensus.\n2. **Non-GAAP EPS $43.50 ± $1.00** vs the $43.15 GAAP guide.\n3. **Gross margin ~87%** — flat at a historic high.\n4. **Buyback +$36.00B authorization** (repurchases follow CHIPS Act direct-funding terms) and $0.15 quarterly dividend payable Jan 13 2027.\n\nCEO Sanjay Mehrotra said Q1 revenue and EPS both exceeded the high end of guidance and expects \"another record quarter in fiscal Q2.\" Stock closed the regular session Thu Dec 17 at $859.81, +7.24%, pre-earnings — market cap ~$972.8B.\n\nContext: lands the same week as Micron's $8.5B Apple memory supply deal (Dec 16) and the $25B Marcy NY advanced-packaging site + $600M Wolfspeed collaboration (Dec 17).\n\nNext catalysts: Q2 FY27 report (early March 2027), Samsung + SK Hynix Jan prints.\n\nFull breakdown: [https://stock-tldr.xyz/releases/mu-q1-fy27-earnings-dec-17-2026](https://stock-tldr.xyz/releases/mu-q1-fy27-earnings-dec-17-2026)"
+      },
+      "publishDate": "2026-12-18T03:09:04.977Z"
+    },
     {
       "id": "mrna-mrk-interpath-005-bladder-interim-dec-17-2026",
       "categories": [
