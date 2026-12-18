@@ -18189,6 +18189,45 @@
         "fx",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261218t170931z",
+      "timestamp": "2026-12-18T17:09:31.955Z",
+      "source": "github-actions-sweep",
+      "summary": "Three new items added for Dec 17–18: Nike Q2 FY27 double miss (revenue -11%, China -29%, China tax charge dragging net income -31%), Darden Q2 FY27 beat (sales +6% to $3.29B, Olive Garden SRS +5.2% comp-cal, FY27 EPS guide $11.20–$11.35), and BOJ's third 2026 rate hike to 1.50% (7–2 vote, 31-year high). US markets Dec 18 wrap held — session still open at sweep time.",
+      "counts": {
+        "added": 3,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "boj-dec-2026-hike-150-dec-18",
+          "title": "BOJ December 2026 — hikes 25bp to 1.50% on Fri Dec 18 2026 in 7–2 vote (Asada and Sato dissent to hold at 1.25%); highest policy rate in ~31 years and third hike of 2026; effective Dec 21; raises complementary deposit facility rate to 1.50% and basic loan rate to 1.75%; statement upgrades underlying inflation to 'generally at its 2% target' from 'approaching 2%' in September; USD/JPY briefly touched ~160.92 then climbed back above 161 during Ueda press conference as Governor stays guarded on further hike timing; Nov nationwide core CPI +2.6% Y/Y",
+          "category": "macro",
+          "note": "Third 2026 BOJ hike, delivers the long-telegraphed move; split vote (7–2) and guarded Ueda tone kept yen soft despite higher rate."
+        },
+        {
+          "id": "nke-q2-fy27-earnings-dec-17-2026",
+          "title": "Nike (NKE) Q2 FY27 (Thu Dec 17 2026 after close, quarter ended Nov 30) — revenue $11.02B (-11% rpt / -11% cc) misses ~$11.10B LSEG est; diluted EPS $0.37 misses $0.38–$0.39 est and falls from $0.53 Y/Y; net income $543M -31% as effective tax rate jumps to 31.5% from 20.7% on China deferred-tax valuation allowance; Greater China revenue -29% cc to $1.01B, EMEA -11% cc, North America -8% to $5.21B, Converse $218M (-27%); FY27 outlook reaffirmed at high-single-digit revenue decline and adj EPS $1.15–$1.35 ex ~$0.15 Pace restructuring; NKE trading -4.5% to ~$32.54 Fri Dec 18",
+          "category": "earnings",
+          "note": "Large-cap earnings miss on both lines plus China deferred-tax charge; stock trading -4.5% Friday morning, fresh YTD -50%."
+        },
+        {
+          "id": "dri-q2-fy27-earnings-dec-18-2026",
+          "title": "Darden Restaurants (DRI) Q2 FY27 (Fri Dec 18 2026 premarket, quarter ended Nov 29 2026) — total sales +6.0% to $3.29B, diluted EPS from continuing ops $2.21 (+6.3% vs prior-year $2.08 adj); blended same-restaurant sales +3.0% fiscal-calendar and +3.6% comparable-calendar; Olive Garden SRS +5.2% comp-cal / +3.7% fiscal, LongHorn +3.0% / +1.9%, Fine Dining -0.6% comp-cal; declares $1.62 quarterly dividend; updates FY27 outlook to total sales ~$13.75B, blended SRS ~3.5%, continuing-ops EPS $11.20–$11.35; $168.3M bought back in Q2 and $1.2B remaining under $1.5B authorization",
+          "category": "earnings",
+          "note": "Casual-dining compounder beats and updates FY27 guide; Olive Garden +5.2% comp-cal is the cleanest US casual-dining SRS print of the quarter."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings",
+        "macro",
+        "rates",
+        "fx"
+      ]
     }
   ]
 }

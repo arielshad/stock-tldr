@@ -1,8 +1,232 @@
 {
-  "generatedAt": "2026-12-18T03:09:04.977Z",
+  "generatedAt": "2026-12-18T17:09:31.955Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "boj-dec-2026-hike-150-dec-18",
+      "categories": [
+        "macro",
+        "rates",
+        "fx"
+      ],
+      "title": "BOJ December 2026 — hikes 25bp to 1.50% on Fri Dec 18 2026 in 7–2 vote (Asada and Sato dissent to hold at 1.25%); highest policy rate in ~31 years and third hike of 2026; effective Dec 21; raises complementary deposit facility rate to 1.50% and basic loan rate to 1.75%; statement upgrades underlying inflation to 'generally at its 2% target' from 'approaching 2%' in September; USD/JPY briefly touched ~160.92 then climbed back above 161 during Ueda press conference as Governor stays guarded on further hike timing; Nov nationwide core CPI +2.6% Y/Y",
+      "org": "Bank of Japan",
+      "date": "2026-12-18",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "summary": "BOJ hikes 25bp to 1.50% on a 7–2 vote (Asada, Sato dissent) — highest policy rate in 31 years. Statement upgrades underlying inflation to 'generally at' the 2% target. USD/JPY touched ~160.92 before Ueda's briefing pushed it back above 161.",
+      "tickers": [],
+      "metrics": {
+        "Policy rate": "1.50% (from 1.25%)",
+        "Vote": "7–2 (Asada, Sato dissent to hold)",
+        "Effective date": "December 21, 2026",
+        "Complementary deposit rate": "1.50%",
+        "Basic loan rate": "1.75%",
+        "Nov core CPI": "+2.6% Y/Y",
+        "USD/JPY reaction": "~160.92 low, back above 161 during briefing"
+      },
+      "tags": [
+        "boj",
+        "bank-of-japan",
+        "monetary-policy",
+        "rates",
+        "rate-hike",
+        "25bp",
+        "ueda",
+        "asada-dissent",
+        "sato-dissent",
+        "underlying-inflation",
+        "yen",
+        "jpy",
+        "usd-jpy",
+        "31-year-high"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "BOJ delivers the long-telegraphed December hike to 1.50% on a 7–2 vote; Ueda stays guarded on the next move.",
+        "whatIsIt": "The Bank of Japan Policy Board voted on Friday December 18, 2026 to raise the short-term policy rate by 25 basis points to 1.50%, the seventh increase since the end of negative rates in March 2024 and the third hike of 2026 after moves in June and September. The 7–2 vote had Toichiro Asada and Ayano Sato dissenting; Asada wanted more time to see the lagged effects of prior hikes, while Sato cited two-sided uncertainty.",
+        "howItWorks": "The new rate takes effect December 21. The Bank also raised the interest rate on the complementary deposit facility to 1.50% and the basic loan rate to 1.75%. The statement upgraded the inflation assessment, now describing underlying inflation as 'generally at its 2% target' versus 'approaching 2%' in September, and said price pressure is 'clearly spreading' to consumer prices. The forward guidance keeps optionality: the BOJ said it will keep raising rates in response to the economy, prices and financial conditions, and expects financial conditions to stay accommodative after this increase. The inflation backdrop: November nationwide core CPI rose 2.6% Y/Y (ex fresh food and energy +2.2%), with headline at +2.5% and services inflation at +1.4%. The next decision is January 22, 2027, alongside the quarterly Outlook Report.",
+        "whyItMatters": "The move itself was fully anticipated — markets priced ~85–90% odds by Thursday — but the 7–2 vote split (vs the 8–1 pattern in prior decisions) and Ueda's guarded press-conference tone on further tightening kept the yen on the back foot. USD/JPY briefly touched a session low near 160.92 before retracing above 161 as Ueda avoided committing to a January follow-up. The Reuters median economist now sees 1.75% by end-March 2027 and 2.00% before 2028; a sharper hawkish signal would have risked a disorderly yen rally into US year-end dollar funding. Japan equities outperformed on the muted FX reaction.",
+        "forWho": "FX desks, JGB rates traders, Japan equities investors",
+        "tryIt": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bank_of_Japan_2010.jpg",
+        "alt": "Bank of Japan head office in Chuo-ku, Tokyo",
+        "fit": "cover",
+        "credit": "Wiiii / Wikimedia Commons (CC BY-SA)"
+      },
+      "links": [
+        {
+          "label": "BOJ Statement PDF",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "label": "BOJ 2026 Decisions Index",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm"
+        },
+        {
+          "label": "StockAnalysis Recap",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+        }
+      ],
+      "reddit": {
+        "title": "BOJ hikes 25bp to 1.50% in 7–2 vote — highest rate in 31 years; Ueda stays guarded on next move and yen fades back above 161",
+        "body": "The Bank of Japan raised its policy rate to 1.50% on Friday Dec 18, the third hike of 2026 and the seventh since exiting negative rates in March 2024.\n\n* **Vote 7–2** — Toichiro Asada and Ayano Sato dissented, voting to hold at 1.25%\n* Effective Dec 21; complementary deposit rate lifted to 1.50%, basic loan rate to 1.75%\n* Statement upgrades underlying inflation to 'generally at its 2% target' from 'approaching 2%' in Sept\n* Nov nationwide CPI +2.5% Y/Y; core (ex fresh food) +2.6%; ex food & energy +2.2%\n* USD/JPY touched \\~160.92 then climbed back above 161 during Ueda's press briefing\n\nWhy the yen faded despite the hike:\n\n1. **Fully priced** — markets had \\~85–90% odds of a 25bp move going in, so the decision itself was already in USD/JPY.\n2. **Ueda stayed guarded on January** — Governor Ueda did not pre-commit to another hike in Q1 2027. The forward guidance ('response to the economy, prices and financial conditions') kept optionality.\n3. **Dissent widened** — the 7–2 vote (vs 8–1 in prior decisions) signals a split board; two members think the lagged impact of prior hikes needs more time to show.\n\nNext catalyst: next BOJ decision + Outlook Report Jan 22, 2027. Reuters median economist now sees 1.75% by end-March 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/boj-dec-2026-hike-150-dec-18](https://stock-tldr.xyz/releases/boj-dec-2026-hike-150-dec-18)"
+      },
+      "publishDate": "2026-12-18T17:09:31.955Z"
+    },
+    {
+      "id": "nke-q2-fy27-earnings-dec-17-2026",
+      "categories": [
+        "earnings",
+        "mover"
+      ],
+      "title": "Nike (NKE) Q2 FY27 (Thu Dec 17 2026 after close, quarter ended Nov 30) — revenue $11.02B (-11% rpt / -11% cc) misses ~$11.10B LSEG est; diluted EPS $0.37 misses $0.38–$0.39 est and falls from $0.53 Y/Y; net income $543M -31% as effective tax rate jumps to 31.5% from 20.7% on China deferred-tax valuation allowance; Greater China revenue -29% cc to $1.01B, EMEA -11% cc, North America -8% to $5.21B, Converse $218M (-27%); FY27 outlook reaffirmed at high-single-digit revenue decline and adj EPS $1.15–$1.35 ex ~$0.15 Pace restructuring; NKE trading -4.5% to ~$32.54 Fri Dec 18",
+      "org": "NIKE",
+      "date": "2026-12-17",
+      "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+      "summary": "Nike misses on both lines for Q2 FY27 — revenue $11.02B (-11%) vs $11.10B est, EPS $0.37 vs $0.38–$0.39 est. Greater China -29% cc, China tax valuation allowance pushes effective tax rate to 31.5%, net income -31%. FY27 guide reaffirmed; stock -4.5% Friday.",
+      "tickers": [
+        "NKE"
+      ],
+      "metrics": {
+        "Revenue": "$11.02B vs ~$11.10B est (-11% rpt / -11% cc)",
+        "Diluted EPS": "$0.37 vs $0.38–$0.39 est (-30% Y/Y from $0.53)",
+        "Net income": "$543M (-31% Y/Y)",
+        "Gross margin": "40.8% (+20 bps Y/Y)",
+        "Effective tax rate": "31.5% (vs 20.7% prior year)",
+        "Greater China": "$1.01B (-29% rpt / -32% cc)",
+        "North America": "$5.21B (-8%)",
+        "EMEA": "$2.98B (-12% rpt / -11% cc)",
+        "Converse": "$218M (-27%)",
+        "Move": "~-4.5% intraday to ~$32.54 Dec 18"
+      },
+      "tags": [
+        "earnings",
+        "q2-fy27",
+        "revenue-miss",
+        "eps-miss",
+        "greater-china",
+        "china-tax",
+        "valuation-allowance",
+        "pace-program",
+        "converse",
+        "elliott-hill",
+        "consumer-discretionary",
+        "guidance-reaffirmed",
+        "mover"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Nike misses top and bottom lines as revenue drops 11% and a China tax charge pushes net income down 31%; FY27 guide held.",
+        "whatIsIt": "Nike reported fiscal Q2 2027 (quarter ended November 30, 2026) after the Thursday Dec 17 close. Revenue of $11.02B fell 11% reported and currency-neutral, missing the ~$11.10B LSEG estimate. Diluted EPS of $0.37 missed the $0.38–$0.39 consensus and dropped from $0.53 a year earlier. Net income of $543M fell 31% as the effective tax rate jumped to 31.5% from 20.7% on a valuation allowance against Chinese deferred tax assets.",
+        "howItWorks": "Every geography was weaker. Greater China revenue dropped 29% reported and 32% currency-neutral to $1.01B, with regional operating income -29% to $135M. EMEA revenue fell 12% reported / 11% cc to $2.98B. North America declined 8% to $5.21B. APLA was -3%. Converse was down 27% to $218M. Gross margin expanded 20 bps Y/Y to 40.8% as SG&A fell 9% to $3.68B, but operating income still dropped 18% to $820M and operating margin compressed 70 bps to 7.4%. Six-month YTD revenue is -8% to $22.24B and YTD EPS $0.84 vs $1.03 prior year. The FY27 outlook was reaffirmed: revenue to decline in the high-single-digit range, adjusted operating margin ~6%, effective tax rate in the mid-20% range, and adjusted EPS $1.15–$1.35 excluding ~$0.15 of Pace restructuring expenses. Nike plans ~$2.4B of dividends to shareholders in FY27.",
+        "whyItMatters": "The second straight disappointing print under CEO Elliott Hill cements the view that the Nike reset is longer and more expensive than the Street modeled. Greater China is now in its seventh straight quarter of double-digit declines, and the deferred-tax valuation allowance effectively acknowledges that near-term China recovery assumptions were too high. The stock was trading -4.5% to ~$32.54 in Friday Dec 18 session, extending the YTD decline to ~50%. The reaction is notably milder than the -8.6% AH response to the Q1 FY27 print on Oct 1, suggesting the bar had already been reset. Watch Converse (-27%) as a secondary read on US specialty/athletic channel inventory, and the Pace program execution update coming with Q3.",
+        "forWho": "consumer-discretionary PMs, athletic retail analysts, sell-side modelling FY27 China mix",
+        "tryIt": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      "image": {
+        "url": "https://investors.nike.com/_assets/_404ebcd11aec9d072fa8809e71223575/nike/db/931/8002/social_image_resized.jpg",
+        "alt": "Nike swoosh logo as the company reports Q2 fiscal 2027 earnings",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Nike IR Press Release",
+          "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+        },
+        {
+          "label": "CNBC Coverage",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+        },
+        {
+          "label": "NKE Quote Page",
+          "url": "https://finance.yahoo.com/quote/NKE/"
+        }
+      ],
+      "reddit": {
+        "title": "Nike Q2 misses on both lines — revenue -11% to $11.02B, Greater China -29%, China tax charge pushes net income -31%; FY27 guide held",
+        "body": "Nike reported fiscal Q2 2027 after Thursday Dec 17 close. It was a broad miss, not a China-only story.\n\n* Revenue $11.02B (-11% rpt / -11% cc) vs $11.10B LSEG est\n* Diluted EPS $0.37 vs $0.38–$0.39 est (down from $0.53 Y/Y)\n* Net income $543M, -31% Y/Y\n* Effective tax rate 31.5% vs 20.7% last year (China deferred-tax valuation allowance)\n* Greater China $1.01B (-29% rpt / -32% cc); North America -8%; EMEA -12%; Converse -27%\n* Gross margin 40.8% (+20 bps); operating margin -70 bps to 7.4%\n* FY27 guide reaffirmed: revenue -high-single-digit, adj EPS $1.15–$1.35 ex \\~$0.15 Pace restructuring\n\nWhat changed vs the Q1 print:\n\n1. **China now has a tax cost on top of the sales cost** — the valuation allowance against Chinese deferred tax assets is management essentially admitting the near-term recovery model is wrong.\n2. **Weakness is no longer isolated** — Q1 had NA +2% as a bright spot. Q2 has NA -8%, EMEA -12%, APLA -3%, Converse -27%, Greater China -29%.\n3. **Guide was NOT cut again** — unlike Q1, management reaffirmed the FY27 outlook, suggesting the $1.15–$1.35 adj EPS floor has been reset low enough.\n\nStock reaction: NKE trading \\~-4.5% to \\~$32.54 Friday Dec 18, extending the YTD decline to \\~50%. Milder than the -8.6% AH on Q1 (Oct 1) — the bar had already been lowered.\n\nFull breakdown: [https://stock-tldr.xyz/releases/nke-q2-fy27-earnings-dec-17-2026](https://stock-tldr.xyz/releases/nke-q2-fy27-earnings-dec-17-2026)"
+      },
+      "publishDate": "2026-12-18T17:09:31.955Z"
+    },
+    {
+      "id": "dri-q2-fy27-earnings-dec-18-2026",
+      "categories": [
+        "earnings"
+      ],
+      "title": "Darden Restaurants (DRI) Q2 FY27 (Fri Dec 18 2026 premarket, quarter ended Nov 29 2026) — total sales +6.0% to $3.29B, diluted EPS from continuing ops $2.21 (+6.3% vs prior-year $2.08 adj); blended same-restaurant sales +3.0% fiscal-calendar and +3.6% comparable-calendar; Olive Garden SRS +5.2% comp-cal / +3.7% fiscal, LongHorn +3.0% / +1.9%, Fine Dining -0.6% comp-cal; declares $1.62 quarterly dividend; updates FY27 outlook to total sales ~$13.75B, blended SRS ~3.5%, continuing-ops EPS $11.20–$11.35; $168.3M bought back in Q2 and $1.2B remaining under $1.5B authorization",
+      "org": "Darden Restaurants",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm",
+      "summary": "Darden Q2 FY27: sales +6.0% to $3.29B, continuing-ops EPS $2.21 (+6.3%), blended SRS +3.0% fiscal / +3.6% comparable-calendar — eight of nine brands positive. Updated FY27 guide: sales ~$13.75B, SRS ~3.5%, EPS $11.20–$11.35. Quarterly dividend held at $1.62.",
+      "tickers": [
+        "DRI"
+      ],
+      "metrics": {
+        "Total sales": "$3,287.3M (+6.0% Y/Y)",
+        "Continuing-ops diluted EPS": "$2.21 (+6.3% vs $2.08 prior adj)",
+        "Net earnings": "$250.5M (vs $237.2M)",
+        "Blended SRS": "+3.0% fiscal cal / +3.6% comparable cal",
+        "Olive Garden SRS (comp-cal)": "+5.2%",
+        "LongHorn SRS (comp-cal)": "+3.0%",
+        "Fine Dining SRS (comp-cal)": "-0.6%",
+        "Quarterly dividend": "$1.62/sh",
+        "Q2 buyback": "$168.3M (~0.8M shares)",
+        "FY27 sales guide": "~$13.75B",
+        "FY27 SRS guide": "~3.5% (52-week basis)",
+        "FY27 continuing-ops EPS guide": "$11.20–$11.35"
+      },
+      "tags": [
+        "earnings",
+        "q2-fy27",
+        "same-restaurant-sales",
+        "olive-garden",
+        "longhorn",
+        "fine-dining",
+        "consumer-discretionary",
+        "restaurants",
+        "dividend",
+        "buyback",
+        "guidance-update",
+        "52-week-shift"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Darden beats with 6% sales growth and $2.21 EPS as Olive Garden puts up 5.2% comparable-calendar SRS; FY27 outlook updated to $11.20–$11.35.",
+        "whatIsIt": "Darden Restaurants reported fiscal Q2 2027 results Friday December 18, 2026 before market open, covering the quarter ended November 29, 2026. Total sales rose 6.0% to $3,287.3M from $3,102.1M prior year. Diluted EPS from continuing operations was $2.21, up 6.3% from the adjusted prior-year figure of $2.08. Net earnings were $250.5M (vs $237.2M). Blended same-restaurant sales rose 3.0% on a fiscal-calendar basis and 3.6% on a comparable-calendar basis — CEO Rick Cardenas said eight of Darden's nine brands generated positive SRS.",
+        "howItWorks": "On the comparable-calendar basis, Olive Garden SRS rose 5.2% (fiscal basis +3.7%), LongHorn Steakhouse rose 3.0% (+1.9% fiscal), Other Business rose 2.9% (+3.1%), and Fine Dining dipped 0.6% (+2.2% fiscal). Segment sales: Olive Garden $1,445.2M with $316.0M profit, LongHorn $831.1M / $136.2M, Fine Dining $336.7M / $52.5M, Other Business $674.3M / $92.0M. Darden repurchased $168.3M of stock (~0.8M shares, including excise tax) in Q2 and has $1.2B left under the $1.5B authorization. The board declared a $1.62 quarterly dividend, payable Feb 1, 2027 to holders of record Jan 8. The company's 53-to-52-week fiscal change creates a one-week offset in Y/Y comparisons, so management emphasizes the comparable-calendar figures.",
+        "whyItMatters": "Updated FY27 guidance firms the run rate: total sales of ~$13.75B, blended SRS of ~3.5% on a 52-week basis, continuing-ops diluted EPS of $11.20–$11.35, EBITDA of $2.27–$2.29B, 75–80 new restaurants, ~$875M of capex, total inflation 3.0–3.5%, and an effective tax rate ~14.0% (113.5–114M diluted shares). The print shows casual dining traffic broadly positive in a quarter when Nike is flagging a US consumer-discretionary deceleration, and Olive Garden's 5.2% comparable-calendar SRS is the largest single-brand data point in the US casual-dining tape this quarter. The weak spot — Fine Dining -0.6% comparable — tracks the muted high-end consumer theme already visible in luxury retail and premium liquor.",
+        "forWho": "consumer-discretionary PMs, restaurant/retail analysts, dividend/quality-compounder funds",
+        "tryIt": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Darden_headquarters_01.jpg",
+        "alt": "Darden Restaurants headquarters in Orlando, Florida",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K Exhibit 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm"
+        },
+        {
+          "label": "Darden IR Release",
+          "url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-reports-fiscal-2027-second-quarter-results"
+        },
+        {
+          "label": "DRI Quote Page",
+          "url": "https://finance.yahoo.com/quote/DRI/"
+        }
+      ],
+      "reddit": {
+        "title": "Darden Q2 FY27: sales +6% to $3.29B, EPS $2.21 (+6.3%), Olive Garden SRS +5.2% comp-cal — FY27 EPS guided to $11.20–$11.35",
+        "body": "Darden reported fiscal Q2 2027 before the open Friday Dec 18. Steady beat, broad brand strength.\n\n* Total sales $3,287.3M, +6.0% Y/Y\n* Diluted EPS continuing ops $2.21, +6.3% vs $2.08 adj prior year\n* Net earnings $250.5M (vs $237.2M)\n* Blended same-restaurant sales +3.0% fiscal cal / +3.6% comparable cal\n* **Olive Garden** SRS +5.2% comp-cal (fiscal +3.7%)\n* **LongHorn Steakhouse** SRS +3.0% comp-cal (fiscal +1.9%)\n* **Fine Dining** SRS -0.6% comp-cal — the only soft spot\n* $168.3M buyback in Q2; $1.2B remains under $1.5B authorization\n* Quarterly dividend held at $1.62/sh\n\nUpdated FY27 outlook:\n\n1. **Total sales \\~$13.75B**\n2. **Blended SRS \\~3.5%** (52-week basis)\n3. **Continuing-ops diluted EPS $11.20–$11.35**; EBITDA $2.27–$2.29B\n4. 75–80 new restaurants; \\~$875M capex\n\nCEO Rick Cardenas: 'eight of our nine brands generat[ed] positive same-restaurant sales.' The 53-to-52-week fiscal change means the comparable-calendar figures are the cleaner Y/Y read.\n\nCasual dining strength here contrasts with Nike's weak discretionary print the same morning — the high-end consumer is softer (Fine Dining -0.6%) but mainstream chains are tracking fine.\n\nFull breakdown: [https://stock-tldr.xyz/releases/dri-q2-fy27-earnings-dec-18-2026](https://stock-tldr.xyz/releases/dri-q2-fy27-earnings-dec-18-2026)"
+      },
+      "publishDate": "2026-12-18T17:09:31.955Z"
+    },
     {
       "id": "us-stocks-dec-17-chip-rebound-nvda-2026",
       "categories": [
