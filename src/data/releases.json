@@ -1,8 +1,95 @@
 {
-  "generatedAt": "2026-12-19T03:05:45.906Z",
+  "generatedAt": "2026-12-19T16:19:29.118Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "btc-eth-weekend-short-squeeze-dec-19-2026",
+      "categories": [
+        "crypto",
+        "mover"
+      ],
+      "title": "Bitcoin (BTC-USD) tops $47,000 on Sat Dec 19 2026 (+7.4% 24h to $47,322; ~12% recovery from Tue Dec 16 weekly low $42,450) and Ether (ETH-USD) +~9% past $1,560 as weekend rebound wipes out $313M of BTC/ETH shorts (CoinGlass: $171.6M BTC shorts = 78% of BTC liqs, $141.8M ETH shorts = 85% of ETH liqs; total 24h crypto liqs >$500M); combined CME + Binance bitcoin futures open interest down ~$23B to a 2-year low; spot BTC ETFs +$12.55M Fri Dec 18 ending a 6-session ~$1.15B outflow streak (SoSoValue); CoinDesk's CD20 broad index +6.6%; BTC still -46% YTD and Crypto Fear & Greed Index at 12 ('extreme fear')",
+      "org": "Bitcoin",
+      "date": "2026-12-19",
+      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure",
+      "summary": "BTC +7.4% to $47,322 Sat Dec 19; ETH +~9% above $1,560. Short covering wipes $313M of BTC/ETH shorts (CoinGlass). Spot BTC ETFs log first net inflow in 7 sessions Fri (+$12.55M, SoSoValue) after a ~$1.15B outflow streak. BTC still -46% YTD; Fear & Greed 12.",
+      "tickers": [
+        "BTC-USD",
+        "ETH-USD",
+        "SOL-USD"
+      ],
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "ether",
+        "btc",
+        "eth",
+        "short-squeeze",
+        "liquidations",
+        "coinglass",
+        "spot-etf-flows",
+        "sosovalue",
+        "weekend-rally",
+        "cd20",
+        "fear-greed"
+      ],
+      "importance": "major",
+      "metrics": {
+        "BTC": "$47,322 (+7.4% 24h)",
+        "BTC recovery from Dec 16 low $42,450": "~+12%",
+        "ETH": "+~9% past $1,560",
+        "Short liquidations (BTC+ETH, 24h, CoinGlass)": "$313M",
+        "BTC short liqs share": "$171.6M / 78% of BTC liqs",
+        "ETH short liqs share": "$141.8M / 85% of ETH liqs",
+        "Total crypto 24h liqs": ">$500M",
+        "Combined CME+Binance BTC futures OI": "fell ~$23B to 2-yr low",
+        "Spot BTC ETF flow Fri Dec 18 (SoSoValue)": "+$12.55M (ends 6-session ~$1.15B outflow)",
+        "CoinDesk CD20 broad index": "+6.6%",
+        "BTC YTD": "-46%",
+        "Crypto Fear & Greed Index": "12 (extreme fear)"
+      },
+      "explainer": {
+        "tagline": "Bitcoin clears $47,000 in a 7.4% Saturday jump; ETH +9%; $313M of BTC and ETH shorts wiped on CoinGlass.",
+        "whatIsIt": "Crypto rebounded sharply over the weekend after Bitcoin spent the week pinned between $42,000 and $45,000. Bitcoin rose 7.4% in 24 hours to $47,322 on Saturday — about a 12% recovery from the Tuesday Dec 16 weekly low near $42,450. Ether gained roughly 9% to clear $1,560, and SOL and DOGE each tacked on 9%+. CoinDesk's broad CD20 index was up 6.6%.",
+        "howItWorks": "The move looked mechanical rather than fundamental. CoinGlass data showed roughly $313M of 24h short liquidations across BTC and ETH, with $171.6M of BTC shorts (78% of BTC liquidations) and $141.8M of ETH shorts (85% of ETH liquidations) forced out. Total 24h crypto liquidations topped $500M. Combined CME + Binance bitcoin futures open interest fell by about $23B to lows not seen in more than two years — the same deleveraging some desks called a possible floor for a recovery.",
+        "whyItMatters": "Flows turned too. SoSoValue showed US spot bitcoin ETFs took in $12.55M on Friday Dec 18, ending a six-session ~$1.15B outflow run, and spot ether ETFs added $43M to flip weekly flows positive for the first time in 11 weeks. The rally came 24 hours after the Bank of Japan's 25bp hike to 1.50% which had briefly weighed on crypto overnight. Bearish signals remain: BTC is still -46% YTD, Cryptoquant's SOPR has been below 1 for 18 straight days, exchange inflows averaged 60,574 BTC/day (+68.5% vs November), and the Crypto Fear & Greed Index sits at 12 — still 'extreme fear.'",
+        "forWho": "crypto traders, risk-asset macro desks",
+        "tryIt": "https://finance.yahoo.com/quote/BTC-USD"
+      },
+      "image": {
+        "url": "https://static.news.bitcoin.com/Bitcoin%E2%80%99s%20Weekend%20Price%20Rally%20Above%20%2447K%20Masks%20Mounting%20Christmas%20Selling%20Pressure.webp",
+        "alt": "Bitcoin price chart showing weekend rally above $47,000",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure"
+        },
+        {
+          "label": "BTC-USD Chart",
+          "url": "https://finance.yahoo.com/quote/BTC-USD"
+        },
+        {
+          "label": "ETH-USD Chart",
+          "url": "https://finance.yahoo.com/quote/ETH-USD"
+        },
+        {
+          "label": "Spot BTC ETF Flows",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600"
+        }
+      ],
+      "reddit": {
+        "title": "Bitcoin tops $47,322 on 7.4% weekend jump — ETH +9%, $313M in BTC/ETH shorts wiped as crypto squeezes higher",
+        "body": "Crypto ripped higher on Saturday Dec 19 after a week pinned between $42,000 and $45,000. The move looks mechanical — a short squeeze and deleveraging, not fresh demand.\n\n* Bitcoin +7.4% to $47,322 — about a 12% recovery from Tuesday Dec 16's weekly low of $42,450\n* Ether +~9% past $1,560; SOL and DOGE each +9%+\n* CoinDesk's broad CD20 index +6.6%\n* CoinGlass: ~$313M of BTC/ETH shorts liquidated in 24h — $171.6M BTC shorts (78% of BTC liqs) and $141.8M ETH shorts (85% of ETH liqs); total crypto 24h liqs >$500M\n* Combined CME + Binance bitcoin futures open interest fell ~$23B to lows not seen in 2+ years\n\nTwo things that matter beyond the squeeze:\n\n1. **Spot ETF flows just flipped** — SoSoValue shows US spot BTC ETFs took in $12.55M on Fri Dec 18, ending a 6-session ~$1.15B outflow streak. Spot ETH ETFs added $43M, flipping weekly flows positive for the first time in 11 weeks.\n2. **Bearish signals still intact** — BTC is -46% YTD. Cryptoquant's SOPR has been below 1 for 18 straight days, exchange inflows are averaging 60,574 BTC/day (+68.5% vs November), and the Crypto Fear & Greed Index reads 12 ('extreme fear'). Rally came 24h after the BoJ's 25bp hike to 1.50%.\n\nFull breakdown: [https://stock-tldr.xyz/releases/btc-eth-weekend-short-squeeze-dec-19-2026](https://stock-tldr.xyz/releases/btc-eth-weekend-short-squeeze-dec-19-2026)"
+      },
+      "publishDate": "2026-12-19T16:19:29.118Z"
+    },
     {
       "id": "ant-2t-mcap-nasdaq100-dec-18-2026",
       "categories": [

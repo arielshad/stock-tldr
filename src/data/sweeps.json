@@ -18271,6 +18271,31 @@
         "fx",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261219t161929z",
+      "timestamp": "2026-12-19T16:19:29.118Z",
+      "source": "github-actions-sweep",
+      "summary": "One Dec 19 weekend crypto item: BTC +7.4% to $47,322 and ETH +~9% as $313M of BTC/ETH shorts get wiped (CoinGlass) and spot BTC ETFs log first net inflow in 7 sessions (SoSoValue). Markets closed Saturday; the Friday Dec 18 BoJ hike, US stocks summary, and earnings (CCL/NKE/DRI) are already in the feed.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "btc-eth-weekend-short-squeeze-dec-19-2026",
+          "title": "Bitcoin (BTC-USD) tops $47,000 on Sat Dec 19 2026 (+7.4% 24h to $47,322; ~12% recovery from Tue Dec 16 weekly low $42,450) and Ether (ETH-USD) +~9% past $1,560 as weekend rebound wipes out $313M of BTC/ETH shorts (CoinGlass: $171.6M BTC shorts = 78% of BTC liqs, $141.8M ETH shorts = 85% of ETH liqs; total 24h crypto liqs >$500M); combined CME + Binance bitcoin futures open interest down ~$23B to a 2-year low; spot BTC ETFs +$12.55M Fri Dec 18 ending a 6-session ~$1.15B outflow streak (SoSoValue); CoinDesk's CD20 broad index +6.6%; BTC still -46% YTD and Crypto Fear & Greed Index at 12 ('extreme fear')",
+          "category": "crypto",
+          "note": "Primary Dec 19 2026 Saturday event. BTC +7.4% / ETH +9% / $313M short squeeze cross-verified between news.bitcoin.com (Dec 19) and CoinDesk (Dec 19, same CoinGlass data). Distinct from the Dec 6 rebound item already in feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "crypto",
+        "mover"
+      ]
     }
   ]
 }
