@@ -1,8 +1,281 @@
 {
-  "generatedAt": "2026-12-18T17:09:31.955Z",
+  "generatedAt": "2026-12-19T03:05:45.906Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "ant-2t-mcap-nasdaq100-dec-18-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "Anthropic (ANT) +12.78% to $155.07 close on Fri Dec 18 2026 — market cap tops $2.0T for the first time as final rebalance day lines up with Nasdaq-100 fast-entry inclusion effective Mon Dec 21 2026 pre-open (replaces CoreWeave) and Daiwa initiates coverage at Buy / $160 PT",
+      "org": "Anthropic",
+      "date": "2026-12-18",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "summary": "ANT closes Fri Dec 18 at $155.07 (+12.78%, +$17.57) with market cap at $2.07T, the first close above $2T. Final rebalance day before Nasdaq-100 fast-entry inclusion Mon Dec 21 pre-open; Daiwa starts at Buy with $160 PT.",
+      "tickers": [
+        "ANT",
+        "CRWV"
+      ],
+      "metrics": {
+        "ANT close": "$155.07 (+12.78%, +$17.57)",
+        "Previous close": "$137.50",
+        "Intraday 52wk high": "$155.99",
+        "Market cap": "$2.073T (intraday)",
+        "After-hours": "$153.91 (-0.75%)",
+        "Nasdaq-100 inclusion effective": "pre-open Mon Dec 21 2026",
+        "JPM passive-demand estimate": ">$12B",
+        "Daiwa initiation": "Buy, $160 PT"
+      },
+      "tags": [
+        "anthropic",
+        "ant",
+        "ai",
+        "mega-cap",
+        "nasdaq-100",
+        "index-inclusion",
+        "fast-entry",
+        "coreweave",
+        "index-rebalance",
+        "quadruple-witching",
+        "passive-flows",
+        "daiwa",
+        "2-trillion-market-cap",
+        "dec-18-2026"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "ANT closes above a $2T market cap for the first time — +12.78% to $155.07 on the final rebalance day before Monday's Nasdaq-100 fast-entry inclusion.",
+        "whatIsIt": "Anthropic PBC (Nasdaq: ANT) closed Friday Dec 18 2026 at $155.07, up $17.57 or 12.78% from the $137.50 Thursday close, on the day the Nasdaq-100 Index annual reconstitution took effect at the market close. Yahoo Finance's quote page shows market cap at $2.073T intraday, the first close above $2T since the Nov 19 Nasdaq debut. Daiwa initiated coverage at Buy with a $160 price target. Shares eased 0.75% to $153.91 in after-hours trading.",
+        "howItWorks": "The move came on three stacked tailwinds. (1) Nasdaq confirmed Dec 3 (via GlobeNewswire) that ANT would enter the Nasdaq-100 via the index's Fast Entry provisions, with the change effective prior to market open Monday Dec 21 2026 alongside additions GM, Hilton, Kimberly-Clark and Medline and removals including CoreWeave (CRWV). Bloomberg Government-cited JPMorgan analyst Min Moon pegged implied passive buying at more than $12B. (2) Friday Dec 18 was also quadruple witching, the S&P 500 quarterly rebalance, the S&P style indexes' annual reconstitution and the largest options expiration on record per Citigroup (~$7.6T notional) — index funds executed inclusion buying into the 4 p.m. close. (3) Daiwa initiated coverage at Buy with a $160 price target. CoreWeave exits the Nasdaq-100 after just six months, closing Dec 15 at $41.24 per Stock Analysis and ~63% below its June entry.",
+        "whyItMatters": "ANT crossing $2T on standard shares-outstanding market cap (vs. the fully-diluted $2T touched intraday at the Nov 19 debut) means passive mandates that track market cap can now carry the position at scale. It is also the broadest single-day AI move since the Dec 10 CPI/Nscale rout, pulling SOX back from an early 3% drop to finish green and leaving the Philadelphia Semi Index +11.2% on the week. CoreWeave's removal six months after its Nasdaq-100 entry — the fastest exit since the index reconstitution rules were modernized — is the opposite end of the AI tape: the hyperscaler compute leasers are being discounted as the model lab itself is bid.",
+        "forWho": "AI-trade allocators, mega-cap tech PMs, index-arb desks",
+        "tryIt": "https://finance.yahoo.com/quote/ANT/"
+      },
+      "image": {
+        "url": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+        "alt": "Anthropic Claude logo on a smartphone screen with CEO Dario Amodei in the background",
+        "fit": "cover",
+        "credit": "The Next Web"
+      },
+      "links": [
+        {
+          "label": "ANT Quote Page",
+          "url": "https://finance.yahoo.com/quote/ANT/"
+        },
+        {
+          "label": "Nasdaq Fast-Entry PR",
+          "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
+        },
+        {
+          "label": "Bloomberg GOV on Inclusion",
+          "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        },
+        {
+          "label": "Reconstitution Details",
+          "url": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/"
+        },
+        {
+          "label": "TheStreet Dec 18 Close",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        }
+      ],
+      "reddit": {
+        "title": "Anthropic (ANT) +12.78% to $155.07 — closes above $2T market cap for the first time as Nasdaq-100 fast-entry hits Monday open",
+        "body": "Anthropic PBC (NASDAQ: ANT) had a huge Friday on the back of index-rebalance mechanics. CoreWeave gets dropped out of the Nasdaq-100 after six months to make room.\n\n* ANT close $155.07, +12.78% (+$17.57) vs $137.50 prior close\n* Intraday 52-week high $155.99; market cap $2.073T intraday — first close above $2T\n* After-hours slipped 0.75% to $153.91\n* Nasdaq-100 fast-entry inclusion effective **before Monday Dec 21 open** (also adds GM, Hilton, KMB, MDLN; removes CRWV among others)\n* **JPM estimated >$12B of implied passive buying** (per Bloomberg GOV)\n* Daiwa initiated coverage at **Buy / $160 PT**\n\nWhat else was happening into the 4 p.m. close:\n\n1. **Quadruple witching** — Citigroup pegged it the largest options expiration on record at ~$7.6T notional.\n2. **S&P 500 quarterly rebalance and S&P style indexes annual reconstitution** also effective same close.\n3. **CoreWeave (CRWV) exits** the Nasdaq-100 after 182 days — closed $41.24 on Dec 15 per Stock Analysis, ~63% below its June index entry.\n\nContext: ANT IPO'd Nov 19 at $83, briefly hit $2T fully-diluted on debut, then round-tripped into the low $70s before this December melt-up. The $2T on standard shares-outstanding today is a new line in the sand — passive mandates that track market cap can now carry the position at scale.\n\nFull breakdown: [https://stock-tldr.xyz/releases/ant-2t-mcap-nasdaq100-dec-18-2026](https://stock-tldr.xyz/releases/ant-2t-mcap-nasdaq100-dec-18-2026)"
+      },
+      "publishDate": "2026-12-19T03:05:45.906Z"
+    },
+    {
+      "id": "ccl-q4-fy26-earnings-dec-18-2026",
+      "categories": [
+        "earnings"
+      ],
+      "title": "Carnival Corporation (CCL) Q4 FY26 + full-year FY26 (Fri Dec 18 2026 premarket, quarter ended Nov 30 2026) — Q4 revenue $6.46B (+2.1% Y/Y), GAAP EPS $0.19 / adj EPS $0.24, adj EBITDA $1.33B; full-year revenue record $27.73B, GAAP net income $2.97B / $2.16 EPS and record adj net income $3.13B / $2.28 adj EPS; FY26 net yields +2.4% const-FX in Q4 (record 2.9% ex-Loyalty impact); hikes Q1 2027 dividend 33% from $0.15 to $0.20; FY27 guide adj EBITDA ~$7.43B / adj EPS ~$2.50 (+9.6% Y/Y) / adj net income ~$3.37B; repaid $3.6B of debt in 2026 to $23B (net debt/EBITDA 3.1x from 3.4x); CCL ~+7% intraday",
+      "org": "Carnival Corporation",
+      "date": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "summary": "Carnival Q4 FY26: revenue $6.46B, GAAP EPS $0.19 / adj EPS $0.24, record net yields +2.4% constant-currency. Full year: record revenue $27.73B and record adj net income $3.13B. Dividend hiked 33% from $0.15 to $0.20. FY27 guides to ~$7.43B EBITDA and ~$2.50 adj EPS. CCL +~7% on day.",
+      "tickers": [
+        "CCL"
+      ],
+      "metrics": {
+        "Q4 revenue": "$6.463B (vs $6.330B prior Y)",
+        "Q4 GAAP net income": "$257M",
+        "Q4 GAAP EPS (diluted)": "$0.19",
+        "Q4 adj net income": "$320M",
+        "Q4 adj EPS (diluted)": "$0.24",
+        "Q4 adj EBITDA": "$1.327B",
+        "Q4 net yields (const-FX)": "+2.4% (+2.9% ex-Loyalty)",
+        "FY26 revenue": "$27.726B (record)",
+        "FY26 GAAP net income": "$2.973B",
+        "FY26 GAAP EPS (diluted)": "$2.16",
+        "FY26 adj net income": "$3.127B (record)",
+        "FY26 adj EPS (diluted)": "$2.28",
+        "FY26 adj EBITDA": "$7.168B",
+        "Customer deposits (period end)": "$7.651B (record)",
+        "Q1 2027 dividend": "$0.20/sh (+33% from $0.15)",
+        "FY26 capital returned": "$2.2B ($819M dividends + ~70M shares repurchased)",
+        "Debt reduction FY26": "-$3.6B to $23B",
+        "Net debt / adj EBITDA": "3.1x (from 3.4x)",
+        "FY27 guide — adj EBITDA": "~$7.43B",
+        "FY27 guide — adj EPS": "~$2.50",
+        "FY27 guide — adj net income": "~$3.365B",
+        "FY27 guide — net yields (const-FX)": "+2.8% (+3.2% ex-Loyalty)",
+        "Move (intraday)": "+~7%"
+      },
+      "tags": [
+        "earnings",
+        "q4-fy26",
+        "cruise",
+        "consumer-discretionary",
+        "record-revenue",
+        "record-adjusted-net-income",
+        "net-yields",
+        "customer-deposits",
+        "dividend-hike",
+        "buyback",
+        "debt-paydown",
+        "fy27-guide",
+        "triple-witching-day"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Carnival beats on the top line with record full-year revenue and raises the Q1 2027 dividend 33% — FY27 guide calls for ~$7.43B EBITDA and ~$2.50 adj EPS.",
+        "whatIsIt": "Carnival Corporation reported fiscal Q4 2026 and full-year 2026 results Friday Dec 18 2026 before the open, covering the quarter and year ended Nov 30 2026. Q4 revenue of $6.463B (+2.1% Y/Y from $6.330B) rolled up to record full-year revenue of $27.726B. Q4 GAAP net income was $257M or $0.19 diluted EPS; adjusted net income was $320M or $0.24 adj EPS. Full-year GAAP net income was $2.973B / $2.16 EPS, and record adjusted net income of $3.127B / $2.28 adj EPS beat prior-year adjusted. Q4 adjusted EBITDA was $1.327B and full-year adjusted EBITDA $7.168B.",
+        "howItWorks": "Q4 net yields rose 2.4% in constant currency (a record 2.9% excluding the Loyalty Program impact). Customer deposits closed the year at a record $7.651B, more than $400M above the prior-year record. The company returned $2.2B to shareholders in 2026 — $819M of dividends paid and roughly 70M shares repurchased (~10% of post-pause issued) — and cut debt by $3.6B to $23B, improving net debt/adj EBITDA to 3.1x from 3.4x. The board raised the Q1 2027 quarterly dividend 33% from $0.15 to $0.20, with record date Feb 5 2027 and payment Feb 26 2027. FY27 guidance: full-year net yields +2.8% constant currency (+3.2% ex-Loyalty), adj cruise costs ex-fuel/ALBD +1.8% const-FX, adj EBITDA ~$7.43B (+3.7%), adj EPS ~$2.50 (+9.6%), adj net income ~$3.365B. Q1 2027 net yields are guided down ~0.9% const-FX on calendar comps.",
+        "whyItMatters": "The second straight record year of adjusted net income confirms the post-COVID cruise recovery has fully re-rated the business — adj EBITDA is now ~75% above the 2019 peak and leverage is back inside investment-grade territory. The 33% dividend raise is the first increase since Carnival reinstated the payout in Dec 2025, and the FY27 EPS guide of ~$2.50 clears the current sell-side consensus run-rate. Read-through for RCL and NCLH: Carnival's +2.4% const-FX Q4 yields and sold-out 2027 bookings commentary are the positive read-through on consumer-discretionary cruise spend into 2027, pushing cruise peers up 6-7% on the day.",
+        "forWho": "consumer-discretionary PMs, travel-and-leisure analysts, high-yield credit desks tracking the CCL bond complex",
+        "tryIt": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Carnivalcruiselinesheadquarters.jpg/1280px-Carnivalcruiselinesheadquarters.jpg",
+        "alt": "Carnival Cruise Lines corporate headquarters tower in Doral, Florida",
+        "fit": "cover",
+        "credit": "Wikimedia Commons"
+      },
+      "links": [
+        {
+          "label": "SEC 8-K Exhibit 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+        },
+        {
+          "label": "Carnival IR Release",
+          "url": "https://www.carnivalcorp.com/media-center/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income/"
+        },
+        {
+          "label": "Yahoo / GuruFocus Coverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-ccl-q4-net-income-172031195.html"
+        },
+        {
+          "label": "CCL Quote Page",
+          "url": "https://finance.yahoo.com/quote/CCL/"
+        }
+      ],
+      "reddit": {
+        "title": "Carnival Q4 FY26: $6.46B revenue, record FY26 adj net income $3.13B, dividend +33% to $0.20, FY27 guides to ~$2.50 adj EPS — CCL +~7%",
+        "body": "Carnival Corp (NYSE: CCL) reported fiscal Q4 2026 and full-year FY26 before the open Friday Dec 18, 2026. Record year, dividend hike, and a clean FY27 guide above consensus.\n\n* Q4 revenue **$6.463B** (+2.1% Y/Y)\n* Q4 GAAP EPS **$0.19**; **adj EPS $0.24**; adj EBITDA $1.327B\n* Q4 net yields (const-FX) **+2.4%** (+2.9% ex-Loyalty — a record)\n* **FY26 revenue record $27.726B**\n* FY26 GAAP net income $2.973B / $2.16 diluted EPS\n* **FY26 adj net income record $3.127B** / $2.28 adj EPS; adj EBITDA $7.168B\n* Customer deposits **record $7.651B** at year-end (+$400M vs prior record)\n* **Q1 2027 dividend raised 33% from $0.15 to $0.20** (record 2/5/27, pay 2/26/27)\n* Returned $2.2B to shareholders in 2026 — $819M dividends + ~70M shares repurchased (~10% of post-pause issued)\n* **Debt reduced $3.6B to $23B** — net debt / adj EBITDA 3.1x (from 3.4x)\n\nFY27 guidance:\n\n1. **Full-year net yields +2.8% const-FX** (+3.2% ex-Loyalty); Q1 -0.9% const-FX on calendar comps\n2. Adj cruise costs ex-fuel/ALBD +1.8% const-FX\n3. **Adj EBITDA ~$7.43B** (+3.7%)\n4. **Adj EPS ~$2.50** (+9.6% Y/Y) — above current sell-side run-rate\n5. Adj net income ~$3.365B\n\nStock reaction: CCL +~7% intraday. Read-through for RCL and NCLH — cruise peers +6-7%.\n\nFull breakdown: [https://stock-tldr.xyz/releases/ccl-q4-fy26-earnings-dec-18-2026](https://stock-tldr.xyz/releases/ccl-q4-fy26-earnings-dec-18-2026)"
+      },
+      "publishDate": "2026-12-19T03:05:45.906Z"
+    },
+    {
+      "id": "us-stocks-dec-18-ant-trillion-rally-2026",
+      "categories": [
+        "mover",
+        "sector"
+      ],
+      "title": "US stocks Fri Dec 18 2026 — S&P 500 +1.46% to 7,301.33 (3rd straight day of >1% gains; +3.33% on the week), Nasdaq Comp +1.92% to 24,888.18 (+5.51% on the week), Dow +1.23% (+600.84 pts) to 49,574.63; Russell 2000 +0.72% to 2,687.17 — Philadelphia Semi Index +11.20% on the week (best since April) despite flat Friday; VIX -14.67% to 17.39 (lowest close since Nov 4); 10Y 4.98%; largest-ever quadruple witching (~$7.6T notional) and S&P/Nasdaq rebalances hit at the close; Anthropic (ANT) +12.78% leads, Carnival (CCL) +~7% on earnings, Darden (DRI) +~7%; Micron (MU) -6.22% on guide, Nike (NKE) -6%",
+      "org": "US Equity Markets",
+      "date": "2026-12-18",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+      "summary": "S&P 500 +1.46% to 7,301.33 on its 3rd straight >1% up day (+3.33% on the week), Nasdaq +1.92% to 24,888.18 (+5.51% on week), Dow +1.23% to 49,574.63. VIX -14.67% to 17.39. All 11 sectors up 2nd straight day. Record quadruple witching (~$7.6T notional) and S&P/Nasdaq-100 rebalances hit at the close. ANT +12.78%, CCL +7%, MU -6.22%, NKE -6%.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX"
+      ],
+      "metrics": {
+        "S&P 500": "+1.46% to 7,301.33 (+104.73 pts)",
+        "Nasdaq Composite": "+1.92% to 24,888.18 (+468.00 pts)",
+        "Dow Jones": "+1.23% to 49,574.63 (+600.84 pts)",
+        "Russell 2000": "+0.72% to 2,687.17",
+        "PHLX Semi Index (SOX)": "10,194.41 (+0.14% day, +11.20% wk)",
+        "VIX": "17.39 (-14.67%, lowest since Nov 4)",
+        "10Y yield": "4.98% (-1bp)",
+        "2Y yield": "4.81% (unchanged)",
+        "30Y yield": "5.37% (-1bp)",
+        "Weekly — S&P 500": "+3.33%",
+        "Weekly — Nasdaq Comp": "+5.51%",
+        "Weekly — Dow": "+1.19%",
+        "ANT": "+12.78% to $155.07 ($2.07T mcap)",
+        "CCL": "+~7% (earnings)",
+        "DRI": "+~7% (earnings)",
+        "MU": "-6.22% to $806.37 (guide)",
+        "NKE": "-6% (earnings)",
+        "Q3 US current account deficit": "$361.4B (-$101.5B wider; 4.4% of GDP)",
+        "UMich final Dec sentiment": "56.4 (vs 55.7 est)"
+      },
+      "tags": [
+        "us-stocks",
+        "quadruple-witching",
+        "triple-witching",
+        "sp500-rebalance",
+        "nasdaq100-rebalance",
+        "anthropic",
+        "ant",
+        "sox",
+        "vix",
+        "options-expiration",
+        "largest-expiration",
+        "carnival-earnings",
+        "darden-earnings",
+        "micron-guide",
+        "nike-earnings",
+        "umich-sentiment",
+        "current-account",
+        "dec-18-2026"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Wall Street closes a 5.5% Nasdaq week with its third straight >1% gain into the largest options expiration on record — ANT +12.78% crosses $2T on Nasdaq-100 inclusion.",
+        "whatIsIt": "Friday Dec 18 2026 capped a strong week for US equities with a broad, index-rebalance-charged rally. The S&P 500 rose 1.46% to 7,301.33 (its third straight gain of ≥1% and highest close since Dec 3). The Nasdaq Composite +1.92% to 24,888.18 and the Dow +1.23% (+600.84 pts) to 49,574.63. The Russell 2000 added 0.72% to 2,687.17. On the week the S&P gained 3.33%, Nasdaq +5.51%, SOX +11.20% (its best week since April). VIX -14.67% to 17.39, its lowest close since Nov 4.",
+        "howItWorks": "All 11 S&P sectors rose a second straight day — energy +2.4% and consumer discretionary +2.1% led — with ~400 of 500 S&P names up. Semis were a late-day round trip: SOX early -3% on Micron (MU) -6.22% to $806.37 after its FY27 guide, but closed +0.14% on the day (+11.20% on the week). Single-name tape was dominated by index-rebalance mechanics as the S&P 500 quarterly rebalance, S&P style indexes annual reconstitution, Nasdaq-100 reshuffle (ANT in, CRWV out), and the largest-ever quadruple witching all hit the 4 p.m. close — Citigroup pegged notional at ~$7.6T. Winners: Anthropic (ANT) +12.78% to $155.07 (first close above $2T market cap), AppLovin (APP) +~9% (top S&P performer), Carnival (CCL) +~7% and Darden (DRI) +~7% on earnings, Cisco (CSCO) +~4% to an all-time high, cruise peers +6-7%. Losers: MU -6.22% (worst S&P performer), Nike (NKE) -6% on weak China, SanDisk (SNDK) -4.38%, Western Digital (WDC) -3.93%. The 10Y yield eased 1bp to 4.98%; 2Y 4.81% unchanged. UMich final Dec consumer sentiment came in at 56.4 vs 55.7 est; Q3 US current account deficit widened by $101.5B to $361.4B (4.4% of GDP).",
+        "whyItMatters": "The week sends the S&P back within ~7% of its Oct 6 record of 7,818.93 and effectively reverses the Dec 10-15 hot-CPI / Nscale AI-capex rout that had erased the Dow's YTD gains. SOX up 11.2% on the week is the clearest signal that the AI/chip complex absorbed the Dec 9 Fed hike and Dec 15 hot PPI without breaking the trend. The record quadruple witching and dual S&P/Nasdaq-100 rebalance inject passive flow that sets the Monday Dec 21 open: ANT formally enters the Nasdaq-100 via Fast Entry and CoreWeave (CRWV) exits after just six months.",
+        "forWho": "US equity traders, index-arb desks, options-flow desks, AI-trade allocators",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://ceoeconomy.com/img/nyse-market-close-2026-12-18.jpg",
+        "alt": "US stock indexes close sharply higher at the NYSE on Friday December 18 2026",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "TheStreet Dec 18 Close",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        },
+        {
+          "label": "CEO Economy Dec 18 Recap",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        {
+          "label": "Alain Guillot Dec 18 Recap",
+          "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-18-2026/"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        }
+      ],
+      "reddit": {
+        "title": "S&P 500 +1.46% to 7,301.33, Nasdaq +1.92%, Dow +601 pts — Wall Street's 3rd straight >1% up day on the largest-ever quadruple witching (~$7.6T notional)",
+        "body": "Wall Street closed Friday Dec 18, 2026 on a broad, index-rebalance-charged rally. Semis round-tripped a 3% early drop; options and index flow dominated the 4 p.m. close.\n\n* S&P 500 **+1.46% to 7,301.33** — 3rd straight day >1%, highest close since Dec 3; +3.33% on the week\n* Nasdaq Comp **+1.92% to 24,888.18**, +5.51% on the week\n* Dow **+1.23% (+600.84 pts) to 49,574.63**\n* Russell 2000 +0.72% to 2,687.17\n* **Philadelphia Semi Index +11.20% on the week** (best since April), Fri flat\n* **VIX -14.67% to 17.39** — lowest close since Nov 4\n* 10Y 4.98% (-1bp); all 11 S&P sectors up 2nd straight day\n\nThe tape at the 4 p.m. close was dominated by four index/options events hitting at once:\n\n1. **Quadruple witching** — Citigroup calls it the largest options expiration on record at ~$7.6T notional.\n2. **S&P 500 quarterly rebalance** and S&P style indexes annual reconstitution.\n3. **Nasdaq-100 annual reshuffle** — Anthropic (ANT) in via Fast Entry, CoreWeave (CRWV) out, effective pre-open Mon Dec 21.\n4. **Earnings** — Carnival (CCL) record year + 33% dividend hike, Darden (DRI) Q2 FY27 beat, Nike (NKE) weak China Q2 FY27 guide.\n\nBiggest single-name moves:\n\n* **ANT +12.78% to $155.07** — first close with mcap above $2T\n* **CCL +~7%** on earnings (cruise peers +6-7%)\n* **DRI +~7%** on earnings; CSCO +~4% to an all-time high\n* **MU -6.22% to $806.37** on FY27 guide — worst S&P 500 performer\n* **NKE -6%** on weak China\n\nData: UMich final Dec sentiment 56.4 (vs 55.7 est); Q3 US current account deficit widened by $101.5B to $361.4B (4.4% of GDP).\n\nNext catalysts: Monday's rebalance open (ANT fast-entry buying), Dec 23 GDP revision and PCE.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-18-ant-trillion-rally-2026](https://stock-tldr.xyz/releases/us-stocks-dec-18-ant-trillion-rally-2026)"
+      },
+      "publishDate": "2026-12-19T03:05:45.906Z"
+    },
     {
       "id": "boj-dec-2026-hike-150-dec-18",
       "categories": [

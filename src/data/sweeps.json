@@ -18228,6 +18228,49 @@
         "rates",
         "fx"
       ]
+    },
+    {
+      "id": "sweep-20261219t030545z",
+      "timestamp": "2026-12-19T03:05:45.906Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 19 2026 02:54 UTC sweep — three new items from Fri Dec 18 2026: Anthropic (ANT) +12.78% to $155.07 crossing $2T market cap for the first time as final rebalance day ahead of Mon Dec 21 Nasdaq-100 fast-entry inclusion; Carnival (CCL) Q4 FY26 earnings with record full-year revenue $27.73B, 33% dividend hike to $0.20, FY27 guide ~$2.50 adj EPS; and the US Dec 18 Friday close recap (S&P +1.46% to 7,301.33, Nasdaq +1.92%, record ~$7.6T quadruple witching).",
+      "counts": {
+        "added": 3,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "ant-2t-mcap-nasdaq100-dec-18-2026",
+          "title": "Anthropic (ANT) +12.78% to $155.07 close on Fri Dec 18 2026 — market cap tops $2.0T for the first time as final rebalance day lines up with Nasdaq-100 fast-entry inclusion effective Mon Dec 21 2026 pre-open (replaces CoreWeave) and Daiwa initiates coverage at Buy / $160 PT",
+          "category": "mover",
+          "note": "First close above $2T market cap for ANT on standard shares-outstanding — final rebalance day before Nasdaq-100 fast-entry inclusion effective Mon Dec 21 pre-open, plus Daiwa initiation at Buy / $160."
+        },
+        {
+          "id": "ccl-q4-fy26-earnings-dec-18-2026",
+          "title": "Carnival Corporation (CCL) Q4 FY26 + full-year FY26 (Fri Dec 18 2026 premarket, quarter ended Nov 30 2026) — Q4 revenue $6.46B (+2.1% Y/Y), GAAP EPS $0.19 / adj EPS $0.24, adj EBITDA $1.33B; full-year revenue record $27.73B, GAAP net income $2.97B / $2.16 EPS and record adj net income $3.13B / $2.28 adj EPS; FY26 net yields +2.4% const-FX in Q4 (record 2.9% ex-Loyalty impact); hikes Q1 2027 dividend 33% from $0.15 to $0.20; FY27 guide adj EBITDA ~$7.43B / adj EPS ~$2.50 (+9.6% Y/Y) / adj net income ~$3.37B; repaid $3.6B of debt in 2026 to $23B (net debt/EBITDA 3.1x from 3.4x); CCL ~+7% intraday",
+          "category": "earnings",
+          "note": "Record-year print for Carnival with 33% dividend hike to $0.20 and FY27 adj EPS guide ~$2.50 — cruise-peer read-through sent RCL and NCLH +6-7%."
+        },
+        {
+          "id": "us-stocks-dec-18-ant-trillion-rally-2026",
+          "title": "US stocks Fri Dec 18 2026 — S&P 500 +1.46% to 7,301.33 (3rd straight day of >1% gains; +3.33% on the week), Nasdaq Comp +1.92% to 24,888.18 (+5.51% on the week), Dow +1.23% (+600.84 pts) to 49,574.63; Russell 2000 +0.72% to 2,687.17 — Philadelphia Semi Index +11.20% on the week (best since April) despite flat Friday; VIX -14.67% to 17.39 (lowest close since Nov 4); 10Y 4.98%; largest-ever quadruple witching (~$7.6T notional) and S&P/Nasdaq rebalances hit at the close; Anthropic (ANT) +12.78% leads, Carnival (CCL) +~7% on earnings, Darden (DRI) +~7%; Micron (MU) -6.22% on guide, Nike (NKE) -6%",
+          "category": "mover",
+          "note": "Weekly market close recap — S&P +3.33% / Nasdaq +5.51% / SOX +11.2% on the week capped by the largest-ever quadruple witching (~$7.6T) and dual S&P/Nasdaq-100 rebalances at the 4 p.m. close."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "earnings",
+        "mover",
+        "sector",
+        "macro",
+        "crypto",
+        "commodity",
+        "fx",
+        "rates"
+      ]
     }
   ]
 }
