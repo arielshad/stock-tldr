@@ -18296,6 +18296,30 @@
         "crypto",
         "mover"
       ]
+    },
+    {
+      "id": "sweep-20261220t024146z",
+      "timestamp": "2026-12-20T02:41:46.266Z",
+      "source": "github-actions-sweep",
+      "summary": "Sunday Dec 20 2026 02:38 UTC sweep — ~10h after the Dec 19 16:19Z sweep. Markets closed for weekend; scanned Reuters/Bloomberg markets fronts, crypto rebound coverage (bit2me, bitcoininspector, Farside/The Block), and earnings/M&A/Fed/geopolitical wires. Fri Dec 18 close (ANT $2T, BOJ 150bp, CCL/DRI/NKE/MU earnings, quadruple witching) and Sat Dec 19 crypto weekend short-squeeze already in feed. No new ≥72h-fresh qualifying events — empty sweep is success.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "macro",
+        "mover",
+        "earnings",
+        "mna",
+        "crypto",
+        "rates",
+        "commodity"
+      ]
     }
   ]
 }
