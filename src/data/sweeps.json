@@ -18320,6 +18320,37 @@
         "rates",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20261220t163646z",
+      "timestamp": "2026-12-20T16:36:46.432Z",
+      "source": "github-actions-sweep",
+      "summary": "One addition for the Dec 18–20 window: Progressive's definitive agreement to buy Fetch Pet Insurance from Warburg Pincus for ~$1.2B cash on Dec 18. Two other candidates (ECB's Dec 17 25bp hike to 2.75% and Accenture's Q1 FY27 earnings print on Dec 17) were dropped — both are outside the 72h date cap enforced by finalize-sweep.ts.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "pgr-fetch-pet-insurance-1-2b-dec-18-2026",
+          "title": "Progressive (PGR) to acquire Fetch Pet Insurance from Warburg Pincus for ~$1.2B cash on Fri Dec 18 2026 — definitive agreement adds MGA covering 600K+ pets; Evercore advises PGR; subject to regulatory approvals; PGR closes $226.08 (+0.12%)",
+          "category": "mna",
+          "note": "Billion-dollar cash M&A from a top-15 US insurer into a fast-growing adjacent line; announced Dec 18, verified from Progressive's own 8-K exhibit."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "rates",
+        "mna",
+        "earnings",
+        "mover",
+        "crypto",
+        "commodity",
+        "fx"
+      ]
     }
   ]
 }
