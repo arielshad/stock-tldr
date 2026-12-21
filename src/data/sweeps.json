@@ -18381,6 +18381,40 @@
         "commodity",
         "fx"
       ]
+    },
+    {
+      "id": "sweep-20261221t203615z",
+      "timestamp": "2026-12-21T20:36:15.816Z",
+      "source": "github-actions-sweep",
+      "summary": "Two Monday Dec 21 2026 adds: (1) Vistra's 20-year PPA with Amazon for ~1,872 MW of Beaver Valley plus a 960 MW X-energy SMR JDA at the same PA site (VST +6.62% to $149.12); (2) Capital One's $993M all-cash acquisition of Cars.com at $17/share, a 32.5% premium (CARS +31.96% to $16.93).",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "vst-amzn-beaver-valley-20y-ppa-dec-21-2026",
+          "title": "Vistra (VST) +6.62% to $149.12 on Mon Dec 21 2026 — 20-year Amazon PPA for Beaver Valley (~1,872 MW) + 960 MW X-energy SMR JDA at the PA site",
+          "category": "mover",
+          "note": "Fresh Dec 21 2026 — 20-year Amazon PPA for ~1,872 MW existing Beaver Valley nuclear capacity plus 960 MW SMR JDA with X-energy; VST +6.62% intraday close."
+        },
+        {
+          "id": "cof-cars-993m-acquisition-dec-21-2026",
+          "title": "Capital One (COF) to acquire Cars.com (CARS) for $17/share cash — ~$993M equity value, 32.5% premium — announced Mon Dec 21 2026",
+          "category": "mna",
+          "note": "Fresh Dec 21 2026 — Capital One all-cash tender for Cars.com at $17/share (~$993M, 32.5% premium); CARS +31.96% intraday close."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mover",
+        "mna",
+        "sector",
+        "earnings",
+        "macro"
+      ]
     }
   ]
 }

@@ -1,8 +1,155 @@
 {
-  "generatedAt": "2026-12-21T02:59:44.196Z",
+  "generatedAt": "2026-12-21T20:36:15.816Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "vst-amzn-beaver-valley-20y-ppa-dec-21-2026",
+      "categories": [
+        "mover"
+      ],
+      "title": "Vistra (VST) +6.62% to $149.12 on Mon Dec 21 2026 — 20-year Amazon PPA for Beaver Valley (~1,872 MW) + 960 MW X-energy SMR JDA at the PA site",
+      "org": "Vistra",
+      "tickers": [
+        "VST",
+        "AMZN",
+        "XE"
+      ],
+      "date": "2026-12-21",
+      "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "summary": "Vistra signs 20-year PPA with Amazon for Beaver Valley's ~1,872 MW existing capacity and launches a JDA with X-energy and Amazon for a potential 960 MW Xe-100 SMR plant at the same Shippingport, PA site. VST +6.62% to $149.12.",
+      "tags": [
+        "power",
+        "nuclear",
+        "ppa",
+        "ai-capex",
+        "data-centers",
+        "smr",
+        "x-energy",
+        "amazon",
+        "pjm",
+        "beaver-valley",
+        "pennsylvania",
+        "20-year"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Move": "+6.62% to $149.12",
+        "Existing PPA": "20-year, ~1,872 MW (Beaver Valley)",
+        "New SMR JDA": "960 MW Xe-100 (12 units)",
+        "Site": "Shippingport, PA (PJM)"
+      },
+      "explainer": {
+        "tagline": "Amazon ties up Beaver Valley's full output for 20 years and co-funds a 960 MW SMR build at the same site.",
+        "whatIsIt": "Vistra announced two linked agreements with Amazon and X-energy on Monday Dec 21 2026. First, Amazon signed a 20-year power purchase agreement for the existing capacity of Vistra's Beaver Valley nuclear plant in Shippingport, Pennsylvania — nearly 1,900 MW. Second, Vistra, Amazon and X-energy signed a Joint Development Agreement and funding agreement to pursue a 960 MW (12-unit) Xe-100 small modular reactor project at the same Beaver Valley site, feeding the PJM grid.",
+        "howItWorks": "The 20-year Beaver Valley PPA covers the plant's existing output plus a 140 MW uprate Vistra announced in January 2026. For the SMR project, Vistra and X-energy run development under the JDA, Amazon funds that development via a separate funding agreement, and Amazon would sign a long-term purchase agreement only if the feasibility determination comes out positive. The release says the SMR build still requires final investment decisions from Vistra and Amazon plus an NRC construction permit, and would create up to 1,000 construction jobs and 100+ permanent positions.",
+        "whyItMatters": "This takes Amazon's PJM nuclear commitment from exploratory to contracted on an existing 1.9 GW base and stacks a potential 960 MW new-build on top — all at one site. It follows Vistra's September 2025 Comanche Peak PPA with Amazon (1,200 MW, Texas) and Constellation's 890 MW 20-year Google PPA in October 2026, and extends the pattern of hyperscalers locking up zero-carbon baseload in multi-decade contracts. VST closed +6.62% to $149.12; X-energy (XE) traded up double digits intraday. Puts fresh pressure on the PJM capacity market and on other merchant nuclear operators with uncontracted capacity.",
+        "forWho": "power utility investors, AI-infrastructure allocators, PJM watchers",
+        "tryIt": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=8-K&dateb=&owner=include&count=40"
+      },
+      "image": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9c542b36f88b74b7b0c44bacb34dd75f/vistracorp/db/3589/33216/social_image_resized.jpg",
+        "alt": "Vistra, Amazon and X-energy partnership announcement for Beaver Valley nuclear and SMR project",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Vistra Press Release",
+          "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+        },
+        {
+          "label": "SEC 8-K (VST)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "label": "VST Quote",
+          "url": "https://finance.yahoo.com/quote/VST"
+        },
+        {
+          "label": "XE Quote",
+          "url": "https://finance.yahoo.com/quote/XE"
+        }
+      ],
+      "reddit": {
+        "title": "Vistra (VST) +6.6% — Amazon signs 20-year PPA for nearly all of Beaver Valley nuclear (~1,872 MW) and co-funds a 960 MW X-energy SMR project at the same PA site",
+        "body": "Vistra, Amazon and X-energy announced two linked deals Monday Dec 21 — one of the largest commercial nuclear tie-ups this cycle.\n\n* 20-year PPA with Amazon for Beaver Valley's existing capacity — nearly 1,900 MW in Shippingport, PA (PJM grid)\n* Plus a 140 MW uprate Vistra announced back in January 2026\n* Joint Development Agreement with X-energy for a potential 12-unit Xe-100 SMR plant, 960 MW, at the same site\n* Amazon funds SMR development via a separate agreement; would sign a long-term PPA if feasibility is positive\n* SMR still needs NRC construction permit and final investment decisions from Vistra + Amazon\n* VST closed +6.62% at $149.12; X-energy traded up double digits intraday\n\nWhy it matters:\n\n1. **Hyperscaler nuclear contracting keeps stacking** — follows Vistra's 1,200 MW Comanche Peak PPA with Amazon (Sept 2025) and Constellation's 890 MW / 20-year Google PPA (Oct 2026).\n2. **One site, two decks** — the Beaver Valley agreement is contracted output today; the SMR deck is optionality on \\~960 MW of new capacity by the 2030s.\n3. **PJM capacity market squeeze** — more existing nuclear capacity is now tied to multi-decade hyperscaler contracts.\n\nFull breakdown: [https://stock-tldr.xyz/releases/vst-amzn-beaver-valley-20y-ppa-dec-21-2026](https://stock-tldr.xyz/releases/vst-amzn-beaver-valley-20y-ppa-dec-21-2026)"
+      },
+      "publishDate": "2026-12-21T20:36:15.816Z"
+    },
+    {
+      "id": "cof-cars-993m-acquisition-dec-21-2026",
+      "categories": [
+        "mna",
+        "mover"
+      ],
+      "title": "Capital One (COF) to acquire Cars.com (CARS) for $17/share cash — ~$993M equity value, 32.5% premium — announced Mon Dec 21 2026",
+      "org": "Capital One",
+      "tickers": [
+        "CARS",
+        "COF"
+      ],
+      "date": "2026-12-21",
+      "url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/",
+      "summary": "Capital One agrees to acquire Cars.com in an all-cash tender offer at $17/share, ~$993M equity value — 32.5% premium over Fri Dec 18 close of $12.83. CARS +31.96% to $16.93 Monday. Expected to close Q1 2027.",
+      "tags": [
+        "mna",
+        "tender-offer",
+        "all-cash",
+        "auto-retail",
+        "fintech",
+        "capital-one-auto",
+        "993m",
+        "q1-2027-close"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Deal": "~$993M all-cash equity value",
+        "Price": "$17.00/share cash",
+        "Premium": "~32.5% over Fri Dec 18 close ($12.83)",
+        "CARS Move": "+31.96% to $16.93",
+        "Close Expected": "Q1 2027"
+      },
+      "explainer": {
+        "tagline": "Capital One pays a 32.5% premium to pull Cars.com's marketplace and dealer-tech stack inside Capital One Auto.",
+        "whatIsIt": "Capital One announced Monday Dec 21 2026 that it will acquire Cars.com (NYSE: CARS) in an all-cash transaction at $17.00 per share, implying ~$993M in equity value. The underlying merger agreement was signed Saturday Dec 20. Capital One will launch a tender offer at $17 for all outstanding Cars.com shares, followed by a second-step merger for any untendered shares.",
+        "howItWorks": "Cars.com's board unanimously approved the deal and recommended shareholders tender. Closing conditions: Hart-Scott-Rodino waiting period expiration, Competition Act (Canada) clearance, and tender of a majority of outstanding shares. Close is expected in Q1 2027. Post-close, Cars.com will keep operating its consumer marketplace and dealer technology suite alongside Capital One Auto, with CEO Tobi Hartmann reporting to Sanjiv Yajnik (who leads Capital One Auto). Morgan Stanley and Wachtell advised Capital One; Evercore and Latham advised Cars.com.",
+        "whyItMatters": "Capital One is deepening its push into end-to-end auto retail after the $35B Discover close and the earlier Capital One Auto / GM dealer-tools collaboration — adding Cars.com's dealer software (Accu-Trade, DealerClub, CreditIQ assets) and consumer marketplace traffic on top of its existing auto-lending book. CARS closed +31.96% to $16.93 (just below the $17 offer). At a $993M price, it's a small bolt-on for COF but one of the largest independent auto-marketplace takeouts since the private-equity CDK transactions. Watch for the HSR clock and whether any superior proposal emerges before the tender closes.",
+        "forWho": "M&A desks, fintech allocators, auto-retail watchers",
+        "tryIt": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/en/d/db/Carsdotcomlogo.png",
+        "alt": "Cars.com corporate logo",
+        "fit": "contain"
+      },
+      "links": [
+        {
+          "label": "Capital One Press Release",
+          "url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/"
+        },
+        {
+          "label": "SEC 8-K (COF)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636d8k.htm"
+        },
+        {
+          "label": "Joint Press Release (Exhibit 99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+        },
+        {
+          "label": "CARS Quote",
+          "url": "https://finance.yahoo.com/quote/CARS"
+        },
+        {
+          "label": "COF Quote",
+          "url": "https://finance.yahoo.com/quote/COF"
+        }
+      ],
+      "reddit": {
+        "title": "Capital One (COF) to acquire Cars.com (CARS) for $17/share cash — \\~$993M deal, 32.5% premium, close expected Q1 2027",
+        "body": "Capital One announced Monday Dec 21 that it will acquire Cars.com in an all-cash tender offer. The merger agreement was signed Saturday Dec 20.\n\n* $17.00/share all cash\n* \\~$993M total equity value\n* 32.5% premium over Fri Dec 18 close of $12.83\n* CARS closed +31.96% at $16.93 — just below the offer price\n* Tender offer plus second-step merger structure\n* Cars.com board unanimously approved; recommends shareholders tender\n* Close expected Q1 2027, pending HSR and Canada Competition Act clearance\n\nWhy it matters:\n\n1. **Capital One keeps building out auto retail** — on top of the Discover close and the Capital One Auto / GM dealer-tools collaboration, this adds Cars.com's consumer marketplace plus its dealer software stack (Accu-Trade, DealerClub, CreditIQ).\n2. **Tobi Hartmann stays on** — Cars.com CEO will lead the business post-close, reporting to Sanjiv Yajnik at Capital One Auto.\n3. **One of the biggest independent auto-marketplace takeouts** this cycle — Morgan Stanley / Wachtell for COF, Evercore / Latham for CARS.\n\nFull breakdown: [https://stock-tldr.xyz/releases/cof-cars-993m-acquisition-dec-21-2026](https://stock-tldr.xyz/releases/cof-cars-993m-acquisition-dec-21-2026)"
+      },
+      "publishDate": "2026-12-21T20:36:15.816Z"
+    },
     {
       "id": "senate-chip-export-bills-dec-20-2026",
       "categories": [
