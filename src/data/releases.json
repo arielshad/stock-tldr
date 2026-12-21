@@ -1,8 +1,79 @@
 {
-  "generatedAt": "2026-12-20T16:36:46.432Z",
+  "generatedAt": "2026-12-21T02:59:44.196Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "senate-chip-export-bills-dec-20-2026",
+      "categories": [
+        "regulatory"
+      ],
+      "title": "U.S. Senate passes three AI chip export control bills by unanimous consent after FY2027 NDAA fails; House vote expected this week",
+      "org": "U.S. Senate",
+      "date": "2026-12-20",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "summary": "Senate passes AI Overwatch Act (Warren/Banks), Chip Security Act (Cotton) and MATCH Act (Ricketts/Kim) by unanimous consent after the FY2027 defense bill failed for the first time in 60+ years. Package aimed at Nvidia; House expected to vote this week.",
+      "tickers": [
+        "NVDA"
+      ],
+      "tags": [
+        "chip-export-controls",
+        "ai-overwatch-act",
+        "chip-security-act",
+        "match-act",
+        "ndaa",
+        "us-senate",
+        "nvda",
+        "china",
+        "semis",
+        "regulation",
+        "megaspeed",
+        "jensen-huang"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Bills passed": "3 (AI Overwatch, Chip Security, MATCH)",
+        "Vote mechanism": "Unanimous consent",
+        "Next step": "House vote expected this week"
+      },
+      "explainer": {
+        "tagline": "Senate passes 3 chip export control bills by unanimous consent after FY2027 NDAA fails; House vote expected this week.",
+        "whatIsIt": "On Sunday, Dec 20, the U.S. Senate passed three bills tightening export controls on advanced AI chips and chipmaking equipment. The bills moved separately after the annual FY2027 National Defense Authorization Act they were meant to ride on failed for the first time in more than six decades. Schumer tied the legislation directly to Nvidia CEO Jensen Huang and the Megaspeed chip-diversion controversy.",
+        "howItWorks": "The AI Overwatch Act (Warren D-MA / Banks R-IN) would bar exports of the most powerful AI chips to China, Iran, Cuba and North Korea and give Congress greater oversight of Commerce Department export decisions. The Chip Security Act (Cotton R-AR) would require location verification of advanced AI chips and reporting of suspected diversion. The MATCH Act (Ricketts R-NE / Kim D-NJ) would block chipmaking equipment sales to companies in adversary countries and pressure allies to match. All three cleared the chamber by unanimous consent in an overnight session.",
+        "whyItMatters": "The bills follow the Commerce Department blacklisting of Megaspeed, a customer under investigation for chip diversion, and congressional hearings at which Jensen Huang and Commerce Secretary Howard Lutnick were questioned. If the House passes them this week, Nvidia and other advanced-chip exporters would face new verification, reporting and ally-coordination requirements on their highest-end AI products. The House vote outcome is uncertain with Christmas recess looming.",
+        "forWho": "semis and AI investors tracking U.S.-China chip policy",
+        "tryIt": "https://finance.yahoo.com/quote/NVDA"
+      },
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+        "alt": "Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick at a China-related hearing",
+        "fit": "cover",
+        "credit": "Reuters via Al Jazeera"
+      },
+      "links": [
+        {
+          "label": "CNBC Coverage",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "label": "Reuters via Yahoo",
+          "url": "https://uk.finance.yahoo.com/news/us-senate-passes-chip-export-162807162.html"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        },
+        {
+          "label": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+        }
+      ],
+      "reddit": {
+        "title": "Senate passes three chip export control bills by unanimous consent — AI Overwatch, Chip Security, MATCH Acts now head to House",
+        "body": "The Senate passed a package of three AI chip export control bills overnight into Sunday, Dec 20, moving them separately after the FY2027 NDAA failed for the first time in over six decades.\n\n* AI Overwatch Act (Warren/Banks) — bars exports of the most powerful AI chips to China, Iran, Cuba, North Korea; gives Congress more oversight of Commerce export decisions\n* Chip Security Act (Cotton) — requires location verification of advanced AI chips and reporting of suspected diversion\n* MATCH Act (Ricketts/Kim) — blocks chipmaking equipment sales to companies in adversary countries and pressures US allies to match\n* All three cleared the chamber by unanimous consent in an overnight session\n* Schumer explicitly tied the legislation to Nvidia CEO Jensen Huang\n\nTwo drivers brought this to the floor:\n\n1. **NDAA failure forced standalone passage** — the annual defense bill the chip measures were supposed to ride on failed for the first time in 60+ years, so Senate leaders moved the chip bills on their own.\n2. **Megaspeed / Jensen Huang controversy** — Commerce recently blacklisted Megaspeed over suspected chip diversion to China. Huang and Commerce Secretary Howard Lutnick were grilled at hearings on Dec 17.\n\nNext catalysts: House vote expected this week before Christmas recess; outcome uncertain.\n\nFull breakdown: [https://stock-tldr.xyz/releases/senate-chip-export-bills-dec-20-2026](https://stock-tldr.xyz/releases/senate-chip-export-bills-dec-20-2026)"
+      },
+      "publishDate": "2026-12-21T02:59:44.196Z"
+    },
     {
       "id": "pgr-fetch-pet-insurance-1-2b-dec-18-2026",
       "categories": [

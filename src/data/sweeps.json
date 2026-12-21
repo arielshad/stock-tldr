@@ -18351,6 +18351,36 @@
         "commodity",
         "fx"
       ]
+    },
+    {
+      "id": "sweep-20261221t025944z",
+      "timestamp": "2026-12-21T02:59:44.196Z",
+      "source": "github-actions-sweep",
+      "summary": "Added one regulatory item: U.S. Senate passed a package of three AI chip export control bills (AI Overwatch, Chip Security, MATCH Acts) by unanimous consent on Sun Dec 20 after the FY2027 NDAA failed; House vote expected this week. Scanned equities/earnings, macro, M&A, crypto and FX — weekend quiet otherwise; existing Dec 18–19 items already cover BTC weekend squeeze and chip-stock rally.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "senate-chip-export-bills-dec-20-2026",
+          "title": "U.S. Senate passes three AI chip export control bills by unanimous consent after FY2027 NDAA fails; House vote expected this week",
+          "category": "regulatory",
+          "note": "Senate unanimous-consent passage of three chip export control bills after NDAA failure is a primary-source-confirmed, wall-of-coverage weekend story with direct implications for NVDA and advanced AI chip exports."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "earnings",
+        "macro",
+        "mna",
+        "crypto",
+        "commodity",
+        "fx"
+      ]
     }
   ]
 }
