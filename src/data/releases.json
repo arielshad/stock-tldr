@@ -1,8 +1,178 @@
 {
-  "generatedAt": "2026-12-22T04:46:25.616Z",
+  "generatedAt": "2026-12-22T18:33:04.333Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "house-s6088-chip-rout-dec-22-2026",
+      "categories": [
+        "regulatory",
+        "mover"
+      ],
+      "tickers": [
+        "NVDA",
+        "MRVL",
+        "AMD",
+        "AVGO",
+        "INTC",
+        "MU"
+      ],
+      "title": "House passes S.6088 Export Controls Modernization Act 331-0 Mon Dec 21 2026; chip stocks tumble Tue Dec 22 as bill heads to Trump — Marvell -9.4% to $158.48, Nvidia -4.9% to $134.58, AMD -6.8%, Intel -5.5%, Broadcom -3.8% at midday",
+      "org": "U.S. Congress",
+      "date": "2026-12-22",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "summary": "House clears Senate-passed S.6088 331-0 under suspension of the rules late Monday; Tuesday opens with semis down ~5%, Marvell -9%, Nvidia -5% as bill goes to Trump.",
+      "tags": [
+        "regulatory",
+        "export-controls",
+        "china",
+        "ai-chips",
+        "semis",
+        "s6088",
+        "house-vote",
+        "chip-security-act",
+        "ai-overwatch-act",
+        "match-act",
+        "nvidia",
+        "marvell",
+        "blackwell",
+        "sox",
+        "smh"
+      ],
+      "importance": "major",
+      "metrics": {
+        "House vote": "331-0 (suspension of rules, 2/3 required)",
+        "MRVL": "-9.4% to $158.48 (midday)",
+        "NVDA": "-4.9% to $134.58 (midday)",
+        "AMD": "-6.8% intraday",
+        "INTC": "-5.5% intraday",
+        "AVGO": "-3.8% intraday",
+        "MU": "-4.6% intraday",
+        "S&P 500": "-0.76% to 7,294 (midday)",
+        "Nasdaq Comp": "-1.54% to 24,633 (midday)",
+        "NVDA China/HK rev (Q ending Oct)": "$11.05B (9.5% of total)"
+      },
+      "explainer": {
+        "tagline": "House sends Senate-passed chip export package to Trump 331-0; semis take the hit Tuesday.",
+        "whatIsIt": "The U.S. House on Monday afternoon Dec 21 2026 passed S.6088, the Export Controls Modernization Act, by a 331-0 unanimous vote under suspension of the rules. The bill — bundling the AI Overwatch Act, Chip Security Act, and MATCH Act — now goes to President Trump, who is expected to sign it. The Senate had cleared the measure by unanimous consent early Sunday Dec 20 2026 after chip provisions were stripped from the failed FY2027 NDAA.",
+        "howItWorks": "Chip Security Act requires advanced chips sold abroad to carry location-verification safeguards to detect illegal diversion. AI Overwatch Act gives Congress a role over Commerce licensing decisions for advanced data-center processors to China and codifies the administration's existing licensing rules. MATCH Act aligns allied export controls on semiconductor manufacturing equipment with U.S. controls — potentially pulling ASML and Tokyo Electron into the same perimeter. The bill was developed by the House Select Committee on China (Rep. John Moolenaar) and the House Foreign Affairs Committee (Rep. Brian Mast); 101 members did not vote.",
+        "whyItMatters": "Tuesday open priced in the perimeter: Marvell -9.39% to $158.48, Nvidia -4.85% to $134.58, AMD -6.8%, Intel -5.5%, Micron -4.6%, Broadcom -3.8%, Texas Instruments -3.7%, Analog Devices -3.6% at 10–11:30am ET; S&P 500 -0.76% to 7,294 and Nasdaq Composite -1.54% to 24,633 at midday. Nvidia disclosed $11.05B of Oct-quarter revenue from China/Hong Kong (9.5% of total), the key exposure line. China's foreign ministry had already said the U.S. was 'abusing export controls' after Sunday's Senate vote; retaliation risk is live.",
+        "forWho": "semis desks, AI capex trade, U.S.–China policy watchers",
+        "tryIt": "https://finance.yahoo.com/quote/NVDA"
+      },
+      "image": {
+        "url": "https://chinaselectcommittee.house.gov/profiles/evo/assets/images/Seal_of_the_United_States_House_of_Representatives.png",
+        "alt": "Seal of the United States House of Representatives",
+        "fit": "contain",
+        "credit": "U.S. House Select Committee on China"
+      },
+      "links": [
+        {
+          "label": "House Press Release",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+        },
+        {
+          "label": "Yahoo Finance Story",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        },
+        {
+          "label": "Fool Midday Recap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+        },
+        {
+          "label": "Yahoo Finance Premarket",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-premarket-congress-passes-141029339.html"
+        },
+        {
+          "label": "NVDA Chart",
+          "url": "https://finance.yahoo.com/quote/NVDA"
+        }
+      ],
+      "reddit": {
+        "title": "Chip rout Tue Dec 22: MRVL -9.4%, NVDA -4.9%, AMD -6.8%, INTC -5.5% after House passes S.6088 Export Controls Modernization Act 331-0 — bill heads to Trump",
+        "body": "Monday night Dec 21 the House cleared the Senate-passed chip export bill unanimously under suspension of the rules. Tuesday open priced in the perimeter.\n\n* House vote: 331-0 (suspension, 2/3 required); 101 members didn't vote\n* Midday prices (10–11:30am ET): MRVL $158.48 -9.39%, NVDA $134.58 -4.85%, AMD -6.8%, INTC -5.5%, MU -4.6%, AVGO -3.8%\n* S&P 500 -0.76% to 7,294; Nasdaq Composite -1.54% to 24,633\n* NVDA's October-quarter China/Hong Kong revenue: $11.05B = 9.5% of total\n\nWhat's in the bill:\n\n1. **Chip Security Act** — requires advanced chips sold abroad to carry location-verification safeguards to detect illegal diversion.\n2. **AI Overwatch Act** — gives Congress a seat at the table on Commerce licensing for advanced data-center processors to China; codifies the Trump administration's licensing rules.\n3. **MATCH Act** — aligns allied export controls on semiconductor manufacturing equipment with U.S. controls (ASML, Tokyo Electron perimeter).\n\nSenate cleared S.6088 by unanimous consent early Sunday Dec 20 after chip provisions were stripped from the failed FY2027 NDAA. Bill now goes to President Trump, who is expected to sign.\n\nNext catalysts: Trump signature; China Foreign Ministry already called the U.S. 'abusing export controls' — retaliation watch.\n\nFull breakdown: [https://stock-tldr.xyz/releases/house-s6088-chip-rout-dec-22-2026](https://stock-tldr.xyz/releases/house-s6088-chip-rout-dec-22-2026)"
+      },
+      "publishDate": "2026-12-22T18:33:04.333Z"
+    },
+    {
+      "id": "abbv-raynovent-ray1225-dec-21-2026",
+      "categories": [
+        "mna"
+      ],
+      "tickers": [
+        "ABBV",
+        "LLY",
+        "NVO",
+        "VKTX"
+      ],
+      "title": "AbbVie (ABBV) licenses Guangdong Raynovent's Phase-3-complete GLP-1/GIP dual agonist RAY1225 for $150M upfront + up to $2.05B milestones (max $2.2B ex-royalties) ex-Greater China — Mon Dec 21 2026",
+      "org": "AbbVie",
+      "date": "2026-12-21",
+      "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+      "summary": "AbbVie lands a biweekly-dosed Tirzepatide rival: RAY1225 delivered up to 22.24% weight loss at 52 weeks in Chinese Phase 3; $150M upfront + up to $2.05B milestones + double-digit royalties, ex-Greater China.",
+      "tags": [
+        "mna",
+        "licensing",
+        "pharma",
+        "obesity",
+        "glp-1",
+        "gip",
+        "glp-1-gip",
+        "ray1225",
+        "tirzepatide-rival",
+        "china-pharma",
+        "biweekly-dosing"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Upfront": "$150M cash",
+        "Max milestones": "$2.05B (dev/reg/commercial)",
+        "Max deal ex-royalties": "$2.2B",
+        "Royalties": "Up to double-digit % on net sales (ex-Greater China)",
+        "Phase 3 weight loss (9mg Q2W, 52w)": "22.24% vs placebo 1.79% (P<0.0001)",
+        "9mg responder ≥20% weight loss": "53.8%",
+        "9mg responder ≥15% weight loss": "82.1%",
+        "Half-life": "~10 days (supports Q2W dosing)",
+        "Territory": "Worldwide ex-mainland China, HK, Macao, Taiwan"
+      },
+      "explainer": {
+        "tagline": "AbbVie buys its way into the biweekly GLP-1/GIP race with a Chinese Phase-3-complete asset.",
+        "whatIsIt": "AbbVie (ABBV) on Monday Dec 21 2026 licensed exclusive rights outside Greater China to RAY1225, an investigational GLP-1/GIP dual receptor agonist peptide from Guangdong Raynovent Biotech. Raynovent gets $150M upfront, is eligible for up to $2.05B in development, regulatory and commercial milestones (deal ex-royalties up to $2.2B), plus up-to-double-digit royalties on net sales in the licensed territory.",
+        "howItWorks": "RAY1225 is a peptide dual agonist of GLP-1 and GIP receptors with biased GLP-1 agonism favoring cAMP signaling over beta-arrestin recruitment, and a ~10-day half-life that supports once-every-two-week dosing (potential monthly maintenance). Raynovent's completed Chinese Phase 3 REBUILDING-2 (BMI 33.2, mean age 33.7) showed 52-week mean weight loss of 13.02% (3mg), 19.21% (6mg) and 22.24% (9mg) vs 1.79% for placebo, all P<0.0001. At the 9mg Q2W dose, 99.3% of patients hit ≥5% weight loss, 82.1% ≥15% and 53.8% ≥20%. Phase 3s in Chinese type-2 diabetes are also ongoing. AbbVie gains worldwide rights ex-mainland China, Hong Kong, Macao and Taiwan.",
+        "whyItMatters": "AbbVie has been the obesity-pipeline laggard among big pharma — this lands a biweekly-dosed Tirzepatide-class asset with 22% weight-loss data already in hand, catching up to Lilly's Zepbound and Novo's Wegovy on efficacy while beating both on dosing cadence. Coverage noted Viking Therapeutics (VKTX) traded sharply lower on the deal as it reduces the likelihood AbbVie bids for VK2735. Second China-origin GLP-1 deal in big pharma in 2026 after the earlier AbbVie/Gubra amylin pact; validates Chinese biotech as a source of obesity assets for Western majors.",
+        "forWho": "obesity-complex traders, big-pharma M&A watchers, Chinese biotech specialists",
+        "tryIt": "https://finance.yahoo.com/quote/ABBV"
+      },
+      "image": {
+        "url": "https://static.biospace.com/dims4/default/50ec067/2147483647/strip/true/crop/4116x2315+92+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk1-prod-biospace.s3.us-east-2.amazonaws.com%2Fbrightspot%2Ff2%2Ffe%2F78d17a9c4344b33cc874bfa2fae9%2Fistock-1461123428.jpg",
+        "alt": "Obesity drug therapeutic illustration",
+        "fit": "cover",
+        "credit": "iStock via BioSpace"
+      },
+      "links": [
+        {
+          "label": "AbbVie Press Release",
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline"
+        },
+        {
+          "label": "BioSpace",
+          "url": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal"
+        },
+        {
+          "label": "Contract Pharma",
+          "url": "https://www.contractpharma.com/breaking-news/abbvie-expands-obesity-pipeline-with-raynovent-agreement/"
+        },
+        {
+          "label": "ABBV Chart",
+          "url": "https://finance.yahoo.com/quote/ABBV"
+        }
+      ],
+      "reddit": {
+        "title": "AbbVie licenses Chinese Phase-3-complete GLP-1/GIP obesity drug RAY1225 — $150M upfront + up to $2.05B milestones, 22.24% weight loss at 52 weeks on biweekly dosing",
+        "body": "AbbVie just answered the 'where's your obesity drug' question on Mon Dec 21 2026 by licensing ex-Greater China rights to Guangdong Raynovent's RAY1225.\n\n* Deal: $150M upfront + up to $2.05B dev/reg/commercial milestones (max $2.2B ex-royalties) + up-to-double-digit royalties on net sales\n* Drug: GLP-1/GIP dual agonist peptide, ~10-day half-life → once-every-2-weeks dosing (monthly maintenance potential)\n* Chinese Phase 3 REBUILDING-2 at 52 weeks, 9mg Q2W: 22.24% mean weight loss vs 1.79% placebo (P<0.0001)\n* 9mg responder rates: 99.3% ≥5%, 82.1% ≥15%, 53.8% ≥20% weight loss\n* Territory: worldwide ex-mainland China, HK, Macao, Taiwan\n\nWhy it matters:\n\n1. **Catches up on dosing cadence** — biweekly Q2W beats Lilly's Zepbound (tirzepatide) and Novo's Wegovy (semaglutide), both weekly.\n2. **Hits 22% weight loss already in Phase 3** — right in the Tirzepatide/Retatrutide efficacy range, no need to run a new global Phase 3 from scratch (though Western reg packages likely still required).\n3. **Viking (VKTX) takes it on the chin** — the AbbVie-buys-Viking narrative fades as AbbVie has its own asset now.\n4. **Second China-origin GLP-1 deal for big pharma in 2026** — follows AbbVie/Gubra amylin; Chinese biotech validated as obesity-asset supplier.\n\nAbbVie had been the clear obesity laggard vs Lilly (LLY) and Novo Nordisk (NVO).\n\nFull breakdown: [https://stock-tldr.xyz/releases/abbv-raynovent-ray1225-dec-21-2026](https://stock-tldr.xyz/releases/abbv-raynovent-ray1225-dec-21-2026)"
+      },
+      "publishDate": "2026-12-22T18:33:04.333Z"
+    },
     {
       "id": "tt-bac-6-75b-acquisition-dec-21-2026",
       "categories": [

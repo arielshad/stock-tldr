@@ -18454,6 +18454,43 @@
         "sector",
         "mover"
       ]
+    },
+    {
+      "id": "sweep-20261222t183304z",
+      "timestamp": "2026-12-22T18:33:04.333Z",
+      "source": "github-actions-sweep",
+      "summary": "Two adds: (1) House passes S.6088 Export Controls Modernization Act 331-0 Mon Dec 21, triggering a chip-stock rout Tue Dec 22 (MRVL -9.4%, NVDA -4.9%, AMD -6.8%); (2) AbbVie licenses Guangdong Raynovent's Phase-3-complete GLP-1/GIP dual agonist RAY1225 for $150M upfront + up to $2.05B milestones.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "house-s6088-chip-rout-dec-22-2026",
+          "title": "House passes S.6088 Export Controls Modernization Act 331-0 Mon Dec 21 2026; chip stocks tumble Tue Dec 22 as bill heads to Trump — Marvell -9.4% to $158.48, Nvidia -4.9% to $134.58, AMD -6.8%, Intel -5.5%, Broadcom -3.8% at midday",
+          "category": "regulatory",
+          "note": "House 331-0 passage of Senate-cleared chip export bill is Monday's news trigger for Tuesday's semi rout; primary-source confirmed + sector-wide reaction with S&P/Nasdaq moves."
+        },
+        {
+          "id": "abbv-raynovent-ray1225-dec-21-2026",
+          "title": "AbbVie (ABBV) licenses Guangdong Raynovent's Phase-3-complete GLP-1/GIP dual agonist RAY1225 for $150M upfront + up to $2.05B milestones (max $2.2B ex-royalties) ex-Greater China — Mon Dec 21 2026",
+          "category": "mna",
+          "note": "Confirmed via AbbVie's own press release; $150M upfront + up to $2.05B milestones for a Phase-3-complete biweekly GLP-1/GIP obesity asset; major pharma M&A-class event."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "mover",
+        "mna",
+        "earnings",
+        "macro",
+        "crypto",
+        "commodity",
+        "rates"
+      ]
     }
   ]
 }
