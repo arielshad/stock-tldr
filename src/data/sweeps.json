@@ -18415,6 +18415,45 @@
         "earnings",
         "macro"
       ]
+    },
+    {
+      "id": "sweep-20261222t044625z",
+      "timestamp": "2026-12-22T04:46:25.616Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 22 2026 overnight sweep: adds 3 Dec 21 items — Trane Technologies' $6.75B acquisition of Baltimore Aircoil (data-center cooling), Amgen's up-to-$7.1B siRNA collaboration with Soufflé Therapeutics, and the US-stocks Dec 21 close wrap (4th straight S&P gain, 10Y back above 5%, ~83% January-hike pricing).",
+      "counts": {
+        "added": 3,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "tt-bac-6-75b-acquisition-dec-21-2026",
+          "title": "Trane Technologies (TT) to acquire Baltimore Aircoil Company (BAC) from Amsted Industries for $6.75B cash — announced Mon Dec 21 2026; 16.3x BAC's est. FY2027 adj. EBITDA; expected to close late Q2 2027; TT -1.43% to $390.64",
+          "category": "mna",
+          "note": "SEC 8-K dated Dec 21; $6.75B cash, 16.3x FY27 adj. EBITDA; BAC 61% data-center revenue — adds meaningful AI-thermal exposure for TT."
+        },
+        {
+          "id": "amgn-souffle-7-1b-sirna-dec-21-2026",
+          "title": "Amgen (AMGN) and Soufflé Therapeutics sign multi-year siRNA collaboration — $500M upfront, $150M–$200M equity, up to $6.35B milestones (total up to $7.1B ex-royalties); announced Mon Dec 21 2026; AMGN -0.78% to $471.83",
+          "category": "mna",
+          "note": "SEC 8-K dated Dec 19 signed, announced Dec 21; $500M upfront + $150-200M equity + up to $6.35B milestones, HSR required."
+        },
+        {
+          "id": "us-stocks-dec-21-2026-fourth-straight-gain",
+          "title": "US stocks Mon Dec 21 2026 — S&P 500 +0.66% to 7,349.16 (4th straight gain, best 4-day run since Apr 2025), Nasdaq Comp +0.52% to 25,017.28, Dow +0.45% to 49,799.83, Russell 2000 +0.32% to 2,695.66; VIX -2.24% to 17.00; 10Y back above 5% at 5.01% (+3bp); CME pricing ~83% January Fed hike; GOOGL +2.72% on Gemini Helium; GM/STLA +7% on Goldman upgrade; chip-equipment sellers (AMAT, LRCX, KLAC) ahead of House chip-export vote",
+          "category": "mover",
+          "note": "4th straight S&P gain (best 4-day since Apr 2025); 10Y 5.01% back above 5%; ~83% odds of a January rate hike per CME — divergence between equity rally and rates narrative."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mna",
+        "macro",
+        "sector",
+        "mover"
+      ]
     }
   ]
 }
