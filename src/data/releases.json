@@ -1,8 +1,195 @@
 {
-  "generatedAt": "2026-12-23T03:57:47.250Z",
+  "generatedAt": "2026-12-23T18:25:58.644Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-pce-nov-2026-dec-23",
+      "categories": [
+        "macro",
+        "rates"
+      ],
+      "title": "US November 2026 PCE (Wed Dec 23 2026, 8:30 a.m. ET) — headline PCE +0.1% M/M / +3.8% Y/Y (down from Oct +3.9% revised) above the +3.7% consensus; core PCE +0.2% M/M / +3.4% Y/Y hits highest since Nov 2023 (vs +3.3% Oct); personal income +0.3%, nominal spending +0.4% (real +0.3%); savings rate 4.2% ($1.04T); BEA also releases Q3 GDP third estimate at 4.3% annualized (in line); CME FedWatch Jan 26-27 hike odds jump to ~85% from ~80.4% a week earlier; 10Y yield briefly rose above 5.02%",
+      "org": "Bureau of Economic Analysis",
+      "date": "2026-12-23",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "summary": "Nov PCE +3.8% Y/Y (above +3.7% est); core PCE +3.4% Y/Y — highest since Nov 2023 — vs +3.3% Oct and +3.3% est. Q3 GDP third estimate held 4.3% annualized. 10Y above 5.02%; CME Jan hike odds move to ~85%.",
+      "tickers": [
+        "^GSPC",
+        "^TNX"
+      ],
+      "tags": [
+        "pce",
+        "core-pce",
+        "inflation",
+        "bea",
+        "fed",
+        "january-hike",
+        "fomc",
+        "q3-gdp",
+        "third-estimate",
+        "savings-rate",
+        "personal-income",
+        "personal-spending",
+        "nov-2026",
+        "dec-23-2026"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Headline PCE M/M": "+0.1%",
+        "Headline PCE Y/Y": "+3.8% (above +3.7% est; Oct revised to +3.9%)",
+        "Core PCE M/M": "+0.2%",
+        "Core PCE Y/Y": "+3.4% (highest since Nov 2023; Oct +3.3%)",
+        "Personal income M/M": "+0.3% (+$94.3B)",
+        "Disposable personal income M/M": "+0.3% (+$85.6B)",
+        "Nominal consumer spending M/M": "+0.4% (+$89.2B)",
+        "Real spending M/M": "+0.3%",
+        "Personal saving rate": "4.2% ($1.04T)",
+        "Q3 2026 GDP (third est)": "+4.3% annualized (in line with +4.3% second est)",
+        "10Y Treasury post-print": ">5.02%",
+        "CME Jan hike odds": "~85% (from ~80.4% a week earlier)"
+      },
+      "explainer": {
+        "tagline": "Nov core PCE hits a three-year high at 3.4% Y/Y and bond market shifts another leg toward a Jan Fed hike.",
+        "whatIsIt": "The Bureau of Economic Analysis released November 2026 Personal Income and Outlays at 8:30 a.m. ET on Wednesday Dec 23 2026. The headline PCE price index rose 0.1% M/M and 3.8% Y/Y, above the +3.7% LSEG consensus, as October was revised up to +3.9% from +3.8%. Core PCE — the Fed's preferred underlying gauge — rose 0.2% M/M and 3.4% Y/Y, the highest 12-month core reading since November 2023 and up from +3.3% in October. BEA also released the Q3 2026 GDP third estimate at 4.3% annualized, in line with the second estimate and the Dow Jones consensus.",
+        "howItWorks": "Goods prices rose 3.1% Y/Y and services prices 2.3% Y/Y. Personal income rose $94.3 billion (+0.3%); disposable personal income rose $85.6 billion (+0.3%). Current-dollar PCE rose $89.2 billion (+0.4%); real PCE (inflation-adjusted) rose 0.3%, ending October's -0.1% dip. The personal saving rate slipped to 4.2% from 4.3% in October, with total personal saving at $1.04 trillion. CNBC reported that U.S. equity futures 'took a hit' and 10-year Treasury yields rose above 5.02% after the release. CME FedWatch probabilities for a 25bp hike at the Jan 26-27 2027 FOMC moved to about 85%, up from ~80.4% a week earlier, which would take the fed funds target to 4.25-4.50%.",
+        "whyItMatters": "This is the third straight inflation reading — CPI, PPI and now PCE for November — that confirms the Fed's December hawkish pivot had real underpinnings. Core PCE at 3.4% is ~140bp above the 2% target and accelerating, not easing, into year-end. With Q3 GDP holding at 4.3% annualized, the growth-strong / inflation-sticky combo takes the 'wait and see' option off the table: the 2027 dot plot already pointed to two more hikes, and January-hike odds moving to 85% means the market is now synched with that trajectory. 10Y yields pushing back above 5.02% lifts discount rates for long-duration equities — the chip rout earlier this week and today's futures slide both trace to the same dynamic.",
+        "forWho": "macro traders, rates desks, Fed-watchers",
+        "tryIt": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
+        "alt": "US consumer shopping aisle on the morning of the Nov 2026 PCE inflation release",
+        "fit": "cover",
+        "credit": "Getty Images / CNBC"
+      },
+      "links": [
+        {
+          "label": "BEA PCE Nov 2026",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "label": "CNBC PCE Recap",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+          "label": "Fox Business PCE Report",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+        },
+        {
+          "label": "StockAnalysis Recap",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+        },
+        {
+          "label": "10Y Chart",
+          "url": "https://finance.yahoo.com/quote/%5ETNX/"
+        }
+      ],
+      "reddit": {
+        "title": "US Nov core PCE +3.4% Y/Y — highest since 2023 — and Q3 GDP holds at 4.3% annualized; CME Jan hike odds now ~85%",
+        "body": "The Fed's preferred inflation gauge ran hot again in November, and growth isn't cooling to help. BEA dropped both prints at 8:30 a.m. ET.\n\n* Headline PCE +0.1% M/M, +3.8% Y/Y (above +3.7% est; October revised up to +3.9% from +3.8%)\n* **Core PCE +0.2% M/M, +3.4% Y/Y — highest since November 2023** (October was +3.3%)\n* Personal income +0.3% (+$94.3B); disposable income +0.3% (+$85.6B)\n* Nominal spending +0.4% (+$89.2B); real spending +0.3% (reverses October's -0.1%)\n* Personal saving rate 4.2% ($1.04T), down from 4.3% in October\n* Q3 GDP third estimate: +4.3% annualized, in line with the second estimate\n\nWhy this matters for the Fed path:\n\n1. **Core PCE is accelerating, not cooling** — 3.3% → 3.4% Y/Y with services at +2.3% Y/Y and goods at +3.1% Y/Y. The 2% target is now ~140bp away and widening.\n2. **Growth stays strong** — Q3 GDP third estimate held at 4.3% annualized. No recessionary cover for a dovish pivot.\n3. **January hike close to locked in** — CME FedWatch odds for a 25bp hike at the Jan 26-27 FOMC moved to \\~85%, from \\~80.4% a week earlier. That would take the target range to 4.25%-4.50%.\n4. **10Y back above 5.02%** — bonds sold off on the print; equity futures slid.\n\nNext catalysts: Jan 27, 2027 FOMC; Dec jobs Jan 9; Dec CPI mid-January.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-pce-nov-2026-dec-23](https://stock-tldr.xyz/releases/us-pce-nov-2026-dec-23)"
+      },
+      "publishDate": "2026-12-23T18:25:58.644Z"
+    },
+    {
+      "id": "us-stocks-dec-22-chip-rout-sp-4day-ends-2026",
+      "categories": [
+        "macro",
+        "sector"
+      ],
+      "title": "US stocks Tue Dec 22 2026 — S&P 500 -0.42% to 7,318.07 snaps 4-day win streak, Nasdaq Comp -1.08% to 24,745.98, Dow -0.04% to 49,781.23, Russell 2000 -0.70% to 2,676.87 as PHLX Semi -4.57% to 9,662.63 leads second straight chip slide on House S.6088 export bill + Nvidia AA- downgrade; Cadence (CDNS) -13.86% to $277.71 — largest one-day drop since Dec 2008 — Synopsys (SNPS) -10.7%, MRVL -7.6%, AMD -5.8%, AMAT -5.6%, NVDA -4.6% to $134.93, MU -3.3%; VIX 17.35 (+2.06%); 10Y 5.02%; Brent +3.2% on Middle East supply risk",
+      "org": "Markets Wrap",
+      "date": "2026-12-22",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+      "summary": "S&P -0.42% to 7,318.07 (snaps 4-day rally), Nasdaq -1.08%, Dow -0.04%, Russell -0.70% as PHLX Semi -4.57% on House chip-export bill + NVDA AA- downgrade. CDNS -13.86% (largest drop since Dec 2008); SNPS -10.7%; NVDA -4.6%. VIX 17.35, 10Y 5.02%, Brent +3.2%.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "SMH"
+      ],
+      "tags": [
+        "us-stocks",
+        "daily-close",
+        "chip-rout",
+        "eda-software",
+        "cdns",
+        "snps",
+        "export-controls",
+        "china",
+        "snaps-winning-streak",
+        "oil-up",
+        "energy-strong"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "7,318.07 (-0.42%, -31.09 pts)",
+        "Nasdaq Composite": "24,745.98 (-1.08%, -271.30 pts)",
+        "Dow": "49,781.23 (-0.04%, -18.60 pts)",
+        "Russell 2000": "2,676.87 (-0.70%, -18.79 pts)",
+        "PHLX Semi (SOX)": "9,662.63 (-4.57%, -462.99 pts)",
+        "VIX": "17.35 (+2.06%)",
+        "2Y Treasury": "4.85% (-1bp)",
+        "10Y Treasury": "5.02% (unch)",
+        "30Y Treasury": "5.41% (unch)",
+        "Brent March": "~$91.45/bbl (+3.2%)",
+        "WTI Feb": "~$84.50/bbl (+3%)",
+        "February gold": "~$3,613/oz (-0.6%)",
+        "CDNS": "$277.71 (-13.86% — largest one-day drop since Dec 2008)",
+        "SNPS": "$422.10 (-10.7%)",
+        "MRVL": "$161.53 (-7.6%)",
+        "AMD": "$475.64 (-5.8%)",
+        "LRCX": "$180.08 (-5.78%)",
+        "AMAT": "$299.95 (-5.6%)",
+        "NVDA": "$134.93 (-4.6%)",
+        "MU": "$773.91 (-3.3%)",
+        "XLE": "+1.5%",
+        "XLK": "-2.3%",
+        "CVX": "$208.29 (+1.96%)",
+        "XOM": "$158.67 (+1.78%)"
+      },
+      "explainer": {
+        "tagline": "A 4.57% SOX slide snaps the S&P's 4-day rally as EDA software (CDNS, SNPS) gets the worst of the chip-export bill fallout.",
+        "whatIsIt": "US equities closed broadly lower on Tuesday Dec 22, 2026, ending a four-day win streak that had erased December's loss on the S&P 500. The S&P 500 fell 0.42% to 7,318.07, the Nasdaq Composite dropped 1.08% to 24,745.98, the Dow slipped 0.04% to 49,781.23 and the Russell 2000 declined 0.70% to 2,676.87. The Philadelphia Semiconductor Index (SOX) lost 4.57% — a second straight heavy drop — on the one-two punch of the House's unanimous Monday evening passage of the S.6088 Export Controls Modernization Act, which heads to the President's desk, and S&P Global's Monday downgrade of Nvidia's long-term credit rating to AA- with a negative outlook.",
+        "howItWorks": "Chip-design software (EDA) names led losses as the market priced the direct China-revenue hit: Cadence Design Systems (CDNS) closed down 13.86% at $277.71 — its largest one-day decline since December 2008 — and Synopsys (SNPS) fell 10.7% to $422.10. Hardware names followed: Marvell (MRVL) -7.6% to $161.53, AMD -5.8% to $475.64, Lam Research (LRCX) -5.78% to $180.08, Applied Materials (AMAT) -5.6% to $299.95, Nvidia (NVDA) -4.6% to $134.93, Micron (MU) -3.3% to $773.91. Beneath the headline numbers breadth was better than the index move suggested — 18 of 44 tracked S&P names advanced and energy was up sharply on Middle East supply risk: XLE +1.5%, Chevron (CVX) +1.96% to $208.29, Exxon Mobil (XOM) +1.78% to $158.67; March Brent rose ~3.2% to ~$91.45/bbl, February WTI +~3% to ~$84.50/bbl. Bond market was quiet: 10Y 5.02% unchanged, 2Y 4.85% (-1bp), 30Y 5.41% (unchanged). VIX closed at 17.35, +0.35 (+2.06%). Technology sector (XLK) -2.3% was the day's biggest sector drag.",
+        "whyItMatters": "The session widens the sector dispersion that's defined the back half of December: semis have given back more than half of November's gains with SOX now -33.97% from its June 22 high, while energy is leading on supply-risk premium. EDA names (CDNS, SNPS) sit at the sharpest point of the chip-export bill because China was ~12% of Cadence's revenue in prior years and both have already lived through a May 2025 restriction/July 2025 reversal cycle. With the November PCE release Wednesday morning and President Trump still to sign or veto S.6088, the market is pricing both an inflation-hawkish Fed and a materially tighter China export regime into the long-duration semis complex at the same time.",
+        "forWho": "US equity desks, semi-sector traders, macro watchers",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://ceoeconomy.com/img/nyse-market-close-2026-12-22.jpg",
+        "alt": "NYSE close Tuesday December 22 2026 — US indexes snap four-day rally as chip rout deepens",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "CEO Economy Dec 22 Close",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+        },
+        {
+          "label": "Chronicle Chip-Led Slide",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+        },
+        {
+          "label": "StockTitan Dec 22 Live",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "label": "SOX Chart",
+          "url": "https://finance.yahoo.com/quote/%5ESOX/"
+        }
+      ],
+      "reddit": {
+        "title": "S&P -0.42% snaps 4-day run; SOX -4.57% as Cadence -13.86% (worst day since Dec 2008) leads EDA-software rout on chip-export bill",
+        "body": "Tuesday Dec 22 2026 ended the S&P 500's four-day win streak as chip stocks took a second straight pounding on the House's export-control bill and Nvidia's S&P credit downgrade.\n\n* S&P 500 -0.42% to 7,318.07\n* Nasdaq Composite -1.08% to 24,745.98\n* Dow -0.04% to 49,781.23 (basically flat)\n* Russell 2000 -0.70% to 2,676.87\n* PHLX Semi (SOX) -4.57% to 9,662.63 — now -33.97% from its June 22 high\n* VIX 17.35 (+2.06%); 10Y 5.02% unchanged; 2Y 4.85% (-1bp)\n* March Brent ~+3.2% to \\~$91.45/bbl, Feb WTI ~+3% to \\~$84.50/bbl on Middle East supply risk\n\nThe EDA software names got the worst of it:\n\n1. **Cadence (CDNS) -13.86% to $277.71** — largest one-day drop since December 2008. China was \\~12% of revenue in the most recent annual report.\n2. **Synopsys (SNPS) -10.7% to $422.10** — same China-revenue exposure to the S.6088 chip-export regime.\n3. **Hardware chain** — Marvell -7.6%, AMD -5.8%, LRCX -5.78%, AMAT -5.6%, NVDA -4.6% to $134.93, MU -3.3%.\n4. **Energy saved the Dow** — XLE +1.5%; CVX +1.96%, XOM +1.78% on Red Sea supply premium.\n\nNext catalysts: Nov PCE print Wed Dec 23 8:30am ET; Trump signing/veto decision on S.6088; Jan 27 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-22-chip-rout-sp-4day-ends-2026](https://stock-tldr.xyz/releases/us-stocks-dec-22-chip-rout-sp-4day-ends-2026)"
+      },
+      "publishDate": "2026-12-23T18:25:58.644Z"
+    },
     {
       "id": "nvda-sp-aa-downgrade-dec-22-2026",
       "categories": [

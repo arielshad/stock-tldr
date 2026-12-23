@@ -18520,6 +18520,38 @@
         "crypto",
         "macro"
       ]
+    },
+    {
+      "id": "sweep-20261223t182558z",
+      "timestamp": "2026-12-23T18:25:58.644Z",
+      "source": "github-actions-sweep",
+      "summary": "Added two items: November 2026 PCE (core 3.4% Y/Y, three-year high; headline 3.8%) with Q3 GDP third estimate at 4.3%, driving January hike odds to ~85%; and the Tuesday Dec 22 market close (S&P -0.42%, SOX -4.57%) where EDA software names Cadence (-13.86%) and Synopsys (-10.7%) led the chip-export-bill rout.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-pce-nov-2026-dec-23",
+          "title": "US November 2026 PCE (Wed Dec 23 2026, 8:30 a.m. ET) — headline PCE +0.1% M/M / +3.8% Y/Y (down from Oct +3.9% revised) above the +3.7% consensus; core PCE +0.2% M/M / +3.4% Y/Y hits highest since Nov 2023 (vs +3.3% Oct); personal income +0.3%, nominal spending +0.4% (real +0.3%); savings rate 4.2% ($1.04T); BEA also releases Q3 GDP third estimate at 4.3% annualized (in line); CME FedWatch Jan 26-27 hike odds jump to ~85% from ~80.4% a week earlier; 10Y yield briefly rose above 5.02%",
+          "category": "macro",
+          "note": "Fed-sensitive print on the day of the sweep: core PCE hits a three-year high and CME FedWatch January hike odds move to ~85%. Q3 GDP third estimate at 4.3% released same day keeps the no-recessionary-cover narrative intact."
+        },
+        {
+          "id": "us-stocks-dec-22-chip-rout-sp-4day-ends-2026",
+          "title": "US stocks Tue Dec 22 2026 — S&P 500 -0.42% to 7,318.07 snaps 4-day win streak, Nasdaq Comp -1.08% to 24,745.98, Dow -0.04% to 49,781.23, Russell 2000 -0.70% to 2,676.87 as PHLX Semi -4.57% to 9,662.63 leads second straight chip slide on House S.6088 export bill + Nvidia AA- downgrade; Cadence (CDNS) -13.86% to $277.71 — largest one-day drop since Dec 2008 — Synopsys (SNPS) -10.7%, MRVL -7.6%, AMD -5.8%, AMAT -5.6%, NVDA -4.6% to $134.93, MU -3.3%; VIX 17.35 (+2.06%); 10Y 5.02%; Brent +3.2% on Middle East supply risk",
+          "category": "macro",
+          "note": "Daily wrap for Dec 22 — complements the existing thematic chip-rout and NVDA downgrade items with full close numbers, EDA software subsector moves (CDNS -13.86%, largest since Dec 2008), rates and oil moves."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "sector",
+        "mover"
+      ]
     }
   ]
 }
