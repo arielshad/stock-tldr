@@ -18491,6 +18491,35 @@
         "commodity",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261223t035747z",
+      "timestamp": "2026-12-23T03:57:47.250Z",
+      "source": "github-actions-sweep",
+      "summary": "Scanned Dec 22 2026 close through early Dec 23 pre-market. Dec 22 chip rout (already covered) overlapped with S&P Global Ratings' separate one-notch cut of Nvidia's AA rating to AA- with negative outlook — a distinct credit-rating action worth its own entry. Oil surged (WTI +3.3% to $84.34, Brent +3.6% to $93.90) on Iran-mine-in-Hormuz + Dec 21 Houthi Jazan port strike, and Bitcoin rallied toward $48K on an Anthropic post-quantum cryptography paper discussion, but neither primary-source trail was clean enough to meet the zero-hallucination bar this sweep — dropped. Shipping one item.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "nvda-sp-aa-downgrade-dec-22-2026",
+          "title": "S&P Global Ratings cuts Nvidia (NVDA) one notch from AA to AA- with negative outlook on Tue Dec 22 2026 — cites export-control investigations and 'moderately negative' management/governance; NVDA ~-4.6% to ~$134.93",
+          "category": "regulatory",
+          "note": "Second-agency-style rating action tied to disclosed federal/state export-control probes and the NT 10-Q material weakness; same-day NVDA close -4.6% and distinct from the S.6088 chip-rout item (which focuses on the legislative catalyst, not the company-specific credit action)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "mover",
+        "earnings",
+        "commodity",
+        "crypto",
+        "macro"
+      ]
     }
   ]
 }

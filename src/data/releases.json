@@ -1,8 +1,82 @@
 {
-  "generatedAt": "2026-12-22T18:33:04.333Z",
+  "generatedAt": "2026-12-23T03:57:47.250Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "nvda-sp-aa-downgrade-dec-22-2026",
+      "categories": [
+        "regulatory",
+        "mover"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "S&P Global Ratings cuts Nvidia (NVDA) one notch from AA to AA- with negative outlook on Tue Dec 22 2026 — cites export-control investigations and 'moderately negative' management/governance; NVDA ~-4.6% to ~$134.93",
+      "org": "S&P Global Ratings",
+      "date": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "summary": "S&P cuts Nvidia's long-term issuer rating AA → AA- with negative outlook, citing export-control investigation risks, material-weakness disclosures, and a 'moderately negative' management/governance assessment. NVDA fell ~4.6% on the day.",
+      "tags": [
+        "credit-rating",
+        "downgrade",
+        "nvidia",
+        "nvda",
+        "sp-global",
+        "governance",
+        "export-controls",
+        "china",
+        "material-weakness",
+        "jensen-huang",
+        "semis",
+        "ai-chips"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Rating": "AA → AA-",
+        "Outlook": "Negative",
+        "Management/Governance": "Moderately negative (from Neutral)",
+        "NVDA Move": "-4.60% to ~$134.93",
+        "Prior action": "AA placed on CreditWatch negative in late Nov 2026"
+      },
+      "explainer": {
+        "tagline": "S&P downgrades Nvidia's AA issuer rating one notch to AA- with a negative outlook over export-control risks and governance deficiencies.",
+        "whatIsIt": "S&P Global Ratings on Tuesday Dec 22 2026 lowered Nvidia's long-term issuer credit rating by one notch from AA to AA-, with a negative outlook. The action follows S&P's late-November CreditWatch placement after Jensen Huang's brief resignation and reinstatement, and lands the same day the House sent S.6088 export-controls legislation to President Trump.",
+        "howItWorks": "S&P revised Nvidia's management and governance assessment to 'moderately negative' from 'neutral', citing weaknesses in senior oversight — including failures to escalate internal concerns to the appropriate executives. The agency flagged ongoing federal and state investigations into possible U.S. export-control violations and noted Nvidia's own disclosure of material weaknesses in financial reporting controls (the 'tone at the top' finding in its NT 10-Q), plus a review of certain Taiwan shipments. S&P said the business and financial position remain strong, but the negative outlook signals a further downgrade is possible if the investigations materially impair reputation or business prospects.",
+        "whyItMatters": "The cut is small in isolation — AA- is still high-grade and immediate borrowing costs are unlikely to spike — but it compounds a week of bad news for the AI-chip leader: the Senate-then-House passage of S.6088 (Chip Security, AI Overwatch, MATCH Acts), disclosed export-control probes tied to a Singapore company linked to Alice Huang, and Nvidia's own NT 10-Q disclosures. NVDA shares closed down roughly 4.6% at about $134.93 and the broader SOX index extended its slide on the day. Moody's held its rating; a second-agency move would be the bigger signal.",
+        "forWho": "semis desks, IG credit, AI-capex trade",
+        "tryIt": "https://finance.yahoo.com/quote/NVDA"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/f688c71e0a2b1852ebfb4215c08e7d7136e513221234aa9ce92b70d99162e02b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F1170e069-c032-4591-982d-9c84dc0d2880_90a97d4947b269936b9d2a5992c37e528afc8cc59e0d9122b3e74e545832f662.jpg",
+        "alt": "Nvidia headquarters signage",
+        "fit": "cover",
+        "credit": "Yahoo Finance / Getty"
+      },
+      "links": [
+        {
+          "label": "CNBC Primary",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "label": "AOL (Gizmodo) Recap",
+          "url": "https://www.aol.com/articles/p-downgrades-nvidia-aa-warns-010515000.html"
+        },
+        {
+          "label": "NVDA Chart",
+          "url": "https://finance.yahoo.com/quote/NVDA"
+        }
+      ],
+      "reddit": {
+        "title": "S&P cuts Nvidia to AA- (from AA) with negative outlook on Tue Dec 22 — cites export-control probes, governance; NVDA ~-4.6% to ~$134.93",
+        "body": "S&P Global Ratings downgraded Nvidia one notch on Tuesday Dec 22 2026 — the same day the House sent the chip-export bill to Trump.\n\n* Rating: **AA → AA-**, outlook **negative**\n* Management/governance assessment cut to **moderately negative** (from neutral)\n* NVDA closed ~**-4.6% to ~$134.93**\n* Moody's held its rating\n* Prior step: S&P placed AA on CreditWatch negative in late Nov after Huang's brief resignation and reinstatement\n\nWhat S&P cited:\n\n1. **Export-control investigations** — federal and state probes into possible U.S. export-control violations; no violation established yet; a Singapore company linked to Alice Huang is under scrutiny for allegedly diverting AI chips to China.\n2. **Governance deficiencies** — weaknesses in senior management oversight, including failures to escalate internal concerns to the right executives.\n3. **Material weakness in financial controls** — Nvidia's own NT 10-Q flagged 'tone at the top' deficiencies, though it said no financial misstatements resulted.\n4. **Taiwan shipment review** — Nvidia disclosed it is reviewing certain shipments of export-controlled products to Taiwan.\n\nS&P said the business and financial position remain strong, so immediate financing impact is limited. A further cut is possible if the investigations materially impair reputation.\n\nNext catalysts: Trump signature on S.6088; Moody's response; outcome of the federal export-control investigations.\n\nFull breakdown: [https://stock-tldr.xyz/releases/nvda-sp-aa-downgrade-dec-22-2026](https://stock-tldr.xyz/releases/nvda-sp-aa-downgrade-dec-22-2026)"
+      },
+      "publishDate": "2026-12-23T03:57:47.250Z"
+    },
     {
       "id": "house-s6088-chip-rout-dec-22-2026",
       "categories": [
