@@ -18552,6 +18552,42 @@
         "sector",
         "mover"
       ]
+    },
+    {
+      "id": "sweep-20261224t040122z",
+      "timestamp": "2026-12-24T04:01:22.123Z",
+      "source": "github-actions-sweep",
+      "summary": "Two Dec 23 2026 additions on a holiday-thinned session: the US stocks recap (Dow back above 50K on chip rebound and late trade-truce tailwind) and the Bessent/Greer joint statement extending the US-China Busan trade truce six months to July 10 2027.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-23-dow-50k-trade-truce-2026",
+          "title": "US stocks Wed Dec 23 2026 — Dow +0.65% to 50,106.46 (first close above 50K since Dec 9), S&P 500 +0.82% to 7,378.44, Nasdaq Comp +1.14% to 25,028.96 as chips rebound (PHLX Semi +1.7% after Tue -4.6%); NVDA +4.4%, AVGO +2.8%, Anthropic (ANT) +10.9%; VIX -9.6% to 15.68 (1-month low); 10Y ~5.02%; WTI (Feb) -3.7% to ~$81.21 on Trump Iran de-escalation; rare-earth miners (MP, USAR) erase gains as Bessent/Greer announce US-China truce extension to Jul 10 2027 minutes before the close",
+          "category": "mover",
+          "note": "Dow returns above 50,000 for the first time since Dec 9 on broad chip rebound (SOX +1.7%, NVDA +4.4%) + late trade-truce extension; distinct catalyst day vs the Dec 22 chip rout already in the feed."
+        },
+        {
+          "id": "us-china-busan-truce-extended-jul-2027-dec-23-2026",
+          "title": "US-China Busan Agreement trade truce extended six months to July 10 2027 — Treasury Sec. Bessent and USTR Greer joint statement Wed Dec 23 2026 just before US stock close",
+          "category": "macro",
+          "note": "Joint Bessent/Greer statement extends Jan 10 cliff to Jul 10 2027 — macro/trade event covered by CNBC, NBC, Yahoo; not previously in feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mover",
+        "macro",
+        "regulatory",
+        "sector",
+        "commodity",
+        "earnings",
+        "crypto"
+      ]
     }
   ]
 }

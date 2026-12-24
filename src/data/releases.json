@@ -1,8 +1,180 @@
 {
-  "generatedAt": "2026-12-23T18:25:58.644Z",
+  "generatedAt": "2026-12-24T04:01:22.123Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-23-dow-50k-trade-truce-2026",
+      "categories": [
+        "mover",
+        "macro"
+      ],
+      "title": "US stocks Wed Dec 23 2026 — Dow +0.65% to 50,106.46 (first close above 50K since Dec 9), S&P 500 +0.82% to 7,378.44, Nasdaq Comp +1.14% to 25,028.96 as chips rebound (PHLX Semi +1.7% after Tue -4.6%); NVDA +4.4%, AVGO +2.8%, Anthropic (ANT) +10.9%; VIX -9.6% to 15.68 (1-month low); 10Y ~5.02%; WTI (Feb) -3.7% to ~$81.21 on Trump Iran de-escalation; rare-earth miners (MP, USAR) erase gains as Bessent/Greer announce US-China truce extension to Jul 10 2027 minutes before the close",
+      "org": "US Equity Markets",
+      "date": "2026-12-23",
+      "url": "https://www.stl.news/stock-market-closing-report-december-23-2026/",
+      "summary": "Dow +0.65% to 50,106.46 on Wed Dec 23 2026 — its first close above 50K since Dec 9. S&P 500 +0.82% to 7,378.44, Nasdaq +1.14% to 25,028.96 as chip stocks rebounded (PHLX Semi +1.7% after Tue -4.6%). NVDA +4.4%, AVGO +2.8%, Anthropic (ANT) +10.9%. VIX -9.6% to 15.68. 10Y ~5.02%. WTI -3.7% to ~$81.21 after Trump signals no near-term Iran action. Trade truce extension to Jul 10 2027 lands minutes before the close.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX"
+      ],
+      "metrics": {
+        "Dow Jones": "+0.65% to 50,106.46 (+325.23 pts)",
+        "S&P 500": "+0.82% to 7,378.44 (+60.37 pts)",
+        "Nasdaq Composite": "+1.14% to 25,028.96 (+282.98 pts)",
+        "Russell 2000": "+0.44% to 2,688.78",
+        "VIX": "15.68 (-9.6%) — 1-month low",
+        "PHLX Semi (SOX)": "+1.7% (after Tue -4.6%)",
+        "10Y yield": "~5.02%",
+        "WTI (Feb)": "~$81.21 (-3.7%)",
+        "NVDA": "+4.4%",
+        "AVGO": "+2.8%",
+        "ANT": "+10.9%",
+        "DIS": "+2.1%",
+        "AMGN": "+1.5%",
+        "MP Materials": "-1.8% (reversed from +~11% intraday)",
+        "Volume": "~12.5B shares vs 20-day avg ~19B"
+      },
+      "tags": [
+        "us-stocks",
+        "dow-50k",
+        "sp500",
+        "nasdaq",
+        "chip-rebound",
+        "nvda",
+        "avgo",
+        "anthropic",
+        "ant",
+        "vix",
+        "10y-yield",
+        "wti-crude",
+        "trump-iran",
+        "us-china-trade-truce",
+        "busan-agreement",
+        "rare-earths",
+        "mp-materials",
+        "santa-rally",
+        "dec-23-2026"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "Dow back above 50,000 for the first time since Dec 9 as chips rebound from Tuesday's rout and a late Bessent/Greer joint statement extends the US-China trade truce six months to July 10 2027.",
+        "whatIsIt": "Wednesday Dec 23 2026 — the penultimate session before the Christmas holiday — closed broadly higher across US indexes. The Dow Jones Industrial Average rose 0.65% (+325.23 pts) to 50,106.46, its first close above 50,000 since Dec 9. The S&P 500 gained 0.82% (+60.37 pts) to 7,378.44 and the Nasdaq Composite added 1.14% (+282.98 pts) to 25,028.96. The Russell 2000 edged +0.44% to 2,688.78 and the VIX fell 9.6% to 15.68, a one-month low. Volume was thin — about 12.5B shares vs the 20-day average near 19B — typical for a holiday-shortened week.",
+        "howItWorks": "Semis were the engine. The Philadelphia Semiconductor Index rose 1.7% after Tuesday's 4.6% drop, with Nvidia +4.4% and Broadcom +2.8% leading. Anthropic (ANT) jumped 10.9%, recovering most of Monday-Tuesday's post-Nasdaq-100-inclusion losses and leading the Nasdaq-100. Other winners included Disney +2.1%, Caterpillar +2.1% late, Amgen +1.5% and Wells Fargo +1.4%. Rare-earth miners MP Materials and USA Rare Earth spiked as much as 10-11% on reports Beijing was weighing broader rare-earth export restrictions, then gave back gains after Treasury Secretary Scott Bessent and USTR Jamieson Greer announced minutes before the close that the US-China Busan trade truce had been extended six months to July 10 2027 (MP ended -1.8%). Oil fell sharply — February WTI -3.7% to ~$81.21, Brent -3.5% — after Trump said no immediate action was planned on Iran. The 10Y Treasury yield was ~5.02% after Wednesday's November PCE print showed core at a 3.4% Y/Y, the highest since late 2023, keeping CME futures pricing ~82.7% odds of a January 26-27 Fed hike. The chip bill that Congress sent to Trump this week remained unsigned; the President told the WSJ overnight the bill could 'likely cause a large-scale trade war' and hurt US agriculture.",
+        "whyItMatters": "The Dec 23 close is best read as a holiday-thinned reversal of the Dec 22 chip rout plus a late geopolitical tailwind. The Bessent/Greer truce extension — avoiding a Jan 10 expiry that would have let US and Chinese tariffs snap back — removes an acute near-term tail risk even if it does not resolve the chip-export fight. Chip sentiment remains two-headed: the SOX rebounded but Trump's chip-bill hesitation and China's hints at rare-earth retaliation leave the sector exposed. Rates still argue against a dovish pivot: 10Y near 5.02% and core PCE at 3.4% keep the January Fed-hike trade live. Markets reopen for a shortened session Thursday Dec 24 (1:00 PM ET close) and are closed Christmas Day.",
+        "forWho": "US equity macro desks, index-arb, semis traders, trade-policy watchers",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://www.stl.news/wp-content/uploads/2026/12/stock-market-today-december-23-2026-equities-treasury-bonds.png",
+        "alt": "US stock market closing report December 23 2026 — Dow back above 50,000 as chips rebound",
+        "fit": "cover",
+        "credit": "STL.News"
+      },
+      "links": [
+        {
+          "label": "STL News Dec 23 Close",
+          "url": "https://www.stl.news/stock-market-closing-report-december-23-2026/"
+        },
+        {
+          "label": "Yahoo Finance: Dow Above 50K",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+        },
+        {
+          "label": "TheStreet Dec 23",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+        },
+        {
+          "label": "Particle Dec 23 Recap",
+          "url": "https://particle.news/story/us-stocks-finish-higher-as-chip-stocks-recover-and-yields-rise"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        }
+      ],
+      "reddit": {
+        "title": "Dow back above 50,000 (first time since Dec 9), S&P +0.82% to 7,378 as chips rebound — Bessent extends US-China trade truce to July 10 2027 minutes before the close",
+        "body": "Wednesday Dec 23 closed broadly higher across US indexes on thin holiday volume. Chips led the rebound after Tuesday's rout, and a late Bessent/Greer joint statement extended the Busan trade truce six months.\n\n* Dow +0.65% to 50,106.46 — first close above 50,000 since Dec 9\n* S&P 500 +0.82% to 7,378.44\n* Nasdaq Composite +1.14% to 25,028.96\n* Russell 2000 +0.44% to 2,688.78\n* VIX -9.6% to 15.68 — one-month low\n* PHLX Semi +1.7% after Tuesday's -4.6%\n* NVDA +4.4%, AVGO +2.8%, Anthropic (ANT) +10.9%\n* 10Y Treasury yield ~5.02%\n* WTI (Feb) -3.7% to ~$81.21 on Trump de-escalation on Iran\n* Volume ~12.5B shares vs 20-day avg ~19B\n\nThree things that drove the tape:\n\n1. **Chip rebound** — SOX recovered 1.7% after Tuesday's 4.6% drop, led by Nvidia (+4.4%) and Broadcom (+2.8%).\n2. **US-China trade truce extended** — Treasury Secretary Bessent and USTR Greer announced minutes before the close a six-month extension of the Busan Agreement to July 10 2027. The previous deal was set to expire Jan 10.\n3. **Core PCE sticky at 3.4% Y/Y** — November core PCE at a 3-year high; CME FedWatch keeps ~83% odds of a January rate hike.\n\nRare-earth miners whipsawed: MP Materials was up ~11% intraday on reports China was weighing broader export curbs, then ended -1.8% after the truce news.\n\nNext catalysts: Thursday's shortened session (1:00 PM ET close), Trump's call on the chip-export bill, and the January 26-27 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-23-dow-50k-trade-truce-2026](https://stock-tldr.xyz/releases/us-stocks-dec-23-dow-50k-trade-truce-2026)"
+      },
+      "publishDate": "2026-12-24T04:01:22.123Z"
+    },
+    {
+      "id": "us-china-busan-truce-extended-jul-2027-dec-23-2026",
+      "categories": [
+        "macro",
+        "regulatory"
+      ],
+      "title": "US-China Busan Agreement trade truce extended six months to July 10 2027 — Treasury Sec. Bessent and USTR Greer joint statement Wed Dec 23 2026 just before US stock close",
+      "org": "U.S. Department of the Treasury",
+      "date": "2026-12-23",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "summary": "US Treasury Sec. Scott Bessent and USTR Jamieson Greer announced Wed Dec 23 2026 that the US and China have agreed to extend their Busan Agreement trade truce by six months, to July 10 2027, from a Jan 10 2027 expiry. The second extension since September; announcement came minutes before the US stock close and after Trump told WSJ the chip-export bill could 'likely cause a large-scale trade war'.",
+      "tickers": [],
+      "metrics": {
+        "Previous expiry": "Jan 10, 2027",
+        "New expiry": "Jul 10, 2027",
+        "Extension length": "6 months",
+        "Deal": "Busan Agreement (Oct 2025 Trump-Xi truce)",
+        "Second extension since": "Sep 2026 (2-month extension)",
+        "Announcement": "Bessent + Greer joint statement; Bessent X post"
+      },
+      "tags": [
+        "us-china",
+        "trade-truce",
+        "busan-agreement",
+        "bessent",
+        "greer",
+        "tariffs",
+        "rare-earths",
+        "soybeans",
+        "chip-export-bill",
+        "trump-tariffs",
+        "macro",
+        "dec-23-2026"
+      ],
+      "importance": "major",
+      "explainer": {
+        "tagline": "US and China extend the Busan trade truce six months to July 10 2027 — the second extension since September — removing a Jan 10 expiry that would have let tariffs snap back.",
+        "whatIsIt": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced Wednesday Dec 23 2026 that the US and China have agreed to extend the Busan Agreement trade truce by six months, through July 10 2027, pushing out a January 10 2027 expiry. Bessent posted on X that 'the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027'. It is the second extension of the truce since a two-month rollover in September 2026, and lands about 2.5 weeks before the Jan 10 cliff.",
+        "howItWorks": "The Busan Agreement is the framework that came out of the October 2025 Trump-Xi meeting. Under the truce, the US has agreed not to impose new technology restrictions on China, and China in turn agreed not to restrict rare-earth exports to the US and to buy more US agricultural goods. The Bessent/Greer joint statement said the extension 'avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries' and committed to 'continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the U.S.' Scope details were not spelled out in the announcement, but reporting indicated it also appears to roll over the current suspension of reciprocal port fees and China's agricultural purchase commitments. The Chinese Embassy in Washington did not immediately comment. The announcement came minutes before the US stock market close — late enough to erase much of the day's rally in rare-earth miners (MP Materials ended -1.8% after being up ~11% earlier).",
+        "whyItMatters": "The extension removes the single biggest January risk on the trade calendar — a hard snap-back of US and Chinese retaliatory tariffs on Jan 10 — but it does not resolve the structural fight. Earlier on Wednesday President Trump told the Wall Street Journal that the bipartisan chip-export bill sent to his desk this week could 'likely cause a large-scale trade war' and hurt US agriculture, and China's Commerce Ministry threatened retaliation if the bill becomes law. Reuters also reported Beijing was weighing new rare-earth export curbs. For markets: chip stocks rebounded (NVDA +4.4%, SOX +1.7%); rare-earth miners whipsawed; the 10Y stayed near 5.02%; and the Jan 10 tariff cliff gets pushed to July 10 2027 — just after the US presidential transition's first-half policy window.",
+        "forWho": "macro traders, trade-policy watchers, semis and ag desks, rare-earth investors",
+        "tryIt": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      },
+      "image": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg",
+        "alt": "Xi Jinping and Donald Trump — US-China Busan trade truce extended to July 2027",
+        "fit": "cover",
+        "credit": "NBC News"
+      },
+      "links": [
+        {
+          "label": "CNBC: Truce Extended",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "label": "NBC News: Surprise Announcement",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        },
+        {
+          "label": "Yahoo Finance: Bessent Statement",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+        },
+        {
+          "label": "ABC News: Busan Extension",
+          "url": "https://abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
+        }
+      ],
+      "reddit": {
+        "title": "US-China Busan trade truce extended six months to July 10 2027 — Bessent/Greer joint statement minutes before the close",
+        "body": "Treasury Secretary Scott Bessent and USTR Jamieson Greer announced Wednesday Dec 23 2026 that the US and China have agreed to extend the Busan Agreement trade truce by six months, to July 10 2027 — pushing out a Jan 10 2027 expiry.\n\n* Previous expiry: Jan 10, 2027\n* New expiry: Jul 10, 2027\n* Deal: Busan Agreement (Trump-Xi, Oct 2025)\n* Second extension since September 2026 (2-month rollover)\n* Bessent on X: 'the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027'\n\nWhy it matters:\n\n1. **Removes the Jan 10 tariff cliff** — the extension prevents US and Chinese retaliatory tariffs from snapping back in three weeks.\n2. **Earlier Wednesday Trump told the WSJ** the chip-export bill now on his desk could 'likely cause a large-scale trade war' and hurt US agriculture — he has not said whether he will sign.\n3. **Rare earths still a lever** — Reuters reported Beijing is considering broader rare-earth export curbs. MP Materials was up ~11% intraday on that story, then fell 1.8% after the truce news.\n\nMarket reaction: NVDA +4.4%, PHLX Semi +1.7%, Dow back above 50,000 for the first time since Dec 9.\n\nNext catalysts: Trump's call on the chip-export bill, any formal Chinese confirmation of the extension, the January 26-27 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-china-busan-truce-extended-jul-2027-dec-23-2026](https://stock-tldr.xyz/releases/us-china-busan-truce-extended-jul-2027-dec-23-2026)"
+      },
+      "publishDate": "2026-12-24T04:01:22.123Z"
+    },
     {
       "id": "us-pce-nov-2026-dec-23",
       "categories": [
