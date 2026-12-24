@@ -18588,6 +18588,38 @@
         "earnings",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261224t180723z",
+      "timestamp": "2026-12-24T18:07:23.789Z",
+      "source": "github-actions-sweep",
+      "summary": "Thursday Dec 24 2026 Christmas Eve half-day sweep: added the US equities close (Dow +0.86%, S&P 500 +0.71%, Nasdaq +0.63%) extending Wednesday's trade-truce rally into the Santa Claus window, and the Bitcoin pop to ~$49,154 (+5.8%) within ~$200 of $50K with ETH +5.4%. Scanned EDGAR, DOL jobless claims, M&A wires, and Trump chip-export-bill status — no fresh Dec 24 qualifying filings, and no post-1pm closing report added incremental figures beyond what the ticker-level data already showed.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-24-2026-santa-rally-half-day",
+          "title": "US stocks Thu Dec 24 2026 — half-day Christmas Eve session closes higher: Dow +0.86% to ~50,538.62, S&P 500 +0.71% to ~7,431.10, Nasdaq Comp +0.63% to ~25,187.15, Russell 2000 +0.57% to ~2,704.09 as US-China Busan truce extension carries into Santa Claus rally window; VIX -4.27% to ~15.01; 10Y yield ~5.03% unchanged; top movers MSTR +7.3%, GNRC +6.4%, TPR +5.5%, AXON +4.5%, COIN +3.6%; Bitcoin +5.6% to ~$49,470 within ~$500 of $50K",
+          "category": "mover",
+          "note": "Documents the Dec 24 Christmas Eve half-day session close — continues the Dec 17–23 daily close cadence; distinct from the Dec 23 item which centered on Dow's 50K reclaim and the truce announcement."
+        },
+        {
+          "id": "btc-eth-christmas-eve-50k-approach-dec-24-2026",
+          "title": "Bitcoin (BTC-USD) +5.8% to ~$49,154 and Ether +5.4% to ~$1,574 on Thu Dec 24 2026 — BTC intraday high ~$49,838 within ~$200 of $50K; total crypto market cap +5.3% to $1.79T; BTC dominance 55.4%; CMC Fear & Greed 11 ('extreme fear'); spot BTC ETFs +$19.8M Wed Dec 23 after two-session $294M outflow; Deribit Christmas options (~$11.6B notional) expire Fri at 08:00 UTC",
+          "category": "crypto",
+          "note": "Dec 24 BTC rally +5.8% to ~$49,154 approaching $50K — separate event from the Dec 19 weekend short-squeeze rally to $47,322 which covered the Dec 16 low bounce."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "mover",
+        "macro",
+        "crypto"
+      ]
     }
   ]
 }

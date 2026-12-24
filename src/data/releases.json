@@ -1,8 +1,168 @@
 {
-  "generatedAt": "2026-12-24T04:01:22.123Z",
+  "generatedAt": "2026-12-24T18:07:23.789Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-24-2026-santa-rally-half-day",
+      "categories": [
+        "mover",
+        "macro"
+      ],
+      "title": "US stocks Thu Dec 24 2026 — half-day Christmas Eve session closes higher: Dow +0.86% to ~50,538.62, S&P 500 +0.71% to ~7,431.10, Nasdaq Comp +0.63% to ~25,187.15, Russell 2000 +0.57% to ~2,704.09 as US-China Busan truce extension carries into Santa Claus rally window; VIX -4.27% to ~15.01; 10Y yield ~5.03% unchanged; top movers MSTR +7.3%, GNRC +6.4%, TPR +5.5%, AXON +4.5%, COIN +3.6%; Bitcoin +5.6% to ~$49,470 within ~$500 of $50K",
+      "org": "US Equity Markets",
+      "date": "2026-12-24",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+      "summary": "Half-day Christmas Eve session (1:00 PM ET close) extends Wednesday's trade-truce rally. Dow +0.86% to ~50,538.62, S&P 500 +0.71% to ~7,431.10, Nasdaq +0.63% to ~25,187.15. VIX -4.27% to ~15.01. MSTR +7.3%, GNRC +6.4%, TPR +5.5% lead gainers on thin volume as Bitcoin tops $49K.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX"
+      ],
+      "metrics": {
+        "Dow Jones": "+0.86% to ~50,538.62 (+432.16 pts)",
+        "S&P 500": "+0.71% to ~7,431.10 (+52.66 pts)",
+        "Nasdaq Composite": "+0.63% to ~25,187.15 (+158.19 pts)",
+        "Russell 2000": "+0.57% to ~2,704.09 (+15.31 pts)",
+        "VIX": "15.01 (-4.27%)",
+        "10Y yield": "~5.03% unchanged",
+        "Session hours": "9:30 AM–1:00 PM ET (equities), 2:00 PM ET (bonds)"
+      },
+      "importance": "major",
+      "tags": [
+        "us-equities",
+        "christmas-eve",
+        "santa-claus-rally",
+        "half-day-session",
+        "sp500",
+        "nasdaq",
+        "dow",
+        "us-china-truce",
+        "trade-truce-extension",
+        "vix",
+        "coin",
+        "mstr"
+      ],
+      "explainer": {
+        "tagline": "US stocks close an abbreviated Christmas Eve session higher as the trade-truce rally and Santa Claus window kick in.",
+        "whatIsIt": "The NYSE and Nasdaq closed at 1:00 PM ET on Thursday December 24 2026 for the Christmas holiday — a half-day session — with all four major US indexes finishing higher. The Dow added ~0.86% to ~50,538.62, S&P 500 +0.71% to ~7,431.10, Nasdaq Composite +0.63% to ~25,187.15, Russell 2000 +0.57% to ~2,704.09. Markets are closed Friday Dec 25 for Christmas Day.",
+        "howItWorks": "The gains extend Wednesday's late rally on the US-China Busan trade-truce six-month extension announced minutes before the Dec 23 close. VIX fell -4.27% to ~15.01 on thin pre-holiday volume. 10-year Treasury yield held near 5.03%. Top S&P 500 gainers: Strategy (MSTR) +7.3%, Generac (GNRC) +6.4%, Tapestry (TPR) +5.5%, Axon (AXON) +4.5%, Las Vegas Sands (LVS) +4.3%, Coinbase (COIN) +3.6%. Laggards included Teradyne (TER) -2.2%, Corning (GLW) -1.6%, Applied Materials (AMAT) -1.4%, Intel (INTC) -1.4%. Bitcoin rose ~5.6% to ~$49,470 — within ~$500 of $50K — helping drag crypto-proxy equities higher.",
+        "whyItMatters": "Thursday begins the seven-session 'Santa Claus rally' window (last five trading days of the year plus first two of January) that historically favors upside. Dow has now notched a ninth up day in December and closed back above the 50,000 level for a second straight session. The S&P 500 remains ~5% below its all-time high, and Nasdaq Composite remains in correction (~9% below ATH), so the move extends a recovery rather than printing fresh records. Trump has not yet acted on S.6088 (the chip-export bill), keeping that overhang in play into year-end.",
+        "forWho": "US equity traders, index watchers, year-end positioning desks",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/a73aab5cb1b2ed68b2f4536809c563e4de12ce073059479e174ee5e121f2be24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3ac704f8-bc7d-4c4a-8d10-fd1f78bf6160",
+        "alt": "Wall Street traders at the NYSE floor during the Christmas Eve 2026 half-day session",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "Yahoo Finance Live",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        },
+        {
+          "label": "Yahoo Markets Recap",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424751.html"
+        },
+        {
+          "label": "24/7 Wall St. Recap",
+          "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+        },
+        {
+          "label": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+        },
+        {
+          "label": "NYSE Holiday Calendar",
+          "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks close an abbreviated Christmas Eve session higher — Dow +0.86% to ~50,539, S&P 500 +0.71% to ~7,431, VIX back under 15",
+        "body": "Half-day Christmas Eve session (1:00 PM ET close). All four major US indexes finished green on thin pre-holiday volume.\n\n* Dow +0.86% to ~50,538.62 (+432 pts) — back-to-back closes above 50K\n* S&P 500 +0.71% to ~7,431.10\n* Nasdaq Composite +0.63% to ~25,187.15\n* Russell 2000 +0.57% to ~2,704.09\n* VIX -4.27% to ~15.01\n* 10Y Treasury yield ~5.03% unchanged\n\nWhat drove the tape:\n\n1. **Trade-truce afterglow** — Wednesday's late Bessent/Greer joint statement extending the US-China Busan Agreement six months to July 10 2027 kept risk bid into the close.\n2. **Santa Claus rally window opens** — last five trading days of the year plus first two of January; historically positive bias, especially with light volume.\n3. **Bitcoin pop** — BTC +~5.6% to ~$49,470 (within ~$500 of $50K) lifted crypto-proxies: MSTR +7.3%, COIN +3.6%.\n\nTop S&P 500 gainers: GNRC +6.4%, TPR +5.5%, AXON +4.5%, LVS +4.3%. Laggards: TER -2.2%, GLW -1.6%, AMAT -1.4%, INTC -1.4%.\n\nStill in play: Trump has not yet acted on S.6088 (chip-export bill). S&P remains ~5% below its all-time high; Nasdaq Comp still in correction.\n\nNext catalysts: Markets closed Fri Dec 25 for Christmas. Monday Dec 28 resume; Jan 26-27 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-24-2026-santa-rally-half-day](https://stock-tldr.xyz/releases/us-stocks-dec-24-2026-santa-rally-half-day)"
+      },
+      "publishDate": "2026-12-24T18:07:23.789Z"
+    },
+    {
+      "id": "btc-eth-christmas-eve-50k-approach-dec-24-2026",
+      "categories": [
+        "crypto",
+        "mover"
+      ],
+      "title": "Bitcoin (BTC-USD) +5.8% to ~$49,154 and Ether +5.4% to ~$1,574 on Thu Dec 24 2026 — BTC intraday high ~$49,838 within ~$200 of $50K; total crypto market cap +5.3% to $1.79T; BTC dominance 55.4%; CMC Fear & Greed 11 ('extreme fear'); spot BTC ETFs +$19.8M Wed Dec 23 after two-session $294M outflow; Deribit Christmas options (~$11.6B notional) expire Fri at 08:00 UTC",
+      "org": "Crypto markets",
+      "date": "2026-12-24",
+      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+      "summary": "BTC +5.8% to ~$49,154 on Thu Dec 24 2026, intraday high ~$49,838 — within ~$200 of $50,000. ETH +5.4% to ~$1,574. Total crypto market cap +5.3% to $1.79T; BTC dominance 55.4%. CMC Fear & Greed still at 11 ('extreme fear'). Spot BTC ETFs +$19.8M Wed after $294M of two-session outflows. Deribit's ~$11.6B Christmas options expire Friday.",
+      "tickers": [
+        "BTC-USD",
+        "ETH-USD"
+      ],
+      "metrics": {
+        "BTC": "$49,154 (+5.8% 24h, +8.1% 7d)",
+        "BTC intraday high": "~$49,838",
+        "ETH": "$1,574 (+5.4% 24h, +7.5% 7d)",
+        "Total crypto market cap": "$1.79T (+5.3% 24h)",
+        "BTC dominance": "55.4%",
+        "CMC Fear & Greed": "11 (extreme fear)",
+        "Spot BTC ETF flow (Wed)": "+$19.8M",
+        "Spot ETH ETF flow": "-$13.7M",
+        "Deribit Christmas options expiry": "~$11.6B notional, Fri 08:00 UTC"
+      },
+      "importance": "major",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "btc",
+        "eth",
+        "christmas-eve",
+        "santa-claus-rally",
+        "options-expiry",
+        "deribit",
+        "spot-btc-etf",
+        "extreme-fear",
+        "crypto-rally"
+      ],
+      "explainer": {
+        "tagline": "Bitcoin pops ~6% to ~$49,150 on Christmas Eve, intraday high of ~$49,838 lands within ~$200 of the $50K handle.",
+        "whatIsIt": "Bitcoin (BTC-USD) rallied ~5.8% in 24 hours to ~$49,154 on Thu Dec 24 2026, with an intraday high of ~$49,838 — within ~$200 of the $50,000 level it last broke on Dec 11. Ether (ETH-USD) climbed ~5.4% to ~$1,574. The move came against a backdrop of thin pre-holiday liquidity and ahead of Deribit's Christmas options expiry.",
+        "howItWorks": "Per CoinMarketCap, total crypto market cap rose ~5.3% to $1.79T on the move; BTC dominance climbed 0.6 points to 55.4%. The CMC Fear & Greed Index rose 3 points to 11 but still reads 'extreme fear'. Spot Bitcoin ETFs took in $19.8M on Wed Dec 23 (SoSoValue), their first net-positive session after two days of outflows totaling $294.1M. Spot Ether ETFs saw -$13.7M. Deribit's Christmas options expiry (~$11.6B notional) prints Friday 08:00 UTC; Wintermute flagged $51,600 as the level BTC would need to clear with sustained spot flows to turn positive. The 'kimchi premium' narrowed to a 0.96% average Dec 17-23 from 4.81% on Dec 4 (CryptoQuant). Top-20 moves: PUMP +18.6%, WLFI +6.0%.",
+        "whyItMatters": "The bounce off the Dec 16 $42,450 weekly low has now carried BTC up ~16% in eight sessions, but open interest, ETF flows, and the still-negative Fear & Greed read suggest the move is partly short covering and seasonal thin-tape positioning rather than fresh demand. The $50,000 round number — last broken on the way down Dec 11 — sits as the next liquidation and technical pivot. Crypto-proxy equities moved with it: MSTR +7.3% and COIN +3.6% on Thursday's half-day US session.",
+        "forWho": "crypto traders, BTC options desks, spot ETF flow watchers",
+        "tryIt": "https://www.coindesk.com/price/bitcoin"
+      },
+      "image": {
+        "url": "https://academy-public.coinmarketcap.com/optimized-uploads/4227ef5f8b4344d889b03ecf5dffda06.jpg",
+        "alt": "Bitcoin price chart showing Dec 24 2026 rally toward $50,000",
+        "fit": "cover"
+      },
+      "links": [
+        {
+          "label": "CoinMarketCap Daily",
+          "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026"
+        },
+        {
+          "label": "Fortune Price Report",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026/"
+        },
+        {
+          "label": "Crypto.news Daily",
+          "url": "https://crypto.news/crypto-prices-today-dec-24-btc-eth-bnb-trx-remain-muted-ahead-of-us-jobless-data-and-28b-options-expiry/"
+        },
+        {
+          "label": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+        }
+      ],
+      "reddit": {
+        "title": "Bitcoin +~5.8% to ~$49,154 on Christmas Eve, intraday high ~$49,838 — within ~$200 of $50K",
+        "body": "Bitcoin ripped on a thin-tape Christmas Eve session, running up to within $200 of the $50,000 mark.\n\n* BTC +5.8% in 24h to ~$49,154 (intraday high ~$49,838)\n* ETH +5.4% to ~$1,574\n* Total crypto market cap +5.3% to $1.79T\n* BTC dominance +0.6pt to 55.4%\n* CMC Fear & Greed 11 (still 'extreme fear')\n* Spot BTC ETFs +$19.8M on Wed Dec 23 (SoSoValue), first inflow after $294.1M of two-session outflows\n* Spot ETH ETFs -$13.7M\n\nTwo things to note about the tape:\n\n1. **Short covering + options positioning** — Deribit's Christmas options (~$11.6B notional) expire Fri 08:00 UTC. Wintermute flagged $51,600 as the level BTC needs to clear with sustained spot flows before the bias flips positive.\n2. **Spot ETF flows just turned** — Wed Dec 23's +$19.8M breaks a 2-day outflow streak, but it is tiny versus the ~$1B+ pulled across prior weeks. Sentiment is still 'extreme fear' despite the +16% eight-session recovery off Dec 16's $42,450 low.\n\nTop-20 mover: PUMP +18.6%, WLFI +6.0%. Crypto-proxy equities joined the party: MSTR +7.3%, COIN +3.6% on US half-day session.\n\nFull breakdown: [https://stock-tldr.xyz/releases/btc-eth-christmas-eve-50k-approach-dec-24-2026](https://stock-tldr.xyz/releases/btc-eth-christmas-eve-50k-approach-dec-24-2026)"
+      },
+      "publishDate": "2026-12-24T18:07:23.789Z"
+    },
     {
       "id": "us-stocks-dec-23-dow-50k-trade-truce-2026",
       "categories": [
