@@ -18641,6 +18641,27 @@
         "earnings",
         "filings"
       ]
+    },
+    {
+      "id": "sweep-20261225t180222z",
+      "timestamp": "2026-12-25T18:02:22.549Z",
+      "source": "github-actions-sweep",
+      "summary": "Christmas Day 2026 sweep: US stock and bond markets closed (SIFMA holiday close), no economic data prints, no earnings. Scanned crypto (BTC tested $50K after the Deribit ~$9B Christmas options expiry at 08:00 UTC, but that is a semantic continuation of the existing Dec 24 'btc-eth-christmas-eve-50k-approach-dec-24-2026' item which already names the pending expiry; 24h move ~+3%, thin holiday coverage — drop per hard rule 3). Scanned EDGAR/Fed/Treasury/BLS, BOJ (Dec 2026 Summary of Opinions not yet posted; next release expected late Dec/early Jan), M&A wires, and major analyst feeds — nothing net-new clearing the inclusion bar with a Dec 23–25 date that is not already in the feed. Empty sweep is success.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "crypto",
+        "macro",
+        "earnings",
+        "mna",
+        "rates"
+      ]
     }
   ]
 }
