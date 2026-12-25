@@ -18620,6 +18620,27 @@
         "macro",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20261225t034348z",
+      "timestamp": "2026-12-25T03:43:48.759Z",
+      "source": "github-actions-sweep",
+      "summary": "Christmas Day sweep (2026-12-25 03:40 UTC): US markets closed, BLS/BEA no releases, Europe mostly closed, Asia on light holiday session. Scanned CoinDesk, CoinMarketCap, The Block, Decrypt, CNBC, Bloomberg, Investing.com, EDGAR current filings, Fed pressreleases index, BLS calendar. Crypto effectively flat from the already-ingested Dec 24 close (BTC ~$49,307 / ETH ~$1,563); only fresh Dec 25 items were year-end retrospective pieces and a Nikkei -0.43% mid-session note that falls below the macro/index 0.5% threshold. No qualifying new items.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "crypto",
+        "macro",
+        "earnings",
+        "filings"
+      ]
     }
   ]
 }
