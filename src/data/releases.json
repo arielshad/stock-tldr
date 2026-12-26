@@ -1,8 +1,86 @@
 {
-  "generatedAt": "2026-12-26T03:44:03.708Z",
+  "generatedAt": "2026-12-26T17:09:13.508Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "softbank-sb-energy-ipo-pause-dec-25-2026",
+      "categories": [
+        "ipo",
+        "rumor"
+      ],
+      "title": "SoftBank reportedly pauses SB Energy IPO — Bloomberg scoop Fri Dec 25 2026 puts $500B Ohio OpenAI campus funding and Nvidia's up-to-$105B credit backstop on hold",
+      "org": "Bloomberg",
+      "date": "2026-12-25",
+      "url": "https://infraday.com/2026/12/25/softbank-sb-energy-ipo-pause-ohio-ai-campus/",
+      "summary": "Bloomberg reports SoftBank has put the planned IPO of US data-center unit SB Energy on hold; listing was to raise $5–7B at ~$50–60B valuation to fund the 8GW Piketon, Ohio campus leased to OpenAI for 20yrs.",
+      "tags": [
+        "ipo",
+        "softbank",
+        "sb-energy",
+        "ai-capex",
+        "data-center",
+        "openai",
+        "nvda-backstop",
+        "piketon",
+        "ohio",
+        "ports-pike",
+        "bloomberg-scoop",
+        "9984"
+      ],
+      "importance": "rumor",
+      "tickers": [
+        "9984.T",
+        "SFTBY",
+        "NVDA"
+      ],
+      "metrics": {
+        "IPO raise target": "$5–7B",
+        "SB Energy valuation": "$50–60B",
+        "Ohio campus TPV": "$500B",
+        "OpenAI lease (20y)": "$430B / 17 buildings / 8GW",
+        "Nvidia credit backstop": "up to $105B (first 9 buildings, ~4.25GW)",
+        "SB Energy capex plan": "~$176B total; 90% debt / 10% equity",
+        "First phase online": "2028"
+      },
+      "explainer": {
+        "tagline": "Bloomberg says SoftBank paused the $5–7B SB Energy IPO that was meant to equity-fund its $500B Ohio AI campus for OpenAI.",
+        "whatIsIt": "Bloomberg reported Fri Dec 25 2026 that SoftBank has put the planned IPO of its US data-center developer SB Energy on hold, citing people familiar with the matter. SB Energy is building the PORTS-Pike Technology Campus near Piketon, Ohio — a roughly $500B project leased to an OpenAI affiliate under a 20-year agreement covering 17 buildings and about 8 gigawatts of IT capacity.",
+        "howItWorks": "Per Bloomberg, SB Energy had been targeting a $5–7B listing at a $50–60B valuation to anchor a 90% debt / 10% equity funding stack for a ~$176B buildout. The Nov 19 S-1 details Nvidia's up-to-$105B credit backstop across the first nine buildings (~4.25GW), with each guarantee kicking in only once the building and power infrastructure are financed, completed, and commissioned. SoftBank declined to comment; an SB Energy executive said the company still plans to go public when market conditions improve.",
+        "whyItMatters": "The pause pulls the near-term equity slice out of the biggest single disclosed AI data-center commitment, delays activation of Nvidia's $105B credit cap, and sharpens scrutiny of how the Ohio buildout gets financed through 2027. SB Energy still says first-phase commissioning is on track for 2028, and SoftBank is weighing an expanded Malaysia campus as contingency capacity. The scoop landed on Christmas Day with US stock markets closed; SoftBank (9984.T) and Nvidia (NVDA) reaction is held over to the Monday Dec 28 open.",
+        "forWho": "AI capex watchers, SoftBank/Nvidia holders, Japanese equity desks",
+        "tryIt": "https://finance.yahoo.com/quote/SFTBY"
+      },
+      "image": {
+        "url": "https://i0.wp.com/infraday.com/wp-content/uploads/2026/12/portsmouth-site-sb-energy-groundbreaking-2026-03-20.jpg?w=1200&ssl=1",
+        "alt": "SB Energy's PORTS-Pike Technology Campus site in Piketon, Ohio at groundbreaking",
+        "fit": "cover",
+        "credit": "Infraday / SB Energy"
+      },
+      "links": [
+        {
+          "label": "Infraday — SB Energy IPO Pause",
+          "url": "https://infraday.com/2026/12/25/softbank-sb-energy-ipo-pause-ohio-ai-campus/"
+        },
+        {
+          "label": "TradingView — Bloomberg Report",
+          "url": "https://www.tradingview.com/news/seekingalpha:b537c948e094b:0-softbank-s-500b-ohio-data-center-bet-tested-by-unit-ipo-pause-bloomberg/"
+        },
+        {
+          "label": "Dealroom — IPO Pause Coverage",
+          "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/"
+        },
+        {
+          "label": "SFTBY Ticker Page",
+          "url": "https://finance.yahoo.com/quote/SFTBY"
+        }
+      ],
+      "reddit": {
+        "title": "SoftBank reportedly pauses SB Energy IPO — Bloomberg says $5–7B listing on hold; $500B Ohio OpenAI campus and Nvidia's up-to-$105B credit backstop held up",
+        "body": "Bloomberg dropped a Christmas Day scoop on Fri Dec 25 2026: SoftBank has put the planned IPO of its US data center unit SB Energy on hold, citing people familiar with the matter.\n\n* IPO target was $5–7B at a $50–60B SB Energy valuation\n* Proceeds were the equity slice of a ~$176B contracted buildout funded ~90% with debt\n* The campus — PORTS-Pike Technology Campus in Piketon, Ohio — is pegged near $500B total value\n* OpenAI affiliate signed a 20-year, $430B lease across 17 buildings and ~8GW of IT capacity\n* Nvidia's up-to-$105B credit backstop (first 9 buildings, ~4.25GW) is contingent on each building being financed, built and commissioned\n\nWhy it matters:\n\n1. **Equity gap** — Pausing the IPO removes the near-term equity cushion under the biggest disclosed single AI data-center commitment ever.\n2. **Nvidia backstop in limbo** — The $105B credit cap only activates building-by-building; a funding delay pushes those guarantees further out.\n3. **Contingency in play** — Bloomberg says SoftBank is weighing an expanded Malaysia campus as a fallback if Ohio slips.\n\nFirst phase is still targeted for 2028, and SoftBank declined to comment. US markets were closed Fri, so SoftBank (9984.T / SFTBY) and Nvidia (NVDA) reaction waits for the Mon Dec 28 open.\n\nNext catalysts: Mon Dec 28 Tokyo and NY opens; USACE PORTS-Pike environmental/permit decision targeted Jan 29 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/softbank-sb-energy-ipo-pause-dec-25-2026](https://stock-tldr.xyz/releases/softbank-sb-energy-ipo-pause-dec-25-2026)"
+      },
+      "publishDate": "2026-12-26T17:09:13.508Z"
+    },
     {
       "id": "btc-50k-breakout-christmas-dec-25-2026",
       "categories": [

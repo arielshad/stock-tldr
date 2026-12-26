@@ -18696,6 +18696,39 @@
         "mna",
         "macro"
       ]
+    },
+    {
+      "id": "sweep-20261226t170913z",
+      "timestamp": "2026-12-26T17:09:13.508Z",
+      "source": "github-actions-sweep",
+      "summary": "One Bloomberg Christmas Day scoop added: SoftBank reportedly paused the planned $5–7B SB Energy IPO at a $50–60B valuation, which was to anchor equity funding for its ~$176B Piketon, Ohio AI data-center buildout (leased 20y to OpenAI) and condition activation of Nvidia's up-to-$105B credit backstop. Holiday tape otherwise thin — Dec 25/26 crypto moves (BTC above $50K, COIN deposit-bug exploit) already in feed.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "softbank-sb-energy-ipo-pause-dec-25-2026",
+          "title": "SoftBank reportedly pauses SB Energy IPO — Bloomberg scoop Fri Dec 25 2026 puts $500B Ohio OpenAI campus funding and Nvidia's up-to-$105B credit backstop on hold",
+          "category": "ipo",
+          "note": "Bloomberg scoop Fri Dec 25 2026 on paused $5–7B SB Energy IPO; material for SoftBank, Nvidia's $105B credit backstop, and the $500B Ohio OpenAI data-center buildout."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "ipo",
+        "rumor",
+        "mna",
+        "earnings",
+        "macro",
+        "mover",
+        "crypto",
+        "commodity",
+        "rates",
+        "fx"
+      ]
     }
   ]
 }
