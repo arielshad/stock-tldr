@@ -1,8 +1,161 @@
 {
-  "generatedAt": "2026-12-25T18:02:22.549Z",
+  "generatedAt": "2026-12-26T03:44:03.708Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "btc-50k-breakout-christmas-dec-25-2026",
+      "categories": [
+        "crypto",
+        "mover"
+      ],
+      "title": "Bitcoin breaks $50,000 on Christmas Day Fri Dec 25 2026 — BTC-USD ~+5% 24h to intraday high ~$50,632.88 (per CoinGecko), two-week high above $50,600 (per CoinDesk); CoinDesk 20 Index +2.5% since midnight UTC tracking 3rd straight weekly gain; ETH ~$1,572.55 (+3%), ZEC +15% to >$800, XRP/SOL +4%, HYPE/BNB +3%; thin holiday tape with US traditional markets closed",
+      "org": "Crypto markets",
+      "date": "2026-12-25",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/",
+      "summary": "Bitcoin pierced $50,000 on Fri Dec 25 2026 for the first time since Dec 11, with an intraday high of ~$50,632.88 per CoinGecko on a thin-tape holiday session. ETH ~$1,572.55, ZEC +15% to >$800, XRP/SOL +4%. Trigger per CoinDesk: Anthropic-published AI research notes on Bitcoin's proposed post-quantum upgrade.",
+      "tickers": [
+        "BTC-USD",
+        "ETH-USD"
+      ],
+      "metrics": {
+        "BTC 24h high": "~$50,632.88 (CoinGecko)",
+        "BTC per CoinDesk": "above $50,600 — two-week high",
+        "BTC 24h change": "~+5% (CoinDesk)",
+        "CoinDesk 20 Index": "+2.5% since midnight UTC",
+        "ETH": "$1,572.55 (+~3%)",
+        "ZEC": "+15% to >$800 (+22% 7d)",
+        "XRP / SOL": "+~4%",
+        "HYPE / BNB": "+~3%"
+      },
+      "importance": "major",
+      "tags": [
+        "bitcoin",
+        "btc",
+        "50k",
+        "breakout",
+        "christmas-rally",
+        "crypto-rally",
+        "coindesk-20",
+        "ethereum",
+        "zcash",
+        "post-quantum",
+        "options-expiry",
+        "dec-25-2026"
+      ],
+      "explainer": {
+        "tagline": "Bitcoin crosses $50,000 on Christmas Day for the first time since Dec 11, tagging a 24h high ~$50,632 in a thin holiday tape.",
+        "whatIsIt": "Bitcoin (BTC-USD) traded above $50,000 on Fri Dec 25 2026 for the first time since Dec 11 — CoinGecko shows a 24-hour high of $50,632.88 with BTC pulling back to ~$49,461. CoinDesk's Dec 25 update reports BTC up almost 5% over 24 hours to a two-week high above $50,600. The CoinDesk 20 Index is +2.5% since midnight UTC and is tracking a third straight weekly gain, its first since Oct 4. Most U.S. traditional markets were closed Friday for Christmas, leaving crypto trading on holiday-thin volume.",
+        "howItWorks": "Per CoinDesk, Anthropic published AI research notes authored by its Claude model starting Tuesday Dec 23 reviewing a proposed Bitcoin post-quantum upgrade; the notes flagged a couple of flaws but judged the backup cryptography sound, which helped push BTC above $48,000 within hours. Alongside the BTC move: Zcash (ZEC) +15% to over $800 (+~22% 7d) with the research calling ZEC's cryptography 'perhaps the most sophisticated cryptography ever deployed'; XRP and SOL +4%; ETH, BNB and HYPE +3%; ETH listed at $1,572.55. A large batch of bitcoin options expires Friday, adding to thin-holiday price action. Earlier in December, AI-related encryption warnings had pushed BTC to a near-three-year low.",
+        "whyItMatters": "The $50,000 round number was last breached on the way down Dec 11 and sits as the key liquidation and technical pivot into year-end. Today's push above it comes on light holiday volume rather than fresh ETF demand — the previous session (Thu Dec 24) saw spot BTC ETFs take in only $19.8M. The catalyst mix (AI research on post-quantum crypto plus thin-tape options expiry) argues for continued sensitivity to sustained spot flows rather than a durable regime change. Crypto-proxy equities will be watched for Monday Dec 28's reopen: MSTR, COIN and MARA all closed Thursday with gains.",
+        "forWho": "crypto traders, spot BTC ETF flow watchers, BTC options desks",
+        "tryIt": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      "image": {
+        "url": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/09132635/library-bitcoin-climbs-back-above-51-000-kalshi-reports.png",
+        "alt": "Bitcoin price chart showing rally above $50,000 on Dec 25 2026",
+        "fit": "cover",
+        "credit": "Crypto Briefing"
+      },
+      "links": [
+        {
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+        },
+        {
+          "label": "CoinGecko BTC Price",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "label": "BTC Chart",
+          "url": "https://finance.yahoo.com/quote/BTC-USD"
+        },
+        {
+          "label": "Yahoo Finance BTC",
+          "url": "https://finance.yahoo.com/markets/crypto/"
+        }
+      ],
+      "reddit": {
+        "title": "Bitcoin breaks $50,000 on Christmas Day — intraday high ~$50,632, first cross since Dec 11, on thin holiday tape",
+        "body": "Bitcoin pierced $50,000 on Fri Dec 25 2026 — the first cross since Dec 11 — in a thin crypto-only session while U.S. traditional markets were closed for Christmas.\n\n* BTC 24h high ~$50,632.88 (CoinGecko); current ~$49,461\n* CoinDesk: BTC +~5% 24h to a two-week high above $50,600\n* CoinDesk 20 Index +2.5% since midnight UTC — on track for a 3rd straight weekly gain, first since Oct 4\n* ETH $1,572.55 (+~3%)\n* ZEC +15% to >$800 (+~22% 7d)\n* XRP / SOL +~4%; HYPE / BNB +~3%\n\nTwo things set the tape:\n\n1. **Anthropic AI research on Bitcoin post-quantum upgrade** — CoinDesk reports Claude-authored notes starting Tue Dec 23 reviewed the proposed BTC post-quantum changes; the notes flagged minor flaws but judged the backup cryptography sound, which helped push BTC above $48K within hours. Earlier December AI-crypto warnings had pushed BTC to a near-three-year low.\n2. **Holiday options expiry** — a large bitcoin options batch expires Friday on light volume, amplifying moves around the $50K pivot.\n\nSpot BTC ETF flows: the prior session (Thu Dec 24) saw just +$19.8M after two days of outflows totaling $294M.\n\nNext catalysts: Mon Dec 28 reopen for crypto-proxy equities (MSTR, COIN, MARA); Jan 26-27 FOMC.\n\nFull breakdown: [https://stock-tldr.xyz/releases/btc-50k-breakout-christmas-dec-25-2026](https://stock-tldr.xyz/releases/btc-50k-breakout-christmas-dec-25-2026)"
+      },
+      "publishDate": "2026-12-26T03:44:03.708Z"
+    },
+    {
+      "id": "coin-80m-deposit-bug-exploit-dec-25-2026",
+      "categories": [
+        "crypto",
+        "regulatory"
+      ],
+      "title": "Coinbase (COIN) deposit-processing bug exploited Christmas morning Fri Dec 25 2026 — CSO Jeff Lunglhofer and Coinbase Support disclose 'small amount of our corporate cash' taken; on-chain trackers estimate ~$80M (Lookonchain $86M) in mostly USDC plus cbBTC swapped to ETH/DAI; bug patched, no customer funds or systems accessed; COIN last close $101.72 (markets closed Fri, reopen Mon Dec 28)",
+      "org": "Coinbase",
+      "date": "2026-12-25",
+      "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/",
+      "summary": "Coinbase disclosed on Fri Dec 25 2026 that an attacker exploited a deposit-processing bug and took 'a small amount of our corporate cash'. On-chain trackers estimate ~$80M (Lookonchain $86M), mostly USDC and some cbBTC swapped to ETH and DAI. Bug patched. Coinbase says no customer funds or systems were accessed. COIN last traded $101.72 Thu; U.S. markets closed Fri for Christmas.",
+      "tickers": [
+        "COIN"
+      ],
+      "metrics": {
+        "Est. amount (CoinDesk)": "~$80M",
+        "Est. amount (Lookonchain)": "$86M",
+        "Assets taken": "mostly USDC + some cbBTC → swapped to ETH + DAI",
+        "COIN last close": "$101.72 (Thu Dec 24, +3.6%)",
+        "Customer funds affected": "None, per Coinbase",
+        "Systems accessed": "None, per Coinbase",
+        "Disclosure time (ET)": "~7:10 AM support post; 8:06 AM Lunglhofer X"
+      },
+      "importance": "notable",
+      "tags": [
+        "coinbase",
+        "coin",
+        "exploit",
+        "deposit-bug",
+        "corporate-cash",
+        "usdc",
+        "cbbtc",
+        "lookonchain",
+        "security",
+        "crypto-exchange",
+        "dec-25-2026"
+      ],
+      "explainer": {
+        "tagline": "Coinbase CSO says a deposit-processing bug let an attacker take 'a small amount' of corporate cash Christmas morning; trackers peg the loss near $80M.",
+        "whatIsIt": "Coinbase (NASDAQ: COIN) disclosed on Fri Dec 25 2026 that an attacker exploited a bug in its deposit-processing to take corporate cash. Chief Security Officer Jeff Lunglhofer posted on X at ~8:06 AM ET that the company 'detected a deposit processing bug earlier this morning' and that it had been used 'to take a small amount of our corporate cash'. A Coinbase Support post at ~7:10 AM ET said the bug has been patched, no Coinbase systems or accounts were accessed, and no customer funds or corporate operations were affected.",
+        "howItWorks": "Coinbase did not publish a dollar figure. CoinDesk, citing analyst Mlm Onchain, says trackers put the amount taken at about $80M; Lookonchain estimated $86M. The stolen funds were mostly USDC plus some cbBTC and were swapped on-chain into ether and DAI. Coinbase said it is pursuing the responsible parties and working to recover funds. The incident is separate from a Dec 18 disclosure that a 'small group of users' had some data stolen in another event with no funds impacted.",
+        "whyItMatters": "The direct hit is small vs. Coinbase's balance sheet, and customer wallets are reported safe, so the security-story tail risk is operational rather than solvency. The real test is Monday Dec 28, when COIN resumes trading after a +3.6% Thursday close at $101.72; peer sentiment matters because this lands at the start of a reporting-season window and weeks before a Bitcoin security upgrade cycle. Watch for regulator statements (SEC, CFTC) and for any confirmation of the $80M-$86M tracker figures from Coinbase itself.",
+        "forWho": "COIN shareholders, crypto exchange risk desks, on-chain security analysts",
+        "tryIt": "https://finance.yahoo.com/quote/COIN"
+      },
+      "image": {
+        "url": "https://api.stockanalysis.com/api/assets/photo/social/e3a54167-db6e-46fb-9d1d-0506e0412efa.jpg",
+        "alt": "Coinbase (COIN) deposit bug exploit Christmas Day 2026",
+        "fit": "cover",
+        "credit": "StockAnalysis.com"
+      },
+      "links": [
+        {
+          "label": "StockAnalysis.com",
+          "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
+        },
+        {
+          "label": "CoinPaper Coverage",
+          "url": "https://coinpaper.com/41274/coinbase-hit-by-reported-80-m-exploit-weeks-before-bitcoin-security-upgrade"
+        },
+        {
+          "label": "COIN Chart",
+          "url": "https://finance.yahoo.com/quote/COIN"
+        },
+        {
+          "label": "Coinbase IR",
+          "url": "https://investor.coinbase.com/financials/sec-filings/default.aspx"
+        }
+      ],
+      "reddit": {
+        "title": "Coinbase says a deposit bug let an attacker take 'a small amount' of corporate cash Christmas morning — trackers peg it at ~$80M (Lookonchain $86M)",
+        "body": "Coinbase disclosed on Fri Dec 25 2026 that an attacker exploited a bug in its deposit processing and took some corporate cash. Coinbase did not give a figure; on-chain trackers did.\n\n* CSO Jeff Lunglhofer on X (~8:06 AM ET): 'detected a deposit processing bug earlier this morning' used to take 'a small amount of our corporate cash'\n* Coinbase Support (~7:10 AM ET): bug patched, no systems or accounts accessed, no customer funds or corporate operations affected\n* CoinDesk / Mlm Onchain estimate: ~$80M\n* Lookonchain estimate: $86M\n* Assets: mostly USDC + some cbBTC → swapped on-chain to ETH and DAI\n* COIN last close: $101.72 (Thu +3.6%); U.S. markets closed Fri for Christmas — reopens Mon Dec 28\n\nTwo things to flag:\n\n1. **Coinbase's framing vs. trackers' numbers** — Coinbase stops at 'a small amount' with no figure. On-chain trackers show $80M-$86M. Expect clarification before Monday's open.\n2. **Second incident this month** — Coinbase also disclosed on Dec 18 that a small group of users had some data stolen in a separate event with no funds impacted.\n\nNext catalysts: Monday Dec 28 COIN reopen; any SEC or CFTC statement; any Coinbase 8-K / dollar figure confirmation.\n\nFull breakdown: [https://stock-tldr.xyz/releases/coin-80m-deposit-bug-exploit-dec-25-2026](https://stock-tldr.xyz/releases/coin-80m-deposit-bug-exploit-dec-25-2026)"
+      },
+      "publishDate": "2026-12-26T03:44:03.708Z"
+    },
     {
       "id": "us-stocks-dec-24-2026-santa-rally-half-day",
       "categories": [

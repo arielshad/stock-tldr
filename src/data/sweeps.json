@@ -18662,6 +18662,40 @@
         "mna",
         "rates"
       ]
+    },
+    {
+      "id": "sweep-20261226t034403z",
+      "timestamp": "2026-12-26T03:44:03.708Z",
+      "source": "github-actions-sweep",
+      "summary": "Thin Christmas tape. Two items from Fri Dec 25 2026: BTC breaks $50,000 for the first time since Dec 11 on a holiday-thin session (Anthropic post-quantum AI research + options expiry); Coinbase disclosed a deposit-processing bug exploit with trackers pegging the loss near $80M-$86M (Coinbase says customer funds untouched).",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "btc-50k-breakout-christmas-dec-25-2026",
+          "title": "Bitcoin breaks $50,000 on Christmas Day Fri Dec 25 2026 — BTC-USD ~+5% 24h to intraday high ~$50,632.88 (per CoinGecko), two-week high above $50,600 (per CoinDesk); CoinDesk 20 Index +2.5% since midnight UTC tracking 3rd straight weekly gain; ETH ~$1,572.55 (+3%), ZEC +15% to >$800, XRP/SOL +4%, HYPE/BNB +3%; thin holiday tape with US traditional markets closed",
+          "category": "crypto",
+          "note": "First BTC $50K close/cross since Dec 11; distinct from the Dec 24 'approach within $200' entry — the Dec 25 story is the breakthrough itself plus the Anthropic-published AI research catalyst that CoinDesk ties to the move."
+        },
+        {
+          "id": "coin-80m-deposit-bug-exploit-dec-25-2026",
+          "title": "Coinbase (COIN) deposit-processing bug exploited Christmas morning Fri Dec 25 2026 — CSO Jeff Lunglhofer and Coinbase Support disclose 'small amount of our corporate cash' taken; on-chain trackers estimate ~$80M (Lookonchain $86M) in mostly USDC plus cbBTC swapped to ETH/DAI; bug patched, no customer funds or systems accessed; COIN last close $101.72 (markets closed Fri, reopen Mon Dec 28)",
+          "category": "crypto",
+          "note": "Coinbase CSO X post + support post confirm the bug; tracker figures ~$80M-$86M sourced via CoinDesk, StockAnalysis.com, and CoinPaper. Dedup-clean — no prior Coinbase-exploit item in the feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "crypto",
+        "regulatory",
+        "earnings",
+        "mna",
+        "macro"
+      ]
     }
   ]
 }
