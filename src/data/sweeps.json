@@ -18751,6 +18751,28 @@
         "article",
         "video"
       ]
+    },
+    {
+      "id": "sweep-20261227t174023z",
+      "timestamp": "2026-12-27T17:40:23.332Z",
+      "source": "github-actions-sweep",
+      "summary": "Quiet holiday weekend — US equity, bond, and commodity markets closed Fri Dec 25 (Christmas Day) through Sun Dec 27. Crypto drifted sideways (BTC ~$49.9k, ETH ~$1.6k on CoinDesk ticker Sat Dec 27), with Dec 25 Christmas Day BTC $50k breakout, Coinbase deposit-bug hack, and SoftBank SB Energy IPO pause already in the feed. Candidates considered and rejected: UAE Aryam Investment 1 donation of 49% WLFI stake to US charitable trust (WSJ broke Wed Dec 23 — out of 72h window), Microsoft agentic-attacker blog post citing $30 AI-compute campaign vs 25 financial firms (Dec 23 publication — out of 72h window), Russia-Ukraine 48h Christmas ceasefire planned expiration at 00:01 Moscow time Dec 26 (geopolitical, not independently market-moving; markets closed; next planned truces Dec 31–Jan 2 and Jan 6–8), Iran AEOI chief Eslami 'stronger than before' rhetoric (Dec 9 original, recycled), US Navy Cuba posture (CNN Dec 17 planning report, not fresh), 'first back-to-back Christmas declines since 2013' narrative (statistical observation, not an event). Empty sweep is success — no padding.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "macro",
+        "crypto",
+        "geopolitical",
+        "video",
+        "article"
+      ]
     }
   ]
 }
