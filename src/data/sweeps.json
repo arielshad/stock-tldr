@@ -18729,6 +18729,28 @@
         "rates",
         "fx"
       ]
+    },
+    {
+      "id": "sweep-20261227t031039z",
+      "timestamp": "2026-12-27T03:10:39.546Z",
+      "source": "github-actions-sweep",
+      "summary": "Zero-add sweep. Today is Saturday Dec 27 2026; US markets were closed Fri Dec 25 for Christmas and over the weekend. The 72h window (Dec 24-27) is dominated by events already in the feed — BTC $50,000 Christmas breakout, Coinbase ~$80M deposit-bug exploit, SoftBank SB Energy IPO pause (Bloomberg scoop), Dec 24 half-day Santa rally. Weekend crypto tape is thin (BTC -0.99% to $49,362, ETH -0.76% to $1,576 per CoinGecko / Motley Fool), no new catalysts. No qualifying M&A, filings, central-bank actions, tier-1 scoops, or fresh analyst calls found for Dec 26-27.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "macro",
+        "crypto",
+        "mna",
+        "article",
+        "video"
+      ]
     }
   ]
 }
