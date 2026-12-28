@@ -18773,6 +18773,36 @@
         "video",
         "article"
       ]
+    },
+    {
+      "id": "sweep-20261228t034551z",
+      "timestamp": "2026-12-28T03:45:51.522Z",
+      "source": "github-actions-sweep",
+      "summary": "Trump reverses on Sun Dec 27 2026 — says he won't sign the Export Controls Modernization Act of 2026 (S.6088) but will let it become law without his signature around Jan 1 2027; Asia chip stocks drop on the Mon Dec 28 open.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "trump-no-sign-chip-bill-dec-27-2026",
+          "title": "Trump reverses — says he 'will not sign' S.6088 chip export bill Sun Dec 27 2026 but lets Export Controls Modernization Act of 2026 become law unsigned around Jan 1 2027; Asia chip stocks lower Mon Dec 28 open",
+          "category": "regulatory",
+          "note": "Primary tier-1 confirmed story of the sweep window — Trump's Sun Dec 27 reversal on signing S.6088 locks the bill in as law on ~Jan 1 2027 and triggered a measured Asia chip stock drop on Mon Dec 28 open; distinct from the Dec 20 Senate pass and Dec 22 House-pass chip-rout items already in the feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "macro",
+        "sector",
+        "crypto",
+        "commodity",
+        "earnings",
+        "mna"
+      ]
     }
   ]
 }

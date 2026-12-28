@@ -1,8 +1,89 @@
 {
-  "generatedAt": "2026-12-27T17:40:23.332Z",
+  "generatedAt": "2026-12-28T03:45:51.522Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "trump-no-sign-chip-bill-dec-27-2026",
+      "categories": [
+        "regulatory",
+        "sector"
+      ],
+      "title": "Trump reverses — says he 'will not sign' S.6088 chip export bill Sun Dec 27 2026 but lets Export Controls Modernization Act of 2026 become law unsigned around Jan 1 2027; Asia chip stocks lower Mon Dec 28 open",
+      "org": "The White House",
+      "tickers": [
+        "NVDA",
+        "TSM"
+      ],
+      "date": "2026-12-27",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "summary": "Trump posted Sun Dec 27 that he will not sign the chip export bill because it is 'not necessary' and 'does serious damage to our relationship with China,' but will let it become law unsigned. Asia chip stocks fell Mon Dec 28 open.",
+      "tags": [
+        "regulatory",
+        "export-controls",
+        "export-controls-modernization-act",
+        "s-6088",
+        "chip-export-curbs",
+        "semis",
+        "ai-chips",
+        "nvda-blackwell",
+        "china",
+        "trade-truce",
+        "rare-earths",
+        "trump",
+        "truth-social"
+      ],
+      "importance": "major",
+      "metrics": {
+        "Nikkei 225 (open)": "-0.4% to ~60,009.59",
+        "Hang Seng (open)": "-1.0% to ~22,474.41",
+        "Kospi (open)": "-1.3% to ~5,177.59",
+        "USD/JPY": "~162.18 vs 161.80 Fri",
+        "House vote (Dec 21)": "331-0",
+        "Senate vote (Dec 20)": "unanimous consent"
+      },
+      "explainer": {
+        "tagline": "Trump Truth Social post on Sun Dec 27 says he won't sign S.6088 chip export bill but will let it become law unsigned around Jan 1.",
+        "whatIsIt": "On Sunday Dec 27 2026 afternoon, President Trump posted on Truth Social that he will not sign the Export Controls Modernization Act of 2026 (S.6088) — the bipartisan bill tightening US controls on advanced AI chip and chipmaking-equipment sales to China. He said he will allow the bill to 'move forward' without his signature. The bill was presented to the White House on Dec 21 after the Senate passed it by unanimous consent on Dec 20 and the House passed it 331-0 on Dec 21, so under Article I the bill becomes law without his signature on or about Jan 1 2027 if he neither signs nor vetoes within 10 days (Sundays excepted).",
+        "howItWorks": "Trump wrote that the legislation is 'not necessary' and 'does serious damage to our relationship with China,' and that it is 'bad and dangerous for our Country, and its National Security.' He had told reporters on Dec 24 that he would sign the bill after earlier publicly weighing a veto. The Export Controls Modernization Act of 2026 writes export curbs on the most advanced AI chips to China into statute, requires location-verification safeguards on exported chips, lifts maximum civil penalties for export-control violations to $1.2M or 4x the value of the transaction, requires congressional notification of certain China chip approvals, and includes a statutory ban on sales of Nvidia's Blackwell-class chips to China.",
+        "whyItMatters": "The outcome removes the tail-risk of a Trump veto that had helped chip stocks rally last week, locking in statutory China export restrictions on advanced AI chips that administrations can no longer unilaterally waive. Asia chip stocks opened lower on Mon Dec 28: Nikkei 225 -0.4% to ~60,009.59, Hang Seng -1.0% to ~22,474.41, Kospi -1.3% to ~5,177.59, with SK hynix, Samsung, Kioxia and TSMC leading losses per AFP; S&P 500 futures were down ~0.2-0.3% overnight. China's Commerce Ministry had already vowed 'resolute countermeasures' after the House vote and sources told Reuters Beijing is weighing broader rare-earth export curbs; the US-China Busan trade truce was extended to July 10 2027 last week and explicitly did not cover export controls.",
+        "forWho": "semiconductor investors, macro desks, China trade watchers",
+        "tryIt": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+      },
+      "image": {
+        "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg",
+        "alt": "President Trump at a White House event; he said on Dec 27 2026 he won't sign the chip export control bill but will let it become law",
+        "fit": "cover",
+        "credit": "Getty Images via CBS News"
+      },
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "label": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        },
+        {
+          "label": "AFP: Asia reaction",
+          "url": "https://www.france24.com/en/live-news/20261228-asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law"
+        },
+        {
+          "label": "NVDA chart",
+          "url": "https://finance.yahoo.com/quote/NVDA/"
+        }
+      ],
+      "reddit": {
+        "title": "Trump reverses — 'will NOT sign' chip export bill Sun Dec 27, lets Export Controls Modernization Act of 2026 become law unsigned; Asia chip stocks lower Mon open",
+        "body": "Trump on Sunday Dec 27 Truth Social-ed that he will not sign S.6088, the Export Controls Modernization Act of 2026 — reversing what he told reporters on Dec 24 — but will allow it to 'move forward' without his signature. Under Article I, the bill becomes law around Jan 1 2027 if he neither signs nor vetoes within 10 days of the Dec 21 receipt.\n\n* Senate passed by unanimous consent Dec 20; House passed 331-0 Dec 21\n* Trump: measure is 'not necessary' and 'does serious damage to our relationship with China'\n* Writes export curbs on the most advanced AI chips into statute, lifts max civil penalties for export-control violations to $1.2M or 4x\n* Includes a statutory ban on sales of Nvidia's Blackwell-class chips to China\n* China's Commerce Ministry has vowed 'resolute countermeasures'; Reuters sources: Beijing weighing broader rare-earth curbs\n\nMon Dec 28 Asia open:\n\n1. **Nikkei 225** -0.4% to ~60,009.59; SK hynix, Samsung, Kioxia and TSMC lead losses per AFP\n2. **Hang Seng** -1.0% to ~22,474.41\n3. **Kospi** -1.3% to ~5,177.59\n4. **USD/JPY** ~162.18 vs 161.80 Fri; S&P 500 futures -0.2–0.3% overnight\n\nNext catalysts: FOMC minutes Wed Dec 30; US-China Busan truce extended last week to Jul 10 2027 but explicitly did not cover export controls; current Congress session ends morning of Jan 3 2027.\n\nFull breakdown: [https://stock-tldr.xyz/releases/trump-no-sign-chip-bill-dec-27-2026](https://stock-tldr.xyz/releases/trump-no-sign-chip-bill-dec-27-2026)"
+      },
+      "publishDate": "2026-12-28T03:45:51.522Z"
+    },
     {
       "id": "softbank-sb-energy-ipo-pause-dec-25-2026",
       "categories": [
