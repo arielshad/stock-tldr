@@ -1,8 +1,171 @@
 {
-  "generatedAt": "2026-12-28T03:45:51.522Z",
+  "generatedAt": "2026-12-28T21:52:13.518Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-cuba-strike-dec-28-2026",
+      "categories": [
+        "macro"
+      ],
+      "title": "US launches F-35 'precision strike' on Port of Havana early Mon Dec 28 2026 — Trump Truth Social says 'Military Facility and Naval Shipyard' destroyed; Cuba severs diplomatic ties; oil briefly +$1 then settles lower",
+      "org": "The White House",
+      "author": {
+        "name": "President Donald J. Trump",
+        "profileUrl": "https://truthsocial.com/@realDonaldTrump"
+      },
+      "date": "2026-12-28",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "summary": "F-35s dropped 32 guided bombs on four Havana warehouse units housing Cuban UAVs and naval drones at ~2 a.m. ET. Trump calls it 'completely successful'. Cuba cuts diplomatic ties, calls attack 'unjustified'. Brent briefly +$1 then settled -0.7%; WTI -0.9% to ~$80.22; VIX +4.12% to 15.44.",
+      "tickers": [
+        "CL=F",
+        "BZ=F",
+        "^VIX"
+      ],
+      "metrics": {
+        "Strike time": "~2:00 a.m. ET Mon Dec 28 2026",
+        "Aircraft": "F-35s (US Southern Command)",
+        "Ordnance": "32 guided bombs (per Trump to Fox News)",
+        "Resistance": "None (per US officials)",
+        "Casualties (per Cuba)": "1 injured",
+        "WTI (4 p.m. ET)": "~$80.22 (-0.9%)",
+        "VIX close": "15.44 (+4.12%)"
+      },
+      "importance": "major",
+      "tags": [
+        "geopolitics",
+        "cuba",
+        "us-military",
+        "trump",
+        "f-35",
+        "havana",
+        "precision-strike",
+        "oil",
+        "vix",
+        "diplomatic-rupture"
+      ],
+      "explainer": {
+        "tagline": "US F-35s strike a Havana naval shipyard at 2 a.m. ET; Cuba severs diplomatic ties as oil briefly spikes then settles lower.",
+        "whatIsIt": "In the pre-dawn hours of Monday Dec 28 2026, US Southern Command F-35 fighter jets struck targets inside the Port of Havana, Cuba — the first announced US military strike on Cuban soil in decades. Defense Secretary Pete Hegseth said the operation destroyed air- and sea-attack drones. Trump announced the strike on Truth Social: 'We have destroyed the Military Facility and Naval Shipyard in the Port of Havana.'",
+        "howItWorks": "Per CBS News and Al Jazeera citing US officials, four warehouse units housing Cuban underwater and aerial drones were hit. Trump told Fox News the F-35s dropped 32 guided bombs and met no resistance from the Cuban military. The administration framed the strike as preemptive against what Trump called a 'direct threat to our homeland' — though analysts quoted by Al Jazeera disputed the evidence for a credible offensive drone threat. Cuba's President Miguel Diaz-Canel called the strike a 'limited but completely unjustified attack' that injured one person; Cuba's Foreign Minister Bruno Rodriguez Parrilla said Cuba was cutting diplomatic relations with the US. Havana requested emergency UN Security Council and General Assembly sessions for Tuesday. The FAA closed Cuban airspace to commercial flights; American Airlines cancelled 24 US-Cuba flights.",
+        "whyItMatters": "A muted but visible market reaction. On the Dec 28 session, Brent briefly spiked ~$1 then settled 0.7% lower on the day (Reuters) as analysts noted Cuba is a net oil importer and the Pentagon signalled no further strikes planned; WTI closed near $80.22 (-0.9%). Equities absorbed the news alongside the chip-export overhang: S&P 500 -0.16%, Nasdaq -0.38%, Dow -0.11%; VIX popped +4.12% to 15.44. Dollar strengthened ~0.3% on safe-haven bid. Travel-exposed names (airlines, cruise lines) traded lower intraday on Cuban airspace closure. The geopolitical risk premium stays on through the Jan 26-27 FOMC window; markets are closed Fri Jan 1 2027 for New Year's Day.",
+        "forWho": "Macro traders, oil desks, defense-sector analysts, cross-asset risk managers",
+        "tryIt": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+      },
+      "image": {
+        "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/29440975-290b-4066-aec7-ef559973e656/thumbnail/1200x630/0fed0cc31dd71b277b352798256a0c55/gettyimages-2310972202.jpg",
+        "alt": "US F-35 fighter jet of the kind US Southern Command used in the Dec 28 2026 strike on the Port of Havana",
+        "fit": "cover",
+        "credit": "Getty Images via CBS News"
+      },
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "label": "CBS Live Updates",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        }
+      ],
+      "reddit": {
+        "title": "US F-35s strike Port of Havana at 2 a.m. ET — Trump: 'Military Facility and Naval Shipyard' destroyed; Cuba severs diplomatic ties; oil briefly +$1 then settles -0.7%",
+        "body": "Pre-dawn Monday, US Southern Command F-35s struck inside the Cuban capital — the first announced US military strike on Cuban soil in decades. Here's what hit the tape:\n\n* ~2:00 a.m. ET strike on four Havana warehouse units housing drones\n* Trump told Fox News F-35s dropped 32 guided bombs; no resistance from Cuban military\n* Cuba's President Miguel Diaz-Canel: 'limited but completely unjustified attack', 1 injured\n* Cuba's FM Bruno Rodriguez Parrilla: Cuba cutting diplomatic ties with the US\n* Cuba requests emergency UN Security Council and General Assembly sessions Tuesday\n* FAA closes Cuban airspace to commercial flights; American Airlines cancels 24 US-Cuba flights\n\nMarket read:\n\n1. **Oil muted** — Brent briefly +~$1 then settled ~-0.7% (Reuters); WTI closed ~$80.22 (-0.9%). Analysts (Saxo Bank's Ole Hansen) note Cuba is a net oil importer and US officials said no further strikes planned.\n2. **Equities absorbed it alongside the chip-export overhang** — S&P 500 -0.16%, Nasdaq -0.38%, Dow -0.11%. VIX popped +4.12% to 15.44.\n3. **Dollar bid** — DXY ~+0.3% on safe-haven flow; gold -1%; bitcoin -2% to ~$48,900.\n\nNext catalysts: UN emergency sessions Tuesday; chip-export rules effective by Jan 1 2027; markets closed Fri Jan 1 2027 for New Year's Day; FOMC Jan 26-27.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-cuba-strike-dec-28-2026](https://stock-tldr.xyz/releases/us-cuba-strike-dec-28-2026)"
+      },
+      "publishDate": "2026-12-28T21:52:13.518Z"
+    },
+    {
+      "id": "us-stocks-dec-28-cuba-chip-overhang-2026",
+      "categories": [
+        "mover",
+        "macro"
+      ],
+      "title": "US stocks Mon Dec 28 2026 — S&P 500 -0.16% to 7,418.97 snaps 5-day winning streak, Nasdaq Comp -0.38% to 25,090.63, Dow -0.11% to 50,481.92, Russell 2000 -0.34% to 2,692.19 as pre-market Cuba strike + chip-export overhang weigh; VIX +4.12% to 15.44; 10Y 5.03%; PHLX Semi opens -1.7%, closes +0.8% in sharp reversal; DLTR +4.3%, LRCX +3.8%, DG +3.5% lead S&P; MRNA -6.4%, EXE -4.4%, EQT -3.6% laggards; AVGO +1.4%, NVDA little changed, MU -1.8%; WTI -0.9% to ~$80.22; Bitcoin -1.9% to ~$48,900",
+      "org": "US Equity Markets",
+      "date": "2026-12-28",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+      "summary": "US stocks snap a 5-day winning streak on thin post-holiday volume as the pre-market US strike on Havana and Trump's weekend chip-bill reversal weigh. S&P 500 -0.16% to 7,418.97, Nasdaq -0.38%, Dow -0.11%, Russell 2000 -0.34%. VIX +4.12% to 15.44. Defensives (DLTR, DG) lead; MRNA -6.4% worst in S&P.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX"
+      ],
+      "metrics": {
+        "S&P 500": "7,418.97 (-0.16%, -11.96 pts)",
+        "Nasdaq Composite": "25,090.63 (-0.38%, -96.52 pts)",
+        "Dow Jones": "50,481.92 (-0.11%, -57.23 pts)",
+        "Russell 2000": "2,692.19 (-0.34%, -9.20 pts)",
+        "VIX": "15.44 (+4.12%, +0.61)",
+        "10Y Treasury": "~5.03% (~unchanged)",
+        "WTI (4 p.m. ET)": "~$80.22 (-0.9%)",
+        "Bitcoin futures (4 p.m. ET)": "~$48,900 (-1.9%)"
+      },
+      "importance": "major",
+      "tags": [
+        "us-equities",
+        "sp500",
+        "nasdaq",
+        "dow",
+        "russell-2000",
+        "vix",
+        "semis-reversal",
+        "defensive-leadership",
+        "cuba-strike",
+        "chip-export-overhang",
+        "mrna",
+        "dltr",
+        "lrcx",
+        "wti",
+        "bitcoin"
+      ],
+      "explainer": {
+        "tagline": "Thin post-holiday tape: 5-day win streak snaps as Havana pre-market strike + Trump's chip-bill reversal cap the Santa rally window.",
+        "whatIsIt": "Monday's session opened under pressure after the US launched a pre-dawn F-35 strike on the Port of Havana and Trump confirmed over the weekend he will not sign S.6088 (Export Controls Modernization Act of 2026) but will let it become law without his signature on or around Jan 1 2027. All four major US indexes finished lower on thin post-Christmas volume: S&P 500 -0.16% to 7,418.97, Nasdaq Composite -0.38% to 25,090.63, Dow Jones -0.11% to 50,481.92, Russell 2000 -0.34% to 2,692.19.",
+        "howItWorks": "The VIX rose +4.12% to 15.44 (vs 14.83 Thu Dec 24) and the 10-year Treasury yield held near 5.03%. Classic defensive leadership: S&P 500 top gainers were Dollar Tree (DLTR) +4.3%, Lam Research (LRCX) +3.8%, Dollar General (DG) +3.5%. Worst performers were Moderna (MRNA) -6.4%, Expand Energy (EXE) -4.4%, EQT -3.6%. The Philadelphia Semiconductor Index opened -1.7% on the chip-bill pre-market selloff, then reversed to close +0.8% — Broadcom (AVGO) +1.4%, Nvidia (NVDA) little changed, Micron (MU) -1.8%. Energy sector finished +0.5% despite oil's drift — WTI closed down 0.9% near $80.22 after Brent briefly spiked ~$1 and then settled -0.7% on the Cuba strike. Bitcoin futures -1.9% to ~$48,900; crypto-proxies Coinbase (COIN) -4.1% and Strategy (MSTR) -3.8% intraday. US dollar +0.3% on safe-haven bid; gold -1%.",
+        "whyItMatters": "Snaps a five-session winning streak and shows how quickly the geopolitical + regulatory bid came in as the Santa Claus rally window wound down. The chip-export rules go effective by Jan 1 2027, and the sharp SOX intraday reversal (opened -1.7%, closed +0.8%) hints the market is already looking past the law's known contours. Defensive outperformance (staples/discount retail) and higher VIX on a down-only-20bps tape reflect positioning fragility into year-end with just three sessions left (Dec 29, 30, 31) before the New Year's Day close.",
+        "forWho": "US equity traders, year-end positioning desks, vol desks, cross-asset risk managers",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/d877dc80dfe74beae2835953b2429f8ed6b2037929f341f24b6293ddcc935225/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fgettyimages-2310393549_2841.jpg",
+        "alt": "NYSE trader in front of screens during the Dec 28 2026 session",
+        "fit": "cover",
+        "credit": "Getty Images via Yahoo Finance"
+      },
+      "links": [
+        {
+          "label": "Yahoo Finance Live",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        },
+        {
+          "label": "TheStreet Pro Close",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        },
+        {
+          "label": "CNBC Live Blog",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks snap 5-day win streak Mon Dec 28 — S&P -0.16% to 7,418.97 on pre-market Havana strike + Trump chip-bill reversal; SOX opens -1.7%, closes +0.8% in sharp reversal; MRNA -6.4% worst in S&P",
+        "body": "Monday's post-Christmas session opened under two overlapping risk events and ended with modest losses but a firm defensive bid.\n\n* S&P 500 -0.16% to 7,418.97 (-11.96 pts) — snaps 5-day win streak\n* Nasdaq Comp -0.38% to 25,090.63 (-96.52 pts)\n* Dow -0.11% to 50,481.92 (-57.23 pts)\n* Russell 2000 -0.34% to 2,692.19\n* VIX +4.12% to 15.44 (vs 14.83 Thu)\n* 10Y Treasury ~5.03%, little changed\n\nWhat moved the tape:\n\n1. **Pre-dawn Cuba strike** — US F-35s hit the Port of Havana at ~2 a.m. ET. Cuba cut diplomatic ties. Brent briefly +~$1 then settled -0.7%; WTI ~$80.22 (-0.9%); gold -1%; DXY +0.3% safe-haven bid.\n2. **Chip-bill overhang** — Trump reaffirmed over the weekend he won't sign S.6088 but will let it become law without his signature around Jan 1 2027. PHLX Semi opened -1.7%, then reversed to close **+0.8%**: AVGO +1.4%, NVDA little changed, MU -1.8%.\n3. **Classic defensive leadership** — S&P top gainers: DLTR +4.3%, LRCX +3.8%, DG +3.5%. Worst: MRNA -6.4%, EXE -4.4%, EQT -3.6%.\n\nCrypto-proxies also softer: Bitcoin futures -1.9% to ~$48,900; COIN -4.1%, MSTR -3.8% intraday.\n\nNext catalysts: UN Security Council emergency session Tue; 3 sessions left before New Year's Day close (Jan 1 2027); FOMC Jan 26-27.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-28-cuba-chip-overhang-2026](https://stock-tldr.xyz/releases/us-stocks-dec-28-cuba-chip-overhang-2026)"
+      },
+      "publishDate": "2026-12-28T21:52:13.518Z"
+    },
     {
       "id": "trump-no-sign-chip-bill-dec-27-2026",
       "categories": [

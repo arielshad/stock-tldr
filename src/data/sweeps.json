@@ -18803,6 +18803,38 @@
         "earnings",
         "mna"
       ]
+    },
+    {
+      "id": "sweep-20261228t215213z",
+      "timestamp": "2026-12-28T21:52:13.518Z",
+      "source": "github-actions-sweep",
+      "summary": "Two new items for Mon Dec 28 2026: (1) pre-dawn US F-35 'precision strike' on Port of Havana — Cuba severs diplomatic ties, oil briefly spikes then settles lower; (2) Monday US stock close — 5-day win streak snaps as pre-market Cuba strike + Trump weekend chip-bill reversal weigh; defensive leadership (DLTR, DG) with SOX reversing from -1.7% open to +0.8% close.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-cuba-strike-dec-28-2026",
+          "title": "US launches F-35 'precision strike' on Port of Havana early Mon Dec 28 2026 — Trump Truth Social says 'Military Facility and Naval Shipyard' destroyed; Cuba severs diplomatic ties; oil briefly +$1 then settles lower",
+          "category": "macro",
+          "note": "First announced US military strike on Cuban soil in decades; primary-source confirmed via Trump Truth Social + DoW statement; wall-of-coverage (CNBC, CBS, Al Jazeera, Reuters); market-visible via oil spike + VIX pop + DXY safe-haven bid."
+        },
+        {
+          "id": "us-stocks-dec-28-cuba-chip-overhang-2026",
+          "title": "US stocks Mon Dec 28 2026 — S&P 500 -0.16% to 7,418.97 snaps 5-day winning streak, Nasdaq Comp -0.38% to 25,090.63, Dow -0.11% to 50,481.92, Russell 2000 -0.34% to 2,692.19 as pre-market Cuba strike + chip-export overhang weigh; VIX +4.12% to 15.44; 10Y 5.03%; PHLX Semi opens -1.7%, closes +0.8% in sharp reversal; DLTR +4.3%, LRCX +3.8%, DG +3.5% lead S&P; MRNA -6.4%, EXE -4.4%, EQT -3.6% laggards; AVGO +1.4%, NVDA little changed, MU -1.8%; WTI -0.9% to ~$80.22; Bitcoin -1.9% to ~$48,900",
+          "category": "mover",
+          "note": "Daily close recap; snaps 5-day winning streak; distinct event from Dec 24 half-day close and Dec 27 Trump chip-bill decision (both already in feed)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "mover",
+        "geopolitics"
+      ]
     }
   ]
 }
