@@ -18873,6 +18873,35 @@
         "video",
         "rumor"
       ]
+    },
+    {
+      "id": "sweep-20261229t192507z",
+      "timestamp": "2026-12-29T19:25:07.431Z",
+      "source": "github-actions-sweep",
+      "summary": "One add: Alphabet's Tue Dec 29 2026 Item 1.05 8-K disclosing a Dec 24–25 cyber intrusion that stole code of Gemini 4 Hydrogen + Carbon from a Google testing cloud via an employee credential; GOOGL -~1.5%.",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "googl-8k-gemini-code-breach-dec-29-2026",
+          "title": "Alphabet (GOOGL) files Item 1.05 8-K Tue Dec 29 2026 — cyber intruder exploited an employee credential Dec 24–25, copied code from Gemini 4 Hydrogen and Gemini 4 Carbon models out of a standalone cloud testing environment; GOOGL -~1.5% intraday to ~$285.9 from Dec 28 close $290.16; no customer, user or training data accessed, no model tampering, no access to other models including unreleased next-gen; working with law enforcement",
+          "category": "regulatory",
+          "note": "First US mega-cap Item 1.05 cyber 8-K to explicitly disclose theft of frontier-model source code — primary-source filing on EDGAR plus tier-1 coverage (CNBC, Yahoo/Reuters, Benzinga, Investing.com)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "regulatory",
+        "mover",
+        "macro",
+        "mna",
+        "crypto",
+        "analyst"
+      ]
     }
   ]
 }
