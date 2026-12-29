@@ -1,8 +1,84 @@
 {
-  "generatedAt": "2026-12-28T21:52:13.518Z",
+  "generatedAt": "2026-12-29T05:14:14.926Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "skhy-hbm4e-8high-mass-production-dec-27-2026",
+      "categories": [
+        "sector",
+        "mover"
+      ],
+      "title": "SK Hynix (SKHY) begins mass production of 8-High 32GB HBM4E AI memory — announced Sun Dec 27 2026 ahead of schedule, >16 Gbps/pin + 20% better power efficiency vs HBM4; SKHY Korea +3.17% to ₩1,170,000 Tue Dec 29 Asia session as market leader locks in AI DRAM roadmap ahead of Samsung H1-2027 ramp",
+      "org": "SK Hynix",
+      "date": "2026-12-27",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "summary": "SK Hynix started mass production of 8-High 32GB HBM4E on Dec 27, pulling the volume ramp forward. Chip hits >16 Gbps/pin and is 20%+ more power-efficient than HBM4; first units go to multiple global customers for qualification.",
+      "tags": [
+        "hbm",
+        "hbm4e",
+        "ai-memory",
+        "semis",
+        "dram",
+        "ai-capex",
+        "sk-hynix",
+        "memory-cycle",
+        "nvidia-supply-chain",
+        "rubin-ultra"
+      ],
+      "importance": "major",
+      "tickers": [
+        "SKHY"
+      ],
+      "metrics": {
+        "Product": "8-High HBM4E, 32GB",
+        "Speed": ">16 Gbps per pin",
+        "Power eff. vs HBM4": "+20%",
+        "SKHY (Korea) Tue Dec 29": "+3.17% to ₩1,170,000",
+        "SKHY ADR Mon Dec 28 close": "$121.48 (-2.37%)"
+      },
+      "explainer": {
+        "tagline": "SK Hynix pulls HBM4E volume forward: 8-High 32GB enters mass production Dec 27, feeds Nvidia Rubin-era accelerators.",
+        "whatIsIt": "SK Hynix said on Sunday Dec 27 2026 it has completed development of HBM4E — the next-generation stacked high-bandwidth memory used in AI accelerators — and started mass production of the 8-High, 32GB variant. The company had previously guided to a 2027 volume ramp, so this moves the schedule up to meet shifting customer demand.",
+        "howItWorks": "HBM4E 8-High stacks eight 32Gb DRAM dies built on SK Hynix's 1c (sixth-generation 10nm-class) node on a 12nm base die, with proprietary Advanced MR-MUF packaging. Per SK Hynix, pin speed exceeds 16 Gbps and power efficiency improves more than 20% vs HBM4. The company sampled the larger 12-High 48GB version in June and is now preparing both 8-High and 12-High flavors plus custom HBM for lead customers. SK Hynix CMO Justin Kim: by starting mass production early, we can supply production-grade units for qualification to multiple global customers.",
+        "whyItMatters": "HBM is the chokepoint of the AI capex cycle: Nvidia, AMD and Broadcom accelerators are gated on HBM supply. SK Hynix locking in 8-High HBM4E mass production before year-end extends its lead for the Rubin Ultra generation and pressures Samsung, which is targeting H1 2027 for its own HBM4E ramp. Counterpoint Research still sees Samsung overtaking SK Hynix by HBM shipments in 2027 (40% vs 37%). Reads positive for NVDA / AVGO AI roadmaps and the broader memory cycle (MU included); SKHY stock reaction on Tue Dec 29 Asia was +3.17%, partly tracking year-end rebalancing + dip buying after Monday's Cuba-strike selloff.",
+        "forWho": "semis traders, AI-capex watchers",
+        "tryIt": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      "image": {
+        "url": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/24165321/HBM4_261224_thumb.jpg",
+        "alt": "SK Hynix HBM4E high-bandwidth memory stack — product image from SK Hynix newsroom",
+        "fit": "cover",
+        "credit": "SK Hynix"
+      },
+      "links": [
+        {
+          "label": "SK Hynix Release",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        },
+        {
+          "label": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+        },
+        {
+          "label": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265"
+        },
+        {
+          "label": "Taipei Times (Bloomberg)",
+          "url": "https://taipeitimes.com/News/biz/archives/2026/12/28/2003870184"
+        },
+        {
+          "label": "SKHY Quote",
+          "url": "https://finance.yahoo.com/quote/SKHY/"
+        }
+      ],
+      "reddit": {
+        "title": "SK Hynix starts mass production of 8-High 32GB HBM4E AI memory ahead of schedule — >16 Gbps/pin, +20% power efficiency vs HBM4",
+        "body": "SK Hynix said Sunday Dec 27 that it has completed development of HBM4E and started mass production of the 8-High, 32GB variant, pulling a 2027 volume ramp into 2026.\n\n* 8-High stack: eight 32Gb DRAM dies, 32GB total capacity\n* Pin speed >16 Gbps; bandwidth ~2.0 TB/s per stack\n* 20%+ better power efficiency vs HBM4\n* Built on 1c (sixth-gen 10nm-class) DRAM + 12nm base die, Advanced MR-MUF packaging\n* First volume output goes to multiple global customers for qualification\n\nWhy it matters:\n\n1. **HBM is the gating item for AI capex** — Nvidia Rubin-era accelerators, AMD Instinct and Broadcom ASICs all need HBM4E in 2027.\n2. **Samsung race** — Samsung has only sampled HBM4E and is aiming for mass production between January and June 2027. Counterpoint Research still sees Samsung overtaking SK Hynix in HBM shipments in 2027 (40% vs 37%).\n3. **SK Hynix stock** — Seoul-listed SK Hynix +3.17% to ₩1,170,000 in Tuesday's Asia session (partly year-end rebalancing + dip buying after Monday's Cuba-strike US selloff). U.S. ADR SKHY closed Mon Dec 28 at $121.48 (-2.37%).\n\nCMO Justin Kim: *\"By starting mass production early, we can supply production-grade units for qualification to multiple global customers.\"*\n\nNext catalysts: Samsung HBM4E ramp update (H1 2027), SK Hynix Q4 earnings (late Jan 2027), Nvidia Rubin Ultra timing.\n\nFull breakdown: [https://stock-tldr.xyz/releases/skhy-hbm4e-8high-mass-production-dec-27-2026](https://stock-tldr.xyz/releases/skhy-hbm4e-8high-mass-production-dec-27-2026)"
+      },
+      "publishDate": "2026-12-29T05:14:14.926Z"
+    },
     {
       "id": "us-cuba-strike-dec-28-2026",
       "categories": [

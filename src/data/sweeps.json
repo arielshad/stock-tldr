@@ -18835,6 +18835,44 @@
         "mover",
         "geopolitics"
       ]
+    },
+    {
+      "id": "sweep-20261229t051414z",
+      "timestamp": "2026-12-29T05:14:14.926Z",
+      "source": "github-actions-sweep",
+      "summary": "One add: SK Hynix pulled 8-High 32GB HBM4E mass production forward to Dec 27, locking in AI memory leadership before Samsung's H1-2027 ramp and ahead of the Rubin-era cycle. No qualifying US / macro / earnings / M&A / crypto adds — markets quiet post-Christmas, only intraday Asia bounce on Tue Dec 29 (not yet closed).",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "skhy-hbm4e-8high-mass-production-dec-27-2026",
+          "title": "SK Hynix (SKHY) begins mass production of 8-High 32GB HBM4E AI memory — announced Sun Dec 27 2026 ahead of schedule, >16 Gbps/pin + 20% better power efficiency vs HBM4; SKHY Korea +3.17% to ₩1,170,000 Tue Dec 29 Asia session as market leader locks in AI DRAM roadmap ahead of Samsung H1-2027 ramp",
+          "category": "sector",
+          "note": "SK Hynix pulls AI memory roadmap forward: 8-High HBM4E volume now, feeds Nvidia Rubin Ultra / AMD / Broadcom AI chip demand; primary-source company release + Bloomberg/Reuters coverage; no semantic dup in existing feed."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "sector",
+        "mover",
+        "earnings",
+        "mna",
+        "macro",
+        "rates",
+        "fx",
+        "commodity",
+        "crypto",
+        "regulatory",
+        "analyst",
+        "insider",
+        "article",
+        "video",
+        "rumor"
+      ]
     }
   ]
 }
