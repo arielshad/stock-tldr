@@ -18902,6 +18902,42 @@
         "crypto",
         "analyst"
       ]
+    },
+    {
+      "id": "sweep-20261230t040548z",
+      "timestamp": "2026-12-30T04:05:48.883Z",
+      "source": "github-actions-sweep",
+      "summary": "Two items for Tue Dec 29 2026: (1) US stocks daily recap — S&P -0.34%, Nasdaq -0.61%, Dow -0.05%, first 'death cross' on the S&P 500 and Dow since April 2025 as 10Y re-tops 5% and chips lag; (2) Moderna (MRNA) +6.89% to $251 after the U.S. Court of Appeals for the Federal Circuit reversed a Delaware ruling and shielded MRNA from a $1.3B contingent Arbutus/Genevant Spikevax patent payment under 28 U.S.C. §1498 (opinion by Circuit Judge Dyk).",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-29-2026-death-cross",
+          "title": "US stocks Tue Dec 29 2026 — S&P 500 -0.34% to 7,393.40, Nasdaq Comp -0.61% to 24,936.33, Dow -0.05% to 50,455.94, Russell 2000 -0.22% to 2,686.33 as 10Y yield rises to 5.06% and S&P 500 / Dow 50-day close below 200-day for first time since April 2025 ('death cross'); Philadelphia Semi -1.94% to 9,634.80 with MU -4.54% to $712.35 worst S&P large-cap on memory-price slowdown, NVDA -1.23%, AVGO -1.52%; MRNA +6.89% to $251.00 leads S&P after Federal Circuit $1.3B patent win; refiners VLO/PSX/MPC each ~+3% and energy +1.30% top sector; cyber (CSCO +2.08%, FTNT +2.57%, PANW +1.52%) up on GOOGL -1.59% Gemini-code-breach disclosure; 7-year Treasury auction tails 1.5bp with 2.30 bid-to-cover (lowest since Dec 2021); VIX 15.55 (+0.78%); WTI -1.2% to $78.93, gold -1.30% to $3,556, Bitcoin ~$48,023 (-2.2%)",
+          "category": "sector",
+          "note": "Tuesday daily recap: fresh technical event (first S&P 500 and Dow death cross since April 2025) + MU -4.54% chip weakness + 7Y auction tail (lowest BTC since Dec 2021) + 10Y back above 5% — multiple tier-1 confirmations (Motley Fool, Swingfolio, TheStreet, Yahoo)."
+        },
+        {
+          "id": "mrna-federal-circuit-1498-arbutus-dec-29-2026",
+          "title": "Moderna (MRNA) +6.89% to $251.00 on Tue Dec 29 2026 — U.S. Court of Appeals for the Federal Circuit reverses a Delaware district court and rules Moderna is shielded under 28 U.S.C. §1498(a) from Arbutus Biopharma (ABUS) and Genevant Sciences patent claims over Spikevax; opinion by Circuit Judge Timothy Dyk rejects a 'ultimate destination' test, holds that U.S. Army Contracting Command's August 2020 procurement of ~500M Spikevax doses triggers government-contractor immunity for Moderna, subcontractors and third parties; Moderna avoids an additional $1.3B contingent payment on top of the $950M it paid in July under the March 2026 settlement; Arbutus (ABUS) -19.12% on the ruling",
+          "category": "regulatory",
+          "note": "Major single-name legal catalyst: Federal Circuit opinion by Judge Dyk under §1498 wipes out $1.3B contingent payment; MRNA +6.89% top S&P gainer, ABUS -19.12%. Distinct from earlier MRNA entries (INTerpath-005 interim, Q3 earnings) — different catalyst, different cash impact."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "sector",
+        "rates",
+        "regulatory",
+        "mover",
+        "crypto",
+        "commodity",
+        "earnings"
+      ]
     }
   ]
 }

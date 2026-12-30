@@ -1,8 +1,183 @@
 {
-  "generatedAt": "2026-12-29T19:25:07.431Z",
+  "generatedAt": "2026-12-30T04:05:48.883Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-29-2026-death-cross",
+      "categories": [
+        "sector",
+        "rates"
+      ],
+      "title": "US stocks Tue Dec 29 2026 — S&P 500 -0.34% to 7,393.40, Nasdaq Comp -0.61% to 24,936.33, Dow -0.05% to 50,455.94, Russell 2000 -0.22% to 2,686.33 as 10Y yield rises to 5.06% and S&P 500 / Dow 50-day close below 200-day for first time since April 2025 ('death cross'); Philadelphia Semi -1.94% to 9,634.80 with MU -4.54% to $712.35 worst S&P large-cap on memory-price slowdown, NVDA -1.23%, AVGO -1.52%; MRNA +6.89% to $251.00 leads S&P after Federal Circuit $1.3B patent win; refiners VLO/PSX/MPC each ~+3% and energy +1.30% top sector; cyber (CSCO +2.08%, FTNT +2.57%, PANW +1.52%) up on GOOGL -1.59% Gemini-code-breach disclosure; 7-year Treasury auction tails 1.5bp with 2.30 bid-to-cover (lowest since Dec 2021); VIX 15.55 (+0.78%); WTI -1.2% to $78.93, gold -1.30% to $3,556, Bitcoin ~$48,023 (-2.2%)",
+      "org": "US Equities",
+      "date": "2026-12-29",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+      "summary": "US stocks slip Tuesday as S&P 500 -0.34% / Nasdaq -0.61% / Dow -0.05%; 50-day crosses below 200-day on S&P and Dow for first time since April 2025. Micron -4.5%, chips weak; Moderna +6.9% leads on patent win.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^TNX",
+        "^VIX",
+        "MU",
+        "MRNA",
+        "NVDA"
+      ],
+      "tags": [
+        "us-stocks",
+        "daily-recap",
+        "s-p-500",
+        "nasdaq",
+        "dow",
+        "russell-2000",
+        "death-cross",
+        "chip-stocks",
+        "semiconductors",
+        "treasury-auction",
+        "10y-yield",
+        "memory-prices",
+        "cybersecurity",
+        "energy"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "7,393.40 (-0.34%)",
+        "Nasdaq Comp": "24,936.33 (-0.61%)",
+        "Dow": "50,455.94 (-0.05%)",
+        "Russell 2000": "2,686.33 (-0.22%)",
+        "VIX": "15.55 (+0.78%)",
+        "10Y yield": "5.06% (+3bp)",
+        "PHLX Semi": "9,634.80 (-1.94%)",
+        "MU": "$712.35 (-4.54%)",
+        "MRNA": "$251.00 (+6.89%)",
+        "7Y auction tail": "+1.5bp (BTC 2.30, lowest since Dec 2021)",
+        "WTI": "$78.93 (-1.2%)",
+        "Gold": "$3,556 (-1.30%)",
+        "Bitcoin": "~$48,023 (-2.2%)"
+      },
+      "explainer": {
+        "tagline": "Stocks slip and chips lag as 10-year yields push above 5% and a 'death cross' appears on the S&P 500 and Dow.",
+        "whatIsIt": "Tuesday's session ended modestly lower across the major US indexes, continuing the post-Cuba-strike pullback as the 10-year Treasury yield climbed to about 5.06% and chip stocks retreated. The S&P 500 and Dow each saw their 50-day moving averages close below their 200-day lines — a technical 'death cross' — for the first time since April 2025.",
+        "howItWorks": "S&P 500 ended -0.34% at 7,393.40 (204 advancers vs 290 decliners), Nasdaq Composite -0.61% to 24,936.33, Dow -0.05% to 50,455.94, Russell 2000 -0.22% to 2,686.33, VIX 15.55 (+0.78%). The Philadelphia Semiconductor Index fell 1.94% to 9,634.80 with Micron -4.54% to $712.35 (worst S&P 500 large-cap) on memory-price-growth concerns, Broadcom -1.52%, Nvidia -1.23%. Moderna +6.89% to $251.00 led the S&P after the Federal Circuit shielded it from a $1.3B Arbutus/Genevant contingent payment. Alphabet -1.59% on its Gemini-code-breach 8-K disclosure, which lifted cybersecurity names (Cisco +2.08%, Fortinet +2.57%, Palo Alto +1.52%). Refiners Valero, Phillips 66 and Marathon Petroleum each gained about 3%, pushing energy +1.30% to lead the 11 S&P sectors; communication services -0.84% lagged. Treasury's $44B 7-year note auction tailed 1.5bp at 4.985% high yield with a 2.30 bid-to-cover (lowest since December 2021) and indirect take 50.5% (smallest share since February 2021). WTI -1.2% to $78.93, gold -1.30% to $3,556, Bitcoin ~$48,023 (-2.2%).",
+        "whyItMatters": "The 'death cross' coincides with the 10-year yield grinding back above 5%, putting durable pressure on long-duration tech and AI-capex names at year-end. Weak indirect demand in Monday's 2- and 5-year auctions and Tuesday's 7-year suggests softer foreign-sponsorship of US duration into the January hike debate. Fed December-meeting minutes land Wednesday afternoon, the first under new Chair Kevin Warsh; CME pricing still implies a ~85% chance of a 25bp hike at the Jan 27-28 FOMC.",
+        "forWho": "US equity desks, rates traders, year-end positioning",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F61001b1f405b4364cedb6fbed9aced24b401fe7d-2190x1369.jpg&w=1200&op=resize",
+        "alt": "Trader on the New York Stock Exchange floor as US stocks slip Tuesday with the S&P 500 and Dow forming a death cross",
+        "fit": "cover",
+        "credit": "The Motley Fool / NYSE"
+      },
+      "links": [
+        {
+          "label": "Motley Fool Recap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+        },
+        {
+          "label": "Swingfolio Close",
+          "url": "https://swingfolio.com/daily/us/2026-12-29/afternoon"
+        },
+        {
+          "label": "TheStreet Daily",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        },
+        {
+          "label": "Yahoo Co. News",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-29-2026-093800509.html"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks Tue Dec 29: S&P -0.34%, Nasdaq -0.61%, Dow -0.05% — S&P 500 and Dow print first 'death cross' since April 2025 as 10Y punches back above 5%",
+        "body": "Quiet-looking tape hid a technical event: both the S&P 500 and the Dow saw their 50-day moving averages close below their 200-day lines for the first time since April 2025.\n\n* S&P 500 -0.34% to 7,393.40 (204 up / 290 down)\n* Nasdaq Composite -0.61% to 24,936.33\n* Dow -0.05% to 50,455.94\n* Russell 2000 -0.22% to 2,686.33, VIX 15.55 (+0.78%)\n* 10Y Treasury yield 5.06% (+~3bp); $44B 7-year auction tailed 1.5bp, 2.30 bid-to-cover (lowest since Dec 2021)\n\nFour things actually moving under the surface:\n\n1. **Chip rout continues** — PHLX Semi -1.94% to 9,634.80, Micron -4.54% to $712.35 (worst S&P 500 large-cap) on memory-price-growth concerns, NVDA -1.23%, AVGO -1.52%.\n2. **Moderna +6.89% to $251.00** — Federal Circuit shields MRNA from a $1.3B Arbutus/Genevant contingent patent payment on 28 U.S.C. §1498 grounds.\n3. **Cyber bid on the GOOGL hack** — Alphabet -1.59% after its Item 1.05 8-K; Cisco +2.08% to a record, Fortinet +2.57%, Palo Alto +1.52%.\n4. **Energy leads** — refiners VLO/PSX/MPC each ~+3% drive sector +1.30%, best of 11 sectors despite WTI -1.2% to $78.93.\n\nNext catalysts: FOMC December-meeting minutes Wed Dec 30 (first under Chair Warsh); Case-Shiller already due; Jan 27-28 FOMC with ~85% hike odds on CME FedWatch.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-29-2026-death-cross](https://stock-tldr.xyz/releases/us-stocks-dec-29-2026-death-cross)"
+      },
+      "publishDate": "2026-12-30T04:05:48.883Z"
+    },
+    {
+      "id": "mrna-federal-circuit-1498-arbutus-dec-29-2026",
+      "categories": [
+        "regulatory",
+        "mover"
+      ],
+      "title": "Moderna (MRNA) +6.89% to $251.00 on Tue Dec 29 2026 — U.S. Court of Appeals for the Federal Circuit reverses a Delaware district court and rules Moderna is shielded under 28 U.S.C. §1498(a) from Arbutus Biopharma (ABUS) and Genevant Sciences patent claims over Spikevax; opinion by Circuit Judge Timothy Dyk rejects a 'ultimate destination' test, holds that U.S. Army Contracting Command's August 2020 procurement of ~500M Spikevax doses triggers government-contractor immunity for Moderna, subcontractors and third parties; Moderna avoids an additional $1.3B contingent payment on top of the $950M it paid in July under the March 2026 settlement; Arbutus (ABUS) -19.12% on the ruling",
+      "org": "Moderna",
+      "date": "2026-12-29",
+      "url": "https://capitaldigest.com/appeals-court-shields-moderna-from-1-3-billion-patent-hit-as-shares-jump/",
+      "summary": "Federal Circuit rules Moderna is shielded under 28 U.S.C. §1498 from Arbutus/Genevant Spikevax patent claims; MRNA +6.89% to $251.00 leads the S&P as a $1.3B contingent payment is wiped out, ABUS -19.12%.",
+      "tickers": [
+        "MRNA",
+        "ABUS"
+      ],
+      "tags": [
+        "patent-ruling",
+        "federal-circuit",
+        "section-1498",
+        "government-contractor",
+        "spikevax",
+        "covid-vaccine",
+        "biotech",
+        "legal",
+        "appeals-court",
+        "lipid-nanoparticle"
+      ],
+      "importance": "major",
+      "metrics": {
+        "MRNA move": "+6.89% to $251.00",
+        "ABUS move": "-19.12%",
+        "Contingent payment avoided": "$1.3B",
+        "Prior July 2026 settlement payment": "$950M upfront",
+        "Spikevax doses covered": "~500M (Aug 2020 Army contract)",
+        "Case": "Arbutus Biopharma Corp. v. Moderna Inc. (Fed. Cir.)",
+        "Opinion": "Circuit Judge Timothy Dyk"
+      },
+      "explainer": {
+        "tagline": "Federal Circuit says 28 U.S.C. §1498 shields Moderna from $1.3B in Arbutus/Genevant lipid-nanoparticle patent claims — MRNA +6.9% to $251.",
+        "whatIsIt": "On Tuesday December 29 2026 the U.S. Court of Appeals for the Federal Circuit overturned a February 2026 Delaware district-court decision that had allowed Arbutus Biopharma and Genevant Sciences GmbH to pursue lipid-nanoparticle patent-infringement claims against Moderna over its Spikevax COVID-19 vaccine. Writing for a three-judge panel, Circuit Judge Timothy Dyk held that 28 U.S.C. §1498(a) — the government-contractor patent-immunity statute — bars the plaintiffs' claims and sends any remaining patent recovery to the Court of Federal Claims against the United States alone.",
+        "howItWorks": "The opinion rules that government procurement itself satisfies the §1498 test and rejects the plaintiffs' 'ultimate destination' argument that most doses ended up with the public, pharmacies, or foreign governments. The U.S. Army Contracting Command procured approximately 500 million Spikevax doses under an August 2020 emergency contract, and the court held the statute covers subcontractors and third parties — including patients and healthcare providers — so induced and contributory infringement claims against Moderna also fail. The ruling resolves the Arbutus/Genevant Spikevax and mRESVIA litigation; a separate 2023 Arbutus/Genevant suit against Pfizer and BioNTech over the same lipid-nanoparticle technology remains pending.",
+        "whyItMatters": "Moderna avoids an additional $1.3 billion contingent payment that was tied to the appeal under the March 2026 settlement (on top of the $950 million already paid in July 2026) — the stock jumped 6.89% to $251.00 and led the S&P 500 on Tuesday, while Arbutus (ABUS) fell 19.12% as the contingent cash was wiped out. The ruling is the most consequential §1498 case the Federal Circuit has decided in years, and sets a template for other pandemic-era biotech patent disputes where private products were procured by the federal government.",
+        "forWho": "biotech investors, IP litigators, Section 1498 watchers",
+        "tryIt": "https://finance.yahoo.com/quote/MRNA/"
+      },
+      "image": {
+        "url": "https://capitaldigest.com/wp-content/uploads/2026/12/appeals-court-shields-moderna-from-13-billion-patent-hit-as.webp",
+        "alt": "Moderna Spikevax COVID-19 vaccine vial as Federal Circuit rules on Section 1498 government-contractor immunity",
+        "fit": "cover",
+        "credit": "Capital Digest"
+      },
+      "links": [
+        {
+          "label": "Capital Digest",
+          "url": "https://capitaldigest.com/appeals-court-shields-moderna-from-1-3-billion-patent-hit-as-shares-jump/"
+        },
+        {
+          "label": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/870523a9-b446-4371-81be-7de8a40e3657"
+        },
+        {
+          "label": "Ground News",
+          "url": "https://ground.news/article/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-regional-media-news"
+        },
+        {
+          "label": "Motley Fool Recap",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+        },
+        {
+          "label": "MRNA Quote",
+          "url": "https://finance.yahoo.com/quote/MRNA/"
+        }
+      ],
+      "reddit": {
+        "title": "Moderna +6.9% to $251 on Federal Circuit $1.3B patent win — Section 1498 government-contractor shield covers 500M Spikevax doses the Army procured in Aug 2020; Arbutus (ABUS) -19%",
+        "body": "Big obscure-but-huge legal win for MRNA on Tuesday. The U.S. Court of Appeals for the Federal Circuit reversed a February 2026 Delaware district-court decision and held that 28 U.S.C. §1498(a) shields Moderna from Arbutus Biopharma + Genevant Sciences's lipid-nanoparticle patent claims over Spikevax.\n\n* MRNA +6.89% to $251.00 — top S&P 500 gainer on the day\n* ABUS -19.12% as the contingent $1.3B payout evaporated\n* Opinion written by Circuit Judge Timothy Dyk\n* Covered doses: ~500M Spikevax units procured under an Aug 2020 Army Contracting Command emergency contract\n* Moderna had already paid $950M upfront in July under the March 2026 settlement\n\nThree pieces of the opinion worth knowing:\n\n1. **No 'ultimate destination' test** — Dyk rejected the argument that the statute only applies to doses the government actually consumed. Government procurement itself meets §1498's test.\n2. **Subcontractors + third parties covered** — the court treated the government's procurement like a compulsory license, so induced and contributory infringement claims against Moderna also fail.\n3. **Where recovery can go** — any remaining patent damages on those doses have to be pursued against the U.S. in the Court of Federal Claims, not against Moderna.\n\nNext catalysts: Arbutus/Genevant may seek en banc Federal Circuit review; the same plaintiffs' separate 2023 suit against Pfizer + BioNTech over the same LNP tech is still pending.\n\nFull breakdown: [https://stock-tldr.xyz/releases/mrna-federal-circuit-1498-arbutus-dec-29-2026](https://stock-tldr.xyz/releases/mrna-federal-circuit-1498-arbutus-dec-29-2026)"
+      },
+      "publishDate": "2026-12-30T04:05:48.883Z"
+    },
     {
       "id": "googl-8k-gemini-code-breach-dec-29-2026",
       "categories": [
