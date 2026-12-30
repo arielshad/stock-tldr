@@ -18938,6 +18938,29 @@
         "commodity",
         "earnings"
       ]
+    },
+    {
+      "id": "sweep-20261230t185435z",
+      "timestamp": "2026-12-30T18:54:35.998Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 30 2026 18:49 UTC sweep ran ~10 min before the 2pm ET FOMC Dec 8-9 2026 minutes release and ~2h before the US stock close, so the two canonical Dec 30 events (minutes + cash session close, 10Y streak at 5.078%) are not yet finalized; next 12h sweep captures them. Year-end features (BTC worst-year-since-FTX, TSLA biggest-annual-decline-since-2022) are summaries not events and do not meet the inclusion bar. Candidate items floated on Yahoo/CNBC/Investrade front pages — Oracle-Broadcom $16B OpenAI-chip financing, SK Hynix-ASML €6.53B DUV order, Yes Bank-SMBC $5.7B 62% controlling stake, Stellantis-Samsung SDI $812M StarPlus Energy sale, Reckitt $425M US baby-formula settlement + buyback suspension, NY judge halting single-stock perpetuals at COIN/Kalshi/Bitnomial — all failed primary-source verification: the Oracle/Broadcom $50B+ talks are an October WSJ item still described as 'in discussions', the SK Hynix figures reconcile only to the March 2026 $8B EUV (not DUV) deal, the Yes Bank-SMBC transaction completed in Sept 2025 was a 20% stake, the Stellantis-SDI loan maturity extension from March 2026 was $1.05B not $812M, and the single-stock-perps TRO was DENIED on Nov 3 by Judge Caproni (perpetuals keep trading). The Anthropic (ANT) Claude Desktop fraud-prevention-test backlash is sourced but has no verified intraday price move in the 72h window. Dec 29 close, MRNA Federal Circuit ruling, and GOOGL Gemini 8-K are already in the feed. Padding to fill a slot is THE bug — zero adds this run.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "rates",
+        "mover",
+        "earnings",
+        "mna",
+        "crypto",
+        "regulatory"
+      ]
     }
   ]
 }
