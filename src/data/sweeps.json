@@ -18994,6 +18994,36 @@
         "sector",
         "equities"
       ]
+    },
+    {
+      "id": "sweep-20261231t191622z",
+      "timestamp": "2026-12-31T19:16:22.949Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 31 2026 19:11Z sweep — one add: Trump's Wed Dec 30 Section 232 proclamation putting a 15%→30% tariff on refined copper imports, which blew out COMEX copper +~18% overnight and drove the S&P -1.3% intraday on the last trading day of the year. Dec 30 FOMC minutes and Dec 30 US stocks close are already in the feed. Dec 31 US close hasn't happened yet (market open until 4pm ET).",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "trump-copper-tariff-section-232-dec-30-2026",
+          "title": "Trump signs Section 232 proclamation Wed Dec 30 2026 — 15% tariff on refined copper imports effective Fri Jan 1 2027 (stepping to 30% Jan 1 2028); COMEX copper (HG=F) +~18% overnight / +~11% mid-morning Thu Dec 31; S&P 500 -1.3% intraday, Nasdaq -1.5% on last session of 2026; Freeport-McMoRan (FCX) +~14%, Hudbay (HBM) +~13%, Southern Copper (SCCO) +~5%; Brent +~6% to ~$90/bbl as separate Iran strike reports compound risk; 10Y Treasury yield up to 5.19% (highest since mid-October)",
+          "category": "commodity",
+          "note": "White House Section 232 proclamation signed Dec 30 moved copper futures +~18% overnight, FCX +~14%, and dragged S&P -1.3% / Nasdaq -1.5% intraday on year-end last session — primary-source confirmed and tier-1 wall-of-coverage (NBC, Yahoo, Bloomberg, WSJ). Not in existing feed; semantic dedup clear vs July 2025 Proclamation 10962 (different rates, different scope)."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "commodity",
+        "regulatory",
+        "mover",
+        "macro",
+        "rates",
+        "crypto",
+        "earnings"
+      ]
     }
   ]
 }
