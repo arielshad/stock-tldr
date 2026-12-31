@@ -18961,6 +18961,39 @@
         "crypto",
         "regulatory"
       ]
+    },
+    {
+      "id": "sweep-20261231t041233z",
+      "timestamp": "2026-12-31T04:12:33.935Z",
+      "source": "github-actions-sweep",
+      "summary": "Dec 30 2026: hawkish FOMC Dec 8–9 minutes release extends the US equity losing streak to three sessions. Two items added — the standalone Fed minutes (first under Chair Warsh) and the market close recap.",
+      "counts": {
+        "added": 2,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "fomc-dec-2026-minutes-dec-30-2026",
+          "title": "FOMC Dec 8–9 2026 minutes (released Wed Dec 30 2026, 2:00 p.m. ET) — vote to hike 25bp to 4.00–4.25% was unanimous 12-0 but 'a couple' of participants saw merit in 50bp; 'almost all' judged further increases likely appropriate under baseline; staff judged 25bp the most likely outcome at both Dec AND Jan 26–27 meetings; 'most participants' said progress toward 2% inflation goal had stalled (total PCE 3.8% / core 3.3% in October); Desk plans $10B reserve-management Treasury purchases for coming period; first minutes release under Chair Kevin Warsh",
+          "category": "macro",
+          "note": "First minutes release under Chair Warsh; confirms 50bp caucus at the Dec 8–9 meeting and keeps January hike in play. Primary-source Fed press release."
+        },
+        {
+          "id": "us-stocks-dec-30-2026-fed-minutes-selloff",
+          "title": "US stocks Wed Dec 30 2026 — S&P 500 -0.84% to 7,331.44 (3rd straight loss), Dow -0.98% (-493.43pts) to 49,962.51, Nasdaq Comp -0.83% to 24,729.82, Russell 2000 -1.53% to 2,645.17; VIX +8.2% to 16.82 after hawkish FOMC Dec 8–9 minutes confirm 'a couple' saw merit in a 50bp hike and 'almost all' expect further increases; NVDA -2%, META -2% lead mega-cap decline; CRWD, PANW, OKTA, ZS, FTNT lift cyber bid on GOOGL-Gemini-breach follow-through; 10Y 5.06% (-1bp), WTI -2.4% to $77.07, gold -0.9% to $3,532.40, Bitcoin +1.7% to ~$48,850",
+          "category": "sector",
+          "note": "Wednesday close recap — third straight down session on hawkish minutes, VIX jump, cyber-stock resilience on GOOGL breach follow-through."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "rates",
+        "sector",
+        "equities"
+      ]
     }
   ]
 }

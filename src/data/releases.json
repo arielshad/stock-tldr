@@ -1,8 +1,179 @@
 {
-  "generatedAt": "2026-12-30T18:54:35.998Z",
+  "generatedAt": "2026-12-31T04:12:33.935Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "fomc-dec-2026-minutes-dec-30-2026",
+      "categories": [
+        "macro",
+        "rates"
+      ],
+      "title": "FOMC Dec 8–9 2026 minutes (released Wed Dec 30 2026, 2:00 p.m. ET) — vote to hike 25bp to 4.00–4.25% was unanimous 12-0 but 'a couple' of participants saw merit in 50bp; 'almost all' judged further increases likely appropriate under baseline; staff judged 25bp the most likely outcome at both Dec AND Jan 26–27 meetings; 'most participants' said progress toward 2% inflation goal had stalled (total PCE 3.8% / core 3.3% in October); Desk plans $10B reserve-management Treasury purchases for coming period; first minutes release under Chair Kevin Warsh",
+      "org": "Federal Reserve",
+      "date": "2026-12-30",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "summary": "Fed minutes for the Dec 8–9 meeting (released Wed Dec 30) leaned hawkish — unanimous 25bp hike but 'a couple' preferred 50bp, 'almost all' saw further hikes as likely, and staff flagged a 25bp move most likely at the Jan 26–27 meeting too.",
+      "tags": [
+        "fomc",
+        "minutes",
+        "hawkish",
+        "january-fomc",
+        "rate-hike",
+        "warsh",
+        "inflation-stalled",
+        "balance-sheet",
+        "standing-repo"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^TNX"
+      ],
+      "metrics": {
+        "Dec 8–9 vote": "12-0 to hike 25bp to 4.00–4.25%",
+        "Larger hike sentiment": "'a couple' of participants saw merit in 50bp",
+        "Baseline path": "'almost all' saw further hikes likely appropriate",
+        "Staff Jan 2027 call": "25bp most likely, with more uncertainty than Dec",
+        "October PCE": "3.8% Y/Y",
+        "October Core PCE": "3.3% Y/Y",
+        "Balance-sheet": "Desk plans $10B reserve-management Treasury purchases next period",
+        "Next FOMC": "January 26–27, 2027"
+      },
+      "explainer": {
+        "tagline": "Fed minutes: unanimous 25bp hike hid a 50bp caucus, 'almost all' see more hikes, and staff calls a January move the most likely outcome too.",
+        "whatIsIt": "The Federal Reserve released minutes of the Dec 8–9 2026 FOMC meeting on Wed Dec 30 at 2:00 p.m. ET — the first set of minutes under new Chair Kevin Warsh. At the Dec 8–9 meeting the Committee hiked the federal funds target range 25bp to 4.00–4.25% on a 12-0 vote, with the SEP median dot pointing to two more hikes to a 4.625% end-2027 rate.",
+        "howItWorks": "The minutes revealed that participants discussed whether a 50bp hike was warranted and 'a couple' saw some merit, though the Committee chose 25bp. Under their baseline outlooks 'almost all' participants judged further increases in the target range would likely be appropriate, with a couple saying larger moves could become appropriate if inflation did not show convincing progress toward 2%. 'Most participants' said progress toward the 2% goal had stalled; staff projected total PCE to fall sharply in 2027 as energy decelerates but saw inflation risks skewed to the upside. Staff judged a 25bp increase the most likely outcome at both the December meeting and the Jan 26–27 meeting, though with more uncertainty for January. On the balance sheet, reserve-management purchases had been zero for four periods but the Desk plans $10B of Treasury purchases for the coming period; the manager called the significant rise in standing-repo-facility usage around the November month-end 'an encouraging sign for policy implementation'.",
+        "whyItMatters": "The 'a couple saw merit in 50bp' passage is the hawkish fingerprint markets wanted — Governor Waller had publicly argued for 50bp before the meeting. Combined with the 'almost all' further-hikes language, the minutes keep the January 2027 move in play: CME FedWatch pricing stayed near 85% on a 25bp hike at Jan 26–27, with the dot plot's 4.625% end-2027 median implying a second move later in H1 2027. The 'inflation progress stalled' framing from most participants is harder to walk back than typical minutes language and raises the stakes on the Dec CPI print on Jan 13 and ECI on Jan 29.",
+        "forWho": "Rates desks, macro traders, Fed-watchers",
+        "tryIt": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      },
+      "image": {
+        "url": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+        "alt": "Federal Reserve seal — December 8–9 2026 FOMC minutes release",
+        "fit": "cover",
+        "credit": "Federal Reserve"
+      },
+      "links": [
+        {
+          "label": "Fed Press Release",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "label": "Minutes (HTML)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "label": "FOMC Calendar",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "label": "Market Reaction",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        },
+        {
+          "label": "10Y Yield Chart",
+          "url": "https://finance.yahoo.com/quote/%5ETNX/"
+        }
+      ],
+      "reddit": {
+        "title": "FOMC Dec 8–9 minutes: 12-0 hike to 4.00–4.25%, but 'a couple' saw merit in 50bp — 'almost all' see further hikes, staff calls January 25bp most likely too",
+        "body": "The Fed released minutes of its Dec 8–9 2026 meeting on Wed Dec 30 at 2 p.m. ET. First set under Chair Warsh, and it leaned hawkish. Headline points:\n\n* Vote was unanimous 12-0 to hike 25bp to 4.00–4.25%\n* 'A couple' of participants saw some merit in a 50bp move — the Committee chose 25bp\n* 'Almost all' judged further rate increases in the target range would likely be appropriate under their baselines\n* 'Most participants' said progress toward the 2% inflation goal had stalled\n* Staff projected 25bp as the most likely outcome at BOTH Dec and Jan 26–27 meetings (more uncertain for Jan)\n* Oct PCE 3.8% Y/Y, core PCE 3.3%\n* Desk plans $10B of reserve-management Treasury purchases next period (zero for four prior periods)\n* Standing repo usage rose significantly around Nov month-end — the manager called it 'an encouraging sign'\n\nThree things that stand out:\n\n1. **The 50bp caucus confirmed** — Waller publicly argued for 50bp pre-meeting and now the minutes confirm 'a couple' saw merit in it. Dot plot hawkishness was not just projection, it was active discussion.\n2. **January hike kept firmly in play** — 'Staff judged a 25bp increase the most likely outcome' at the Jan 26–27 FOMC. CME pricing stayed near 85%.\n3. **'Progress stalled' framing** — hard to walk back ahead of Dec CPI (Jan 13) and ECI (Jan 29).\n\nNext catalysts: Dec jobs report Jan 9, Dec CPI Jan 13, Q4 ECI Jan 29, FOMC + SEP Jan 26–27.\n\nFull breakdown: [https://stock-tldr.xyz/releases/fomc-dec-2026-minutes-dec-30-2026](https://stock-tldr.xyz/releases/fomc-dec-2026-minutes-dec-30-2026)"
+      },
+      "publishDate": "2026-12-31T04:12:33.935Z"
+    },
+    {
+      "id": "us-stocks-dec-30-2026-fed-minutes-selloff",
+      "categories": [
+        "sector",
+        "rates"
+      ],
+      "title": "US stocks Wed Dec 30 2026 — S&P 500 -0.84% to 7,331.44 (3rd straight loss), Dow -0.98% (-493.43pts) to 49,962.51, Nasdaq Comp -0.83% to 24,729.82, Russell 2000 -1.53% to 2,645.17; VIX +8.2% to 16.82 after hawkish FOMC Dec 8–9 minutes confirm 'a couple' saw merit in a 50bp hike and 'almost all' expect further increases; NVDA -2%, META -2% lead mega-cap decline; CRWD, PANW, OKTA, ZS, FTNT lift cyber bid on GOOGL-Gemini-breach follow-through; 10Y 5.06% (-1bp), WTI -2.4% to $77.07, gold -0.9% to $3,532.40, Bitcoin +1.7% to ~$48,850",
+      "org": "US Equities",
+      "date": "2026-12-30",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026",
+      "summary": "US stocks slide Wednesday as hawkish Fed minutes confirm a 50bp caucus — S&P -0.84% / Dow -0.98% (-493 pts) / Nasdaq -0.83%, third straight loss. VIX +8.2% to 16.82. Cyber names rally on GOOGL-breach follow-through; small-caps hit hardest.",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^RUT",
+        "^VIX",
+        "^TNX",
+        "NVDA",
+        "META",
+        "CRWD"
+      ],
+      "tags": [
+        "us-stocks",
+        "daily-recap",
+        "s-p-500",
+        "nasdaq",
+        "dow",
+        "russell-2000",
+        "fomc-minutes",
+        "fed-minutes",
+        "hawkish",
+        "cybersecurity",
+        "mega-cap-tech",
+        "vix"
+      ],
+      "importance": "major",
+      "metrics": {
+        "S&P 500": "7,331.44 (-0.84%)",
+        "Dow": "49,962.51 (-0.98%, -493.43 pts)",
+        "Nasdaq Comp": "24,729.82 (-0.83%)",
+        "Russell 2000": "2,645.17 (-1.53%)",
+        "VIX": "16.82 (+8.2%)",
+        "10Y yield": "5.06% (-1bp)",
+        "NVDA": "~-2%",
+        "META": "~-2%",
+        "WTI crude": "$77.07 (-2.4%)",
+        "Gold Feb futures": "$3,532.40 (-0.9%)",
+        "Bitcoin": "~$48,850 (+1.7%)"
+      },
+      "explainer": {
+        "tagline": "Hawkish Fed minutes extend the year-end slide to three straight losses, with small-caps and mega-cap tech leading the decline.",
+        "whatIsIt": "Wednesday's session closed sharply lower across the major US indexes, the third straight session of losses as traders reacted to minutes from the Dec 8–9 FOMC meeting. The minutes confirmed that 'a couple' of participants had seen merit in a 50bp hike at the Dec meeting and that 'almost all' expect further rate increases in 2027.",
+        "howItWorks": "S&P 500 closed -0.84% at 7,331.44, Dow -0.98% at 49,962.51 (-493.43 points), Nasdaq Composite -0.83% at 24,729.82, Russell 2000 -1.53% at 2,645.17 as small-caps took the brunt of the move. VIX jumped 8.2% to 16.82 as year-end hedging kicked back in. 10-year Treasury yield eased about 1bp to 5.06% after an intraday backup, with the 2-year near 4.83%. Nvidia and Meta each fell about 2% to lead the mega-cap decline; chip-adjacent names stayed under pressure. Cybersecurity stocks bucked the tape — CrowdStrike, Palo Alto Networks, Okta, Zscaler and Fortinet all rose as hedge-fund long books on the sector added gains following Monday's GOOGL Item 1.05 8-K disclosure. Oil fell on thin year-end flows with WTI -2.4% to $77.07, gold futures -0.9% to $3,532.40, while Bitcoin rose 1.7% to roughly $48,850, bucking the risk-off tone.",
+        "whyItMatters": "The S&P 500 is now below 7,350 and has surrendered more than 100 points over the three-session skid, dulling the Santa Claus rally and tightening year-end positioning. The hawkish-minutes selloff reinforces the January 2027 hike bias — CME pricing stayed near 85% for a 25bp move at Jan 26–27 — and keeps duration pressure on long-duration tech and AI-capex names into Q4 earnings. The cyber-sector resilience under a down tape is unusual and shows the idiosyncratic bid from the Alphabet Gemini-code breach is still the dominant narrative within tech.",
+        "forWho": "US equity desks, rates traders, year-end positioning",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://thecompanychronicle.com/assets/stories/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026.png",
+        "alt": "US stocks slide Wednesday Dec 30 2026 as hawkish Fed minutes extend the losing streak to three sessions",
+        "fit": "cover",
+        "credit": "The Company Chronicle"
+      },
+      "links": [
+        {
+          "label": "Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        },
+        {
+          "label": "Markets Wrap",
+          "url": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/"
+        },
+        {
+          "label": "Pomegra Recap",
+          "url": "https://pomegra.io/news/stock-market-today-dow-drops-493-points-on-fed-minutes"
+        },
+        {
+          "label": "Fed Minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        }
+      ],
+      "reddit": {
+        "title": "US stocks Wed Dec 30: S&P -0.84% / Dow -0.98% (-493 pts) / Nasdaq -0.83% — third straight loss as hawkish Fed minutes confirm a 50bp caucus; VIX jumps 8% to 16.82",
+        "body": "Hawkish FOMC Dec 8–9 minutes landed at 2 p.m. ET and stocks sold off into the close. Third straight losing session heading into the last trading day of 2026.\n\n* S&P 500 -0.84% to 7,331.44\n* Dow -0.98% to 49,962.51 (-493.43 pts)\n* Nasdaq Composite -0.83% to 24,729.82\n* Russell 2000 -1.53% to 2,645.17 (small-caps took the biggest hit)\n* VIX +8.2% to 16.82; 10Y yield 5.06% (-1bp)\n* WTI -2.4% to $77.07; gold Feb futures -0.9% to $3,532.40\n* Bitcoin +1.7% to ~$48,850, bucking the risk-off tape\n\nTwo things driving the move:\n\n1. **The 50bp caucus was real** — minutes confirmed 'a couple' of participants saw merit in a 50bp hike at the Dec 8–9 meeting. Combined with 'almost all' expecting further increases, that keeps the Jan 26–27 move firmly in play (CME ~85%).\n2. **Mega-cap tech leads the decline** — NVDA and META each fell about 2%. Cyber names (CRWD, PANW, OKTA, ZS, FTNT) were the exception, extending the bid that started on Monday's Alphabet Gemini-code-breach 8-K.\n\nNext catalysts: Thu Dec 31 last trading day of 2026, Jan 9 Dec jobs, Jan 13 Dec CPI, Jan 26–27 FOMC + SEP/dot plot.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-30-2026-fed-minutes-selloff](https://stock-tldr.xyz/releases/us-stocks-dec-30-2026-fed-minutes-selloff)"
+      },
+      "publishDate": "2026-12-31T04:12:33.935Z"
+    },
     {
       "id": "us-stocks-dec-29-2026-death-cross",
       "categories": [
