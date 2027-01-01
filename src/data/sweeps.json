@@ -19052,6 +19052,25 @@
         "commodity",
         "crypto"
       ]
+    },
+    {
+      "id": "sweep-20270101t191345z",
+      "timestamp": "2027-01-01T19:13:45.682Z",
+      "source": "github-actions-sweep",
+      "summary": "New Year's Day 2027 — US, UK, EU, Japan, China, Hong Kong, South Korea equity markets all closed for the holiday. Scanned crypto (BTC ~-4% to ~$49,110 on thin holiday tape amid Iran-strike weighing and Jan FOMC-hike odds), EIA/oil follow-through to the Dec 30 Section 232 copper tariff effective today, and any Fed/Treasury/central-bank publications. No qualifying event that is not already covered by the Dec 31 year-end recap, the Dec 30 FOMC minutes, the Dec 30 Section 232 copper tariff, or the prevailing Iran-strike reporting chain already in the feed. Empty sweep.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "crypto",
+        "commodity"
+      ]
     }
   ]
 }
