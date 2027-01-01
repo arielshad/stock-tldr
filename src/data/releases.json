@@ -1,8 +1,112 @@
 {
-  "generatedAt": "2026-12-31T19:16:22.949Z",
+  "generatedAt": "2027-01-01T04:28:13.779Z",
   "promptVersion": "1.0.0",
   "source": "github-actions-sweep",
   "items": [
+    {
+      "id": "us-stocks-dec-31-2026-year-end-close",
+      "categories": [
+        "macro",
+        "mover"
+      ],
+      "title": "US stocks Thu Dec 31 2026 — final session of 2026 is fourth straight loss and worst year-end day since 2015: S&P 500 -0.90% (-65.83 pts) to 7,265.61 (+6.14% full-year 2026, smallest annual gain since 2022), Dow -0.88% (-441.73 pts) to 49,520.78 (+3.03% YTD), Nasdaq Comp -0.96% (-236.65 pts) to 24,493.17 (+5.38% YTD); NYT reports Trump weighing fresh Iran strikes after Mar-a-Lago meeting — Brent crude +6.9% to ~$90.17/bbl, WTI +5.6% to ~$81 (XLE Energy best sector +40.4% for 2026); Freeport-McMoRan (FCX) +~12% on Jan 1 2027 15% refined-copper tariff (Hudbay +13.8%); 10Y yield 5.21% (+~14bp; highest year-end close since 1999; +~104bp for 2026); VIX +5.17% to 17.69; gold -17% YTD worst since 2013; Bitcoin ~$49,160 (-44% YTD); Moderna +765% best S&P 2026 performer; NVDA -28% YTD erases ~$1.3T mcap",
+      "org": "US Equities",
+      "date": "2026-12-31",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+      "summary": "S&P 500 -0.90% to 7,265.61 caps 2026 at +6.14% — smallest annual gain since 2022 — in fourth straight down session as NYT Iran-strike report lifts Brent ~7% and Trump copper tariff sends Freeport-McMoRan +~12%; 10Y yield 5.21% highest year-end close since 1999.",
+      "tags": [
+        "us-stocks",
+        "year-end",
+        "2026-recap",
+        "daily-recap",
+        "s-p-500",
+        "nasdaq",
+        "dow",
+        "russell-2000",
+        "vix",
+        "10y-yield",
+        "bonds",
+        "oil",
+        "brent",
+        "wti",
+        "iran",
+        "copper-tariff",
+        "freeport-mcmoran",
+        "fcx",
+        "energy-sector",
+        "xle",
+        "moderna",
+        "nvidia",
+        "bitcoin",
+        "gold"
+      ],
+      "importance": "major",
+      "tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "^TNX",
+        "^VIX",
+        "FCX"
+      ],
+      "metrics": {
+        "S&P 500": "7,265.61 (-0.90% / -65.83 pts) — +6.14% YTD 2026",
+        "Dow": "49,520.78 (-0.88% / -441.73 pts) — +3.03% YTD 2026",
+        "Nasdaq Comp": "24,493.17 (-0.96% / -236.65 pts) — +5.38% YTD 2026",
+        "VIX": "17.69 (+5.17%)",
+        "10Y yield": "5.21% (+~14bp day; +~104bp for 2026)",
+        "Brent": "$90.17/bbl (+6.9%)",
+        "WTI": "$81 (+5.6%)",
+        "FCX (Freeport-McMoRan)": "+~12.2%",
+        "Hudbay (HBM)": "+13.79%",
+        "Bitcoin": "~$49,160 (-44% YTD)",
+        "Gold YTD": "-~17% (worst since 2013)",
+        "Energy (XLE) YTD": "+40.4% (best sector)",
+        "Moderna YTD": "+~765% (best S&P 2026 performer)",
+        "NVDA YTD": "-~28% (~$1.3T market cap erased)"
+      },
+      "explainer": {
+        "tagline": "Wall Street closes 2026 with a fourth straight loss — its worst year-end session since 2015 — as Iran strike reports and fresh copper tariff jolt the tape.",
+        "whatIsIt": "The final trading day of 2026 brought a fourth straight down session for the S&P 500, Dow and Nasdaq Composite. All three still finished the calendar year higher, but with their smallest annual gains since 2022. Reuters framed the year as defined by AI jitters and Fed rate hikes; Yahoo Finance and Archynewsy cited a New York Times report that Trump administration officials met at Mar-a-Lago to weigh renewed strikes on Iran, driving oil sharply higher into the close.",
+        "howItWorks": "S&P 500 -0.90% to 7,265.61 (-65.83 pts); Dow -0.88% to 49,520.78 (-441.73 pts); Nasdaq Comp -0.96% to 24,493.17 (-236.65 pts). For 2026 the S&P 500 rose 6.14%, Nasdaq +5.38%, Dow +3.03%. Sector breadth was narrow: only Energy closed green (+0.31%), with industrials -1.48%, real estate -1.45%, info tech -1.28%. Brent +6.9% to ~$90.17; WTI +5.6% to ~$81. Refined-copper miners led single names after a new 15% US tariff effective Jan 1 2027 (rising to 30% Jan 1 2028): Freeport-McMoRan (FCX) +~12.2%, Hudbay (HBM) +13.79%. The 10Y Treasury yield rose to 5.21% (from 5.06%) — the highest year-end close since 1999 — and is up ~104bp for 2026. The 2Y ended at 4.99%. Bitcoin settled near $49,160 (-~44% for the year); gold finished -~17%. Notable full-year results: Energy (XLE) +40.4% was the best sector; Moderna (MRNA) +~765% was the S&P 500's top single-name gainer on its Spikevax §1498(a) win and INTerpath-005 readout; Nvidia (NVDA) finished 2026 down ~28% after earlier export-control news wiped ~$1.3T in market value.",
+        "whyItMatters": "The year ends with the Fed's December minutes still flagging further hikes in 2027 and the 2Y at 4.99% pricing that path in. Two distinct shocks dominated the session: a geopolitical oil shock from the NYT report on potential renewed Iran strikes, and a fresh tariff layer on refined copper effective Jan 1 2027. Both drove the fourth consecutive month of S&P 500 declines — the longest monthly losing streak since 2011 — and push the 2027 setup off a 5%+ 10Y yield base.",
+        "forWho": "Macro traders and year-end allocators",
+        "tryIt": "https://finance.yahoo.com/quote/%5EGSPC/"
+      },
+      "image": {
+        "url": "https://s.yimg.com/lo/mysterio/api/bd1d8afc009f99f726166a08ab6e34f71f0876ad6b1c73c23e481bf9e6131fa0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fdaeb1401-f099-4a83-9dfc-6930be2746ba",
+        "alt": "Wall Street closes 2026 with a fourth straight loss on Iran and copper tariff shocks",
+        "fit": "cover",
+        "credit": "Yahoo Finance"
+      },
+      "links": [
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+        },
+        {
+          "label": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+        },
+        {
+          "label": "Archynewsy",
+          "url": "https://www.archynewsy.com/wall-street-ends-2026-broad-sell-off-iran-copper-tariff/"
+        },
+        {
+          "label": "17-Outlet Comparison",
+          "url": "https://newscord.org/article/us-stocks-end-2026-with-worst-final-trading-day-since-2015--Story_20270101_USstockscloseoutyeare359b9c0"
+        },
+        {
+          "label": "S&P 500 Chart",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        }
+      ],
+      "reddit": {
+        "title": "Wall Street closes 2026 with 4th straight loss — worst year-end session since 2015; S&P +6.14% YTD is smallest annual gain since 2022",
+        "body": "Thursday Dec 31 2026 was the final trading day of 2026, and the year ended on a sour note as Iran and copper tariff shocks hit the tape at once.\n\n* S&P 500 -0.90% (-65.83 pts) to 7,265.61 — fourth straight loss; +6.14% for 2026, smallest annual gain since 2022\n* Dow -0.88% (-441.73 pts) to 49,520.78 — +3.03% for 2026\n* Nasdaq Composite -0.96% (-236.65 pts) to 24,493.17 — +5.38% for 2026\n* VIX +5.17% to 17.69; 10Y yield 5.21% (highest year-end close since 1999; +~104bp for 2026)\n* Brent +6.9% to ~$90.17/bbl; WTI +5.6% to ~$81\n\nTwo shocks hit the same session:\n\n1. **NYT Iran-strike report** — officials reportedly met at Mar-a-Lago to weigh renewed military options; Brent jumped ~7%, oil stocks were the only green sector.\n2. **Jan 1 2027 refined-copper tariff** — 15% tariff takes effect Friday (stepping to 30% Jan 1 2028). Freeport-McMoRan (FCX) +~12.2%, Hudbay (HBM) +13.79%.\n\n2026 superlatives:\n\n* **Energy (XLE) +40.4%** — best sector\n* **Moderna (MRNA) +~765%** — best S&P 500 single name (Spikevax §1498(a) win + INTerpath-005)\n* **Nvidia (NVDA) -~28%** — ~$1.3T in market cap erased on export-control saga\n* **Bitcoin -~44%** to ~$49,160; **Gold -~17%** to $3,584.70 — its worst year since 2013\n\nContext: this is the S&P 500's fourth consecutive monthly decline — the longest since 2011 — and the 10Y at 5.21% hands 2027 a costlier starting line.\n\nFull breakdown: [https://stock-tldr.xyz/releases/us-stocks-dec-31-2026-year-end-close](https://stock-tldr.xyz/releases/us-stocks-dec-31-2026-year-end-close)"
+      },
+      "publishDate": "2027-01-01T04:28:13.779Z"
+    },
     {
       "id": "trump-copper-tariff-section-232-dec-30-2026",
       "categories": [

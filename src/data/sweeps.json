@@ -19024,6 +19024,34 @@
         "crypto",
         "earnings"
       ]
+    },
+    {
+      "id": "sweep-20270101t042813z",
+      "timestamp": "2027-01-01T04:28:13.779Z",
+      "source": "github-actions-sweep",
+      "summary": "Scheduled 12h sweep at 2027-01-01T04:22Z. Added the year-end 2026 market close (Thu Dec 31, 2026): S&P 500 -0.90% to 7,265.61 caps 2026 at +6.14% — smallest annual gain since 2022 — in a fourth straight down session driven by an NYT Iran-strike report (Brent +~7%) and Trump's Jan 1 2027 15% refined-copper tariff (FCX +~12%). Zero other qualifying events surfaced in the 72h window after the Dec 30 sweep (which already covered the copper tariff proclamation, FOMC minutes, GOOGL Gemini 8-K, MRNA Federal Circuit win).",
+      "counts": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "us-stocks-dec-31-2026-year-end-close",
+          "title": "US stocks Thu Dec 31 2026 — final session of 2026 is fourth straight loss and worst year-end day since 2015: S&P 500 -0.90% (-65.83 pts) to 7,265.61 (+6.14% full-year 2026, smallest annual gain since 2022), Dow -0.88% (-441.73 pts) to 49,520.78 (+3.03% YTD), Nasdaq Comp -0.96% (-236.65 pts) to 24,493.17 (+5.38% YTD); NYT reports Trump weighing fresh Iran strikes after Mar-a-Lago meeting — Brent crude +6.9% to ~$90.17/bbl, WTI +5.6% to ~$81 (XLE Energy best sector +40.4% for 2026); Freeport-McMoRan (FCX) +~12% on Jan 1 2027 15% refined-copper tariff (Hudbay +13.8%); 10Y yield 5.21% (+~14bp; highest year-end close since 1999; +~104bp for 2026); VIX +5.17% to 17.69; gold -17% YTD worst since 2013; Bitcoin ~$49,160 (-44% YTD); Moderna +765% best S&P 2026 performer; NVDA -28% YTD erases ~$1.3T mcap",
+          "category": "macro",
+          "note": "Year-end session on Thu Dec 31 2026 (final trading day of 2026) — S&P 500 -0.90% to 7,265.61 caps the year at +6.14%, smallest annual gain since 2022; fourth straight down day as NYT Iran-strike report spikes Brent ~7% and Trump's Jan 1 2027 15% refined-copper tariff lifts FCX ~12%. Not yet in the feed and a full-year wrap data point nothing else covers."
+        }
+      ],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "macro",
+        "mover",
+        "rates",
+        "commodity",
+        "crypto"
+      ]
     }
   ]
 }
