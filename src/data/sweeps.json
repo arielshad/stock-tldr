@@ -19071,6 +19071,21 @@
         "crypto",
         "commodity"
       ]
+    },
+    {
+      "id": "sweep-20270102t035620z",
+      "timestamp": "2027-01-02T03:56:20.992Z",
+      "source": "github-actions-sweep",
+      "summary": "Sweep ran 2027-01-02T03:54Z. US cash markets were closed Fri Jan 1 (New Year's Day) with the next session Mon Jan 4; Jan 2 is a weekend. The feed already covers the Dec 31 2026 year-end close, the Dec 30 FOMC minutes, the Dec 30 Section 232 refined-copper tariff signing (effective Jan 1), and the Dec 29 movers (MRNA §1498(a) ruling, GOOGL Gemini-code-breach 8-K). Holiday-session Jan 1 developments (Iran Bandar Abbas overnight explosions with CENTCOM and Tehran both denying attack, Russia-Ukraine New Year truce lapsing, UK CBAM effective, Lithuania EU Council presidency rotation) did not meet the tier-1 primary-source or ≥3% underlying-move inclusion bar, and the crypto tape was a quiet drift around $48–49K with nothing that is not already captured in the Dec 31 close. Shipping zero rather than pad.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": []
     }
   ]
 }
