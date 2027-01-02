@@ -19086,6 +19086,32 @@
       "updated": [],
       "removed": [],
       "coverage": []
+    },
+    {
+      "id": "sweep-20270102t174033z",
+      "timestamp": "2027-01-02T17:40:33.716Z",
+      "source": "github-actions-sweep",
+      "summary": "Zero-add sweep. NYSE/Nasdaq closed Fri Jan 1 2027 (New Year's Day) and Sat Jan 2 2027 (weekend); first 2027 session is Mon Jan 4. Dec 30–31 2026 session action, FOMC Dec 8–9 minutes, Trump Section 232 copper tariff, and the 2026 year-end close are already in the feed. Holiday-weekend crypto drift (BTC in the high-$40Ks) did not clear the tier-1 wall-of-coverage bar.",
+      "counts": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "added": [],
+      "updated": [],
+      "removed": [],
+      "coverage": [
+        "equities",
+        "macro",
+        "rates",
+        "fx",
+        "commodity",
+        "crypto",
+        "mna",
+        "analyst",
+        "article",
+        "video"
+      ]
     }
   ]
 }
